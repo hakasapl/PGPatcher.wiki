@@ -10,7 +10,7 @@ Skyrim has a built-in parallax shader with no mods, but it doesn't work. [SSE Pa
 
 # Complex Parallax
 
-Later, [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and current versions of [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html) implemented what is known as "complex parallax". Complex parallax is an enhanced version of vanilla parallax which adds shadows around the parallax bumps that react to lighting. **"Parallax" mods will by default be rendered with the complex parallax technique. Therefore, differentiating between "Complex Parallax" and "Parallax" mods on nexus is not required, they are interchangeable as there is nothing the mod author needs to change to use complex parallax, it just happens if you have the requirements.
+Later, [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and current versions of [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html) implemented what is known as "complex parallax". Complex parallax is an enhanced version of vanilla parallax which adds shadows around the parallax bumps that react to lighting. **"Parallax" mods will by default be rendered with the complex parallax technique. Therefore, differentiating between "Complex Parallax" and "Parallax" mods on nexus is not required, they are interchangeable as there is nothing the mod author needs to change for their mod to be "complex parallax", it just happens automatically if you have the requirements.**
 
 # Complex Material
 
