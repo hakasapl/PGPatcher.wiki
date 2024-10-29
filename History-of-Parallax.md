@@ -12,6 +12,34 @@ Skyrim has a built-in parallax shader with no mods, but it doesn't work. [SSE Pa
 
 Later, [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and current versions of [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html) implemented what is known as "complex parallax". Complex parallax is an enhanced version of vanilla parallax which adds shadows around the parallax bumps that react to lighting. **"Parallax" mods will by default be rendered with the complex parallax technique. Therefore, differentiating between "Complex Parallax" and "Parallax" mods on nexus is not required, they are interchangeable as there is nothing the mod author needs to change for their mod to be "complex parallax", it just happens automatically if you have the requirements.**
 
+Some examples of complex parallax mods are:
+* [Skyrim 202x](https://www.nexusmods.com/skyrimspecialedition/mods/2347)
+* [Skyland landscapes - complex parallax](https://www.nexusmods.com/skyrimspecialedition/mods/86821)
+* [Cathedral Landscapes - complex Parallax addon](https://www.nexusmods.com/skyrimspecialedition/mods/83847)
+* [WIZKID Parallax Farmhouses](https://www.nexusmods.com/skyrimspecialedition/mods/39185)
+* [HD Vanilla Landscapes](https://www.nexusmods.com/skyrimspecialedition/mods/119601)
+* [Fantasia Landscapes](https://www.nexusmods.com/skyrimspecialedition/mods/107256)
+
+# Terrain Parallax / Complex Terrain Parallax / Complex Terrain AHHHHHH
+
 # Complex Material
 
-Complex parallax is still limited.
+Complex parallax is still limited for these reasons:
+* Does not support decals
+* Does not support skinned meshes
+* Blue distant LOD bug
+* Doesn't fully work with NiAlpha properties
+* Probably more...
+
+Complex material is a different kind of shader that builds on the vanilla environment mapping shader. Environment mapping in vanilla skyrim allows for parts of meshes to be reflective by providing an environment mask (what controls which parts are reflective), and a cubemap (the reflection itself that gets rendered). The complex material specification extends the environment mask file (commonly named `TEXTURE_m.dds`) with three additional layers: metalness, roughness, and parallax. Because of this, environment mapping and parallax can be combined in one shader type, which is ordinarily not allowed with complex parallax.
+
+There are already plenty of complex material mods available on Nexus such as:
+* [Tomato's complex parallax material landscape](https://www.nexusmods.com/skyrimspecialedition/mods/110981)
+* [Skyland complex material](https://www.nexusmods.com/skyrimspecialedition/mods/124865)
+* [Dwemer pipework reworked complex material](https://www.nexusmods.com/skyrimspecialedition/mods/127415)
+* [Atlantean landscape -complete- complex terrain parallax](https://www.nexusmods.com/skyrimspecialedition/mods/89542)
+* [Fantasia landscapes - complex material](https://www.nexusmods.com/skyrimspecialedition/mods/128729)
+* [Majestic mountains - complex material](https://www.nexusmods.com/skyrimspecialedition/mods/87547)
+* [Better Dynamic snow - complex material](https://www.nexusmods.com/skyrimspecialedition/mods/115401)
+
+# PBR
