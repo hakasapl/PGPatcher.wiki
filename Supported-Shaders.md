@@ -22,6 +22,8 @@ Some examples of complex parallax mods are:
 
 # Terrain Parallax / Complex Terrain Parallax / Complex Terrain AHHHHHH
 
+Terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. Most terrain does not use meshes in the traditional sense so ParallaxGen does not touch it. However, some parts of terrain, such as dirt cliffs, are regular meshes and ParallaxGen will patch them. In addition, often mods like [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) modify TXST records. ParallaxGen will update those records in its own plugin if required.
+
 # Complex Material
 
 Complex parallax is still limited for these reasons:
@@ -42,4 +44,6 @@ There are already plenty of complex material mods available on Nexus such as:
 * [Majestic mountains - complex material](https://www.nexusmods.com/skyrimspecialedition/mods/87547)
 * [Better Dynamic snow - complex material](https://www.nexusmods.com/skyrimspecialedition/mods/115401)
 
-# PBR
+# TruePBR
+
+Community shader exclusive feature that will save us all - it does all of the above but better. See their wiki here: [TruePBR Wiki](https://github.com/doodlum/skyrim-community-shaders/wiki/True-PBR)
