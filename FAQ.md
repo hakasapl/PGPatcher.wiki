@@ -1,4 +1,10 @@
-# Runtime Warnings
+# General
+
+**Isn't is better for mod author's to make the meshes?**
+
+No. Enabling shaders on meshes is entirely deterministic and you can think of it as a set of "switches" in meshes. Mod authors should only provide meshes for convenience, it will always be better to patch your own meshes with a utility like ParallaxGen so that any mesh improvement/fixes you may have get patched automatically.
+
+# Log Messages
 
 **BSA file not loaded by any active plugin or INI**
 
