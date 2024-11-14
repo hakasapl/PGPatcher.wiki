@@ -46,4 +46,4 @@ There are already plenty of complex material mods available on Nexus such as:
 
 # TruePBR
 
-Community Shaders exclusive feature that will save us all - it does all of the above but better. See their wiki here: [TruePBR Wiki](https://github.com/doodlum/skyrim-community-shaders/wiki/True-PBR)
+Community Shaders exclusive feature that will save us all - it does all of the above and more. See their wiki here: [TruePBR Wiki](https://github.com/doodlum/skyrim-community-shaders/wiki/True-PBR)
