@@ -27,7 +27,7 @@ Some example load orders:
 **Example1 - missing parallax/complex material maps**
 
 1. _Texture Mod 1 with parallax/complex material_
-2. _Texture Mod 2_
+2. _Texture Mod 2_ overrides (parts of) _Texture Mod 1_
 
 -> leads to the warning and floating textures since parallax textures of _Texture Mod 1_ are used with textures from _Texture Mod 2_
 
@@ -36,7 +36,7 @@ Some example load orders:
 **Example2 - missing parallax/complex material maps**
 
 1. _Texture Mod 1_
-2. _Texture Mod 2_
+2. _Texture Mod 2_ overrides (parts of) _Texture Mod 1_
 3. _Parallax/complex material addon for Texture Mod 1_
 
 -> leads to the warning and floating textures since parallax textures of _Parallax addon for Texture Mod 1_ are used with _Texture Mod 2_ 
@@ -46,7 +46,7 @@ Some example load orders:
 **Example 3 - wrong load order in ParallaxGen**
 
 1. _Texture Mod 1 with complex material_
-2. _Texture Mod 2 with parallax_
+2. _Texture Mod 2 with parallax_ overrides (parts of) _Texture Mod 1_
 
 -> leads to the warning if the priorities in the conflict resolution of ParallaxGen are not set correctly
 
