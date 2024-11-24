@@ -41,7 +41,7 @@ Some example load orders:
 
 -> leads to the warning and floating textures since parallax textures of _Parallax addon for Texture Mod 1_ are used with _Texture Mod 2_ 
 
-**_Solution_**: install parallax textures for _Texture Mod 2_ or not use it
+**_Solutions_**: install parallax textures for _Texture Mod 2_, or not use _Texture Mod 2_, or not use _Parallax/complex material addon for Texture Mod 1_
 
 **Example 3 - wrong load order in ParallaxGen**
 
