@@ -24,16 +24,18 @@ This warning is issued when a diffuse/normal in a shape comes from a different m
 
 Some example load orders:
 
-**Example1 - missing parallax/complex material maps**
+**Example 1 - missing parallax/complex material maps**
 
 1. _Texture Mod 1 with parallax/complex material_
 2. _Texture Mod 2_ overrides (parts of) _Texture Mod 1_
 
 -> leads to the warning and floating textures since parallax textures of _Texture Mod 1_ are used with textures from _Texture Mod 2_
 
-**_Solution_**: install parallax textures for _Texture Mod 2_, or not use it
+**_Solutions_**: 
+* install parallax textures for _Texture Mod 2_
+* don't use _Texture Mod 2_
 
-**Example2 - missing parallax/complex material maps**
+**Example 2 - missing parallax/complex material maps**
 
 1. _Texture Mod 1_
 2. _Texture Mod 2_ overrides (parts of) _Texture Mod 1_
@@ -41,7 +43,10 @@ Some example load orders:
 
 -> leads to the warning and floating textures since parallax textures of _Parallax addon for Texture Mod 1_ are used with _Texture Mod 2_ 
 
-**_Solutions_**: install parallax textures for _Texture Mod 2_, or not use _Texture Mod 2_, or not use _Parallax/complex material addon for Texture Mod 1_
+**_Solutions_**: 
+* install parallax textures for _Texture Mod 2_
+* don't use _Texture Mod 2_
+* don't use _Parallax/complex material addon for Texture Mod 1_
 
 **Example 3 - wrong load order in ParallaxGen**
 
@@ -50,7 +55,8 @@ Some example load orders:
 
 -> leads to the warning if the priorities in the conflict resolution of ParallaxGen are not set correctly
 
-**_Solution_**: set _Texture Mod 2 with parallax_ to a higher prio than _Texture Mod 1 with complex material_ in the conflict resolution of ParallaxGen
+**_Solutions_**: 
+* set _Texture Mod 2 with parallax_ to a higher prio than _Texture Mod 1 with complex material_ in the conflict resolution of ParallaxGen
 
 **Example 4 - Parallax/complex material addon**
 
