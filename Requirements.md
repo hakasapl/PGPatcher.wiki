@@ -21,7 +21,7 @@ In addition to community shaders, you need to install some of its modules:
 After installing ENBSeries and a preset, you will need to open `enbseries.ini` and set the following items in the file:
 
 1. `EnableComplexMaterial=true`
-1. `EnableDynamicCubemaps=true`
+1. `EnableDynamicCubemap=true`
 
 # Snow
 
