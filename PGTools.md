@@ -31,4 +31,4 @@ Any number of patchers can be chained together. For example to run truepbr and o
 
 `--help` should work for all subcommands as well.
 
-Should you want a simple EXE you can click and it always runs the same thing and you can copy it anywhere, just make a shortcut to pgtools.exe in Windows and add any required arguments in its properties.
+Should you want a simple EXE you can click and it always runs the same thing and you can copy it anywhere, just make a shortcut to pgtools.exe in Windows and add any required arguments in its properties. You should also change the run from field to wherever you are putting the shortcut.
