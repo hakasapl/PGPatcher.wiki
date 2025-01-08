@@ -18,7 +18,7 @@ The various patchers should be run in this order. If it's not in the list order 
 
 1. Bodyslide
 1. Synthesis
-1. ParallaxGen
+1. ParallaxGen (Keep PG output enabled for the rest of this list!)
 1. xLODGen (for terrain)
 1. TexGen
 1. DynDoLOD
