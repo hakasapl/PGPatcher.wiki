@@ -30,7 +30,6 @@ The ParallaxGen compatible variant of your mod **should not** contain:
   * Including meshes that could otherwise be patched can prevent users from using the meshes they want.
 * Any plugins that modify `TXST` or `MODL` records
   * PG will **NOT** patch a specific mesh if the user specifies that a non-special-shader mod (not Parallax, CM, or PBR) has higher priority than a special shader mod. This is intended to allow the user to use vanilla mods mixed with special shader mods. If the mod author includes edits to TXST records, it will be left alone and there would be a mismatch between the shader in the mesh and what the actual textures reflect. This is particularly important for PBR.
-* In the case of PBR, PBR texture swap JSONs should also not be included in the main file if a corresponding patcher JSON exists.
 
 The mod author could include an optional file on their page that includes the above items if the mod author would like to support non-ParallaxGen users as well. It is better and cleaner for the users to keep these files separate so PG users do not have to download the extra file.
 
@@ -52,6 +51,9 @@ Some guidelines to follow for Complex Material mods:
 * PG will set the environment map scale to `1.0` for every mesh patched with complex material. You will need to adjust your red channel accordingly to match this.
 
 ## PBR
+
+General rules to follow:
+* PBR texture swap JSONs should not be included in the main file if a corresponding patcher JSON exists.
 
 Because PBR has many parameters, PG cannot patch for PBR from texture information only. This is why JSON files can be created to tell PG how to patch something for PBR.
 
@@ -82,49 +84,49 @@ The following fields are available for each JSON object:
 
 Matching fields are used to match a given JSON object to an existing shape. If more than one rule matches, they will be executed sequentially in the order they are in the JSON file. PG will **NOT** allow matches across JSON files, only one JSON file can match a given shape.
 
-`texture: ""`
+`"texture": ""` or `"match_diffuse": ""`
 
 Match an existing diffuse. It will match any diffuse that **ends with** what you specify in this field. Partial file names are not allowed, it must be at least a full file, or a path, where each component is a full filename.
 
-`match_normal: ""`
+`"match_normal": ""`
 
 Same rules as above but match normal instead of diffuse.
 
-`path_contains: ""`
+`"path_contains": ""`
 
 This will match any diffuse that contains the string specified in this field anywhere in the diffuse path.
 
-`nif_filter: ""`
+`"nif_filter": ""`
 
 If this field is specified, only NIFs that contain this string in their path will be patched.
 
 ### General Fields
 
-`delete: true/false`
+`"delete": true/false`
 
 If `delete: true` is specified, the matching shape will be deleted from the result mesh.
 
-`smooth_angle: true/false`
+`"smooth_angle": true/false`
 
 Smooths the normals (and removes doubled vertices) where the angle is less extreme (flatter) than the given number in degrees, useful when sharp edges look bad with high resolution textures.
 
-`auto_uv: true/false`
-
-Experimental, scales the uvs to keep the pixel density constant on average
-
-`vertex_colors: true/false`
+`"vertex_colors": true/false`
 
 Enable or disable vertex colors, useful if the mesh used vertex colors to change the colors of the old textures
 
-`specular_level: 0.0`
+`"specular_level": 0.0`
 
 Set the specular level in the shader.
 
-`roughness_scale: 0.0`
+`"roughness_scale": 0.0`
 
 Set the roughness scale in the shader.
 
-`uv_scale: [0.0, 0.0, 0.0]`
+`"auto_uv": true/false`
+
+Experimental, scales the uvs to keep the pixel density constant on average
+
+`"uv_scale": [0.0, 0.0, 0.0]`
 
 Set the UV scale for the shader.
 
@@ -133,54 +135,54 @@ Set the UV scale for the shader.
 By default the patcher will add textures to the set based on parameters set in the JSON. If you do not want the patcher to modify a given slot, you can use lock fields:
 
 ```
-lock_diffuse: true/false
-lock_normal: true/false
-lock_emissive: true/false
-lock_parallax: true/false
-lock_cubemap: true/false
-lock_rmaos: true/false
-lock_cnr: true/false
-lock_subsurface: true/false
+"lock_diffuse": true/false
+"lock_normal": true/false
+"lock_emissive": true/false
+"lock_parallax": true/false
+"lock_cubemap": true/false
+"lock_rmaos": true/false
+"lock_cnr": true/false
+"lock_subsurface": true/false
 ```
 
 In addition, the mod author can explicitly specify a given slot using slot commands:
 
 ```
-slot1: ""
-slot2: ""
-slot3: ""
-slot4: ""
-slot5: ""
-slot6: ""
-slot7: ""
-slot8: ""
+"slot1": ""
+"slot2": ""
+"slot3": ""
+"slot4": ""
+"slot5": ""
+"slot6": ""
+"slot7": ""
+"slot8": ""
 ```
 
-`rename: ""`
+`"rename": ""`
 
 Rename can be used to rename the matching part (from match_diffuse or match_normal) of the JSON entry with the defined rename string. This will apply to all textures while preserving correct suffixes (except if lock_X is specified for any slot).
 
 ### Emissive
 
-`emissive: true/false`
+`"emissive": true/false`
 
 Enabling this will enable glow and add `<prefix>_g.dds` to slot 3.
 
-`emissive_scale: 0.0`
+`"emissive_scale": 0.0`
 
 Set the emissive scale in the shader.
 
-`emissive_color: [0, 0, 0]`
+`"emissive_color": [0, 0, 0]`
 
 Set the emissive color in the shader.
 
 ### Parallax
 
-`parallax: true/false`
+`"parallax": true/false`
 
 Enabling this will enable parallax and add `<prefix>_p.dds` to slot 4.
 
-`displacement_scale: 0.0`
+`"displacement_scale": 0.0`
 
 Set the displacement scale in the shader.
 
@@ -190,29 +192,29 @@ Set the displacement scale in the shader.
 
 Enabling this will enable subsurface and add `<prefix>_s.dds` to slot 8
 
-`subsurface_color: [0, 0, 0]`
+`"subsurface_color": [0, 0, 0]`
 
 Set the subsurface color in the shader.
 
-`subsurface_opacity: 0.0`
+`"subsurface_opacity": 0.0`
 
 Set the subsurface opacity in the shader.
 
 ### Multilayer PBR
 
-`coat_normal: true/false`
+`"coat_normal": true/false`
 
 Enabling this will enable multilayer PBR and add `<prefix>_cnr.dds` to slot 7.
 
-`coat_strength: 0.0`
+`"coat_strength": 0.0`
 
 Set the coat strength
 
-`coat_roughness: 0.0`
+`"coat_roughness": 0.0`
 
 Set the coat roughness
 
-`coat_specular_level: 0.0`
+`"coat_specular_level": 0.0`
 
 Set the coat specular level
 
