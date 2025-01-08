@@ -9,7 +9,8 @@ This page will describe best practices for mod authors packaging their mods to w
 | Texture Type | Suffix |
 | ------------ | ------ |
 | Diffuse      | `_d.dds` or `.dds` |
-| Normal       | `_n.dds` or `_msn.dds` |
+| Normal       | `_n.dds` |
+| Mean Square Normal | `_msn.dds` |
 | Glow         | `_g.dds` |
 | Skin Tint    | `_sk.dds` |
 | Height       | `_p.dds` |
