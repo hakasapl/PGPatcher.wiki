@@ -1,0 +1,49 @@
+This guide is intended to help users with troubleshooting issues resulting from PG output. **READ THIS BEFORE MAKING A POST OR BUG REPORT!**
+
+Follow this guide in order from top to bottom to hopefully resolve the issue.
+
+### Validate that PG output is causing the issue
+
+Verify that the issue you are observing only occurs when the PG output is enabled in your mod manager. If yes, continue below.
+
+### Is the issue warping on meshes?
+
+Example:
+
+<img src="https://github.com/user-attachments/assets/7756807a-5eae-47c9-81af-b575677edb74" alt="drawing" width="500"/>
+
+This is an example of parallax warping. It will always happen on meshes that are not completely flat. Unfortunately there is no fix for this yet and it is just the nature of the parallax technique. Usually this warping will move a bit as well depending on where your camera is. If the movement is **VERY** dramatic, keep reading down the guide.
+
+### Is there wrong textures applied to a mesh?
+
+<img src="https://github.com/user-attachments/assets/dab16ff5-8024-4c33-bfd8-52b27956862e" alt="drawing" width="500"/>
+
+This is almost always due to running a stale DynDoLOD output. Every time PG is updated TexGen/DynDoLOD must be regenerated **with PG output enabled**. This is because PG sometimes changes the order of shapes and creates a plugin to reflect those changes in-game. DynDoLOD sometimes overrides these records so it needs to see the PG plugin when generating.
+
+Since DynDoLOD takes a while to run in most cases, I recommend you to avoid running it while building a new modlist until you are happy with your PG meshes, then move on to generating LODs last.
+
+### I use a complex material mod and its objects get dark
+
+Example:
+
+<img src="https://github.com/user-attachments/assets/101d4065-5b1e-4c0f-b8c9-46ddaa930474" alt="drawing" width="500"/>
+
+When PG patches for complex material, it sets the environment map scale in the mesh to 1.0. This can cause an issue in some cases with complex material mods that ship meshes with an environment map scale value that is **NOT** 1.0. In the above image's cases, the mod [GG's Complex Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/121232) uses an environment map scale of 5.0 and PG overrides this, resulting in this appearance.
+
+PG needs to override this value, otherwise several vanilla meshes will look incorrect when complex material is applied to it, therefore the only fix for these cases is to add the relevant meshes to the NIF blocklist under `advanced options` in the launcher GUI.
+
+### Is there some other kind of visual issue?
+
+Some examples:
+
+<img src="https://github.com/user-attachments/assets/1e189ba7-a035-46aa-abf6-e464a2b8ffa4" alt="drawing" width="500"/>
+<img src="https://github.com/user-attachments/assets/0c24192a-9bc8-4fec-8c6d-0760846ee982" alt="drawing" width="500"/>
+<img src="https://github.com/user-attachments/assets/c36cacd3-8d9d-4c00-bf46-85293bba2fd7" alt="drawing" width="500"/>
+
+All of these examples are a result of your PG mod priority order not being set correctly. Please follow the guidance of [this page]() to make sure you are setting up your priority order correctly.
+
+For these cases it can also help to see the warnings that are posted at the end of mesh generation, which tell you if assets from different mods are used together. You should verify that everything there is as it should be, and if it's not, you can resolve it by adjusting your priority order.
+
+### Still have issues after all this?
+
+Please file a bug report either on [github](https://github.com/hakasapl/ParallaxGen/issues) or on [nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946). **Follow the bug report instructions [here](https://github.com/hakasapl/ParallaxGen/wiki/How-to-Submit-a-Bug-Report)**
