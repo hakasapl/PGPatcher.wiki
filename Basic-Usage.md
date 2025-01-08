@@ -14,6 +14,8 @@ The installed mod should overwrite everything in your load order except DynDoLOD
 
 # Patcher Order of Operations
 
+The various patchers should be run in this order. If it's not in the list order probably doesn't matter.
+
 1. Bodyslide
 1. Synthesis
 1. ParallaxGen
