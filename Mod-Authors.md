@@ -34,7 +34,7 @@ The ParallaxGen compatible variant of your mod **should not** contain:
 
 The mod author could include an optional file on their page that includes the above items if the mod author would like to support non-ParallaxGen users as well. It is better and cleaner for the users to keep these files separate so PG users do not have to download the extra file.
 
-*NOTE:* Landscape mode are an exception to the above since landscape isn't meshes. I don't think a user would want a different mod running their dirtcliffs than their landscapes so the above rules can be ignored for landscape mods.
+*NOTE:* Landscape and decal mods are an exception to the above since landscape isn't meshes. I don't think a user would want a different mod running their dirtcliffs than their landscapes so the above rules can be ignored for landscape mods.
 
 # Specific Materials
 
