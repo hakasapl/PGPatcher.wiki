@@ -14,6 +14,12 @@ Example:
 
 This is an example of parallax warping. It will always happen on meshes that are not completely flat. Unfortunately there is no fix for this yet and it is just the nature of the parallax technique. Usually this warping will move a bit as well depending on where your camera is. If the movement is **VERY** dramatic, keep reading down the guide.
 
+### Is complex material stuff really blue?
+
+<img src="https://github.com/user-attachments/assets/957f282d-9c51-493b-b01c-77b05c7065fa" alt="drawing" width="500"/>
+
+Starting with Community Shaders 1.0 there was a change to how CM/Dynamic cubemaps work. If you are seeing this the MA of your retexture would need to update their mod.
+
 ### Is there wrong textures applied to a mesh?
 
 <img src="https://github.com/user-attachments/assets/dab16ff5-8024-4c33-bfd8-52b27956862e" alt="drawing" width="500"/>
