@@ -17,3 +17,7 @@ If yes, then please generate a crash dump using [this mod](https://www.nexusmods
 ### Mesh Identification
 
 If the issue is with a specific mesh in-game, it is important to note which mesh it is in your bug report. You can find this information using the mod [More Informative Console](https://www.nexusmods.com/skyrimspecialedition/mods/19250). When you click on an object in-game it will tell you the mesh in the top left corner. Please include this mesh file from the PG output if it exists in your bug report.
+
+### Plugin
+
+Please also include the output `ParallaxGen.esp` file in your bug report
