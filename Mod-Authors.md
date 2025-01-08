@@ -146,7 +146,7 @@ By default the patcher will add textures to the set based on parameters set in t
 "lock_subsurface": true/false
 ```
 
-In addition, the mod author can explicitly specify a given slot using slot commands:
+In addition, the mod author can explicitly specify a given slot using slot commands (note that the full path must be specified for slots: `textures\\PBR\\bla.dds` for example):
 
 ```
 "slot1": ""
