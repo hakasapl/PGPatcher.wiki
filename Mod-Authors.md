@@ -225,7 +225,7 @@ Enabling this will add `<prefix>_s.dds` to slot 8
 
 `"coat_parallax": true/false`
 
-Enables parallax for coat
+Enables parallax for inner layer
 
 ### Fuzz
 
