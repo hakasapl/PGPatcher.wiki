@@ -1,4 +1,29 @@
-# Runtime
+# Usage
+
+1. Add the `ParallaxGen.exe` executable to whatever mod manager you use, then launch it via your mod manager.
+  1. For vortex, verify that `Run in Shell` and `Run Detached` are both enabled
+1. In the launcher UI verify that:
+  1. Data path is set correctly (sometimes custom modlists will use their own folder for this)
+  1. Game type is set correctly
+  1. Under conflict resolution, make sure you select the mod manager you are using, or `None` if you do not use either.
+    1. *NOTE*: For MO2, the instance folder is the location can be found by pressing the folder icon in the toolbar then "Open Instance Folder". It should have a `modorganizer.ini file in it`
+1. Click on `Start Patching` and wait, it shouldn't take more than 5-10 minutes, even for a big list.
+1. After patching is done, the console log will tell you where the output mod is (by default in the same location as `ParallaxGen.exe`). Install this as a mod using your mod manager.
+
+The installed mod should overwrite everything in your load order except DynDoLOD/TexGen outputs.
+
+# Patcher Order of Operations
+
+1. Bodyslide
+1. Synthesis
+1. ParallaxGen
+1. xLODGen (for terrain)
+1. TexGen
+1. DynDoLOD
+
+# Requirements
+
+## Runtime
 
 ParallaxGen is a tool for patching meshes - so on its own you won't need any mod requirements. You just need runtime requirements. These are:
 
@@ -7,7 +32,7 @@ ParallaxGen is a tool for patching meshes - so on its own you won't need any mod
 
 In order to see the shaders that ParallaxGen patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [True PBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
 
-# Engine
+## Engine
 
 ### ENBSeries Setup
 
