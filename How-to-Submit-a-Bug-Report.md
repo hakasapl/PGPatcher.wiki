@@ -13,7 +13,7 @@ Even with a 1000 mod list, this will only require 10 iterations so it is relativ
 
 ## Logs
 
-Please generate trace logging by adding `-vv` to your launch options for `ParallaxGen.exe` and regenerating your output. Then, in the same location as `ParallaxGen.exe` there will be a `log` folder. Please zip up that entire log folder and include it alongside any other relevant information such as screenshots when you file your bug report.
+Please generate trace logging by adding `-vv` to your launch options for `ParallaxGen.exe` and regenerating your output. **Prior to starting patching disable `Multithreading` under advanced options.** Sometimes multithreading causes confusion about what is actually relevant in the trace logs. Then, in the same location as `ParallaxGen.exe` there will be a `log` folder. Please zip up that entire log folder and include it alongside any other relevant information such as screenshots when you file your bug report.
 
 Launch Options in MO2:
 
