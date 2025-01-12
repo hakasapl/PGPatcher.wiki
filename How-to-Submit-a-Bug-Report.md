@@ -23,11 +23,11 @@ Launcher Options in Vortex:
 
 ![image](https://github.com/user-attachments/assets/69837e54-af8a-4e73-8d6b-109c63bff4c8)
 
-## For Crash-To-Desktop (CTD) issues of ParallaxGen?
+## For Crash-To-Desktop (CTD) issues of ParallaxGen
 
 If yes, make sure to attach the crash dump that should have generated in the log folder to your bug report.
 
-## For Crash-To-Desktop (CTD) issues IN-GAME caused by ParallaxGen?
+## For Crash-To-Desktop (CTD) issues IN-GAME caused by ParallaxGen
 
 First, validate that ParallaxGen is indeed the issue by disabling the output mod and verifying that the issue no longer occurs in-game.
 
