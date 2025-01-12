@@ -60,3 +60,7 @@ Why not Simplicity of Snow or BDS v2? Both of these use multipass techniquies fo
 
 ### PBR
 According to PBR mod authors [Better Dynamic Snow v3](https://www.nexusmods.com/skyrimspecialedition/mods/9121) should be used since Smplicity of Snow and BDS2 can cause visual issues when combined with PBR and they are not compatible with some PBR features like glint.
+
+## How to Update
+
+Unless specified on the mod page, you can keep your `cfg` folder and update everything else when ParallaxGen has an update. This will preserve your mod priority and any settings.
