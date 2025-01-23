@@ -25,6 +25,7 @@ Available patchers are:
 * `parallaxtocm`
 * `particlelightstolp`
 * `disablemlp`
+* `converttohdr`
 * `optimize`
 
 Any number of patchers can be chained together. For example to run truepbr and optimize, you could run `pgtools patch truepbr,optimize`
