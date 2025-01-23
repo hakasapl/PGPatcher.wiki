@@ -12,6 +12,8 @@
 
 The installed mod should overwrite everything in your load order except DynDoLOD/TexGen outputs.
 
+ParallaxGen **MUST BE LOADED LAST**, except for DynDoLOD/TexGen Outputs. I will not investigate a bug report if you do not have the ordering set this way. There are very limited times where I might tell you to load something after PG as a band-aid fix. **This is always because of a PG bug that I will fix and you should only do this for the version I tell you**
+
 # Patcher Order of Operations
 
 The various patchers should be run in this order. If it's not in the list order probably doesn't matter.
