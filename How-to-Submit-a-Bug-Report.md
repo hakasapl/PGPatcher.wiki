@@ -1,5 +1,10 @@
 Please include any and all relevant information in your bug report as outlined below. We can help figure out how to fix a bug (if it is confirmed to be one) much faster if you follow this page.
 
+## Verification
+
+1. Make sure ParallaxGen is the **last thing in your loose file order and plugin order** except for dyndolod/texgen.
+1. Make sure the issue you are experiencing is actually due to ParallaxGen by disabling the PG output and checking if it still happens or not.
+
 ## Minimum Reproducible
 
 You should define a minimum set of mods, if any, that are required to reproduce the bug you are reporting on. We can't hunt through your load orders here. A good technique to finding out which mod is causing the bug is to use the binary search method:
