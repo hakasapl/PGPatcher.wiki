@@ -16,6 +16,8 @@ ParallaxGen **MUST BE LOADED LAST**, except for DynDoLOD/TexGen Outputs. I will 
 
 **DO NOT** download prepatched meshes where possible. If a mod offers parallax meshes for example, stick with the vanilla meshes. This is because ParallaxGen can apply shaders to meshes, but it cannot remove shaders from meshes (unless it is to apply another shader type). Therefore you will run into less issues by using vanilla only meshes and letting ParallaxGen patch them for you.
 
+Conflict resolution is an important aspect of ParallaxGen. Read more about how that works [here](https://github.com/hakasapl/ParallaxGen/wiki/Mod-Priority).
+
 # Patcher Order of Operations
 
 The various patchers should be run in this order. If it's not in the list order probably doesn't matter.
