@@ -56,6 +56,7 @@ Some guidelines to follow for Complex Material mods:
 General rules to follow:
 * PBR texture swap JSONs should not be included in the main file if a corresponding patcher JSON exists.
 * ALL PBR textures must be prefixed with `textures/pbr` in their path. While it does work without doing this, PG expects this convention and won't work correctly without it.
+* DO NOT include ANY prepatched TXST records in your plugins. PG does this for you and expects existing TXST records to be non-PBR. You can still use TXST records, just don't prepatch them with PBR textures.
 
 Because PBR has many parameters, PG cannot patch for PBR from texture information only. This is why JSON files can be created to tell PG how to patch something for PBR.
 
