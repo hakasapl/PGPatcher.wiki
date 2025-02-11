@@ -1,4 +1,4 @@
-ParallaxGen has a robust system for determining which mod should be patching a given shape in a mesh. This system can be enabled by selecting any of the mod managers under the `Conflict Resolution` section of the launcher GUI. If this is not enabled ParallaxGen will always patch for the best shader (PBR > CM > Parallax), which can cause issues, therefore it is highly recommended to enable this.
+PG has a robust system for determining which mod should be patching a given shape in a mesh. This system can be enabled by selecting any of the mod managers under the `Conflict Resolution` section of the launcher GUI. If this is not enabled PG will always patch for the best shader (PBR > CM > Parallax), which can cause issues, therefore it is highly recommended to enable this.
 
 ## MO2 Users
 
