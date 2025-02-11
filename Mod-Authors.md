@@ -1,4 +1,4 @@
-This page will describe best practices for mod authors packaging their mods to work nicely with ParallaxGen.
+This page will describe best practices for mod authors packaging their mods to work nicely with PG.
 
 # General
 
@@ -25,14 +25,14 @@ This page will describe best practices for mod authors packaging their mods to w
 
 ## Packaging
 
-The ParallaxGen compatible variant of your mod **should not** contain:
+The PG compatible variant of your mod **should not** contain:
 
 * Any meshes except those that are custom made for a specific texture (for geometry and UV mapping, not for shader type)
   * Including meshes that could otherwise be patched can prevent users from using the meshes they want.
 * Any plugins that modify `TXST` or `MODL` records
   * PG will **NOT** patch a specific mesh if the user specifies that a non-special-shader mod (not Parallax, CM, or PBR) has higher priority than a special shader mod. This is intended to allow the user to use vanilla mods mixed with special shader mods. If the mod author includes edits to TXST records, it will be left alone and there would be a mismatch between the shader in the mesh and what the actual textures reflect. This is particularly important for PBR.
 
-The mod author could include an optional file on their page that includes the above items if the mod author would like to support non-ParallaxGen users as well. It is better and cleaner for the users to keep these files separate so PG users do not have to download the extra file.
+The mod author could include an optional file on their page that includes the above items if the mod author would like to support non-PG users as well. It is better and cleaner for the users to keep these files separate so PG users do not have to download the extra file.
 
 *NOTE:* Landscape and decal mods are an exception to the above since landscape isn't meshes. I don't think a user would want a different mod running their dirtcliffs than their landscapes so the above rules can be ignored for landscape mods.
 
