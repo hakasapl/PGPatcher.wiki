@@ -1,6 +1,6 @@
 # Usage
 
-1. Add the `ParallaxGen.exe` executable to whatever mod manager you use, then launch it via your mod manager.
+1. Add the `PGPatcher.exe` executable to whatever mod manager you use, then launch it via your mod manager.
   1. For vortex, verify that `Run in Shell` and `Run Detached` are both enabled
 1. In the launcher UI verify that:
   1. Data path is set correctly (sometimes custom modlists will use their own folder for this)
@@ -8,15 +8,15 @@
   1. Under conflict resolution, make sure you select the mod manager you are using, or `None` if you do not use either.
     1. *NOTE*: For MO2, the instance folder is the location can be found by pressing the folder icon in the toolbar then "Open Instance Folder". It should have a `modorganizer.ini file in it`
 1. Click on `Start Patching` and wait, it shouldn't take more than 5-10 minutes, even for a big list.
-1. After patching is done, the console log will tell you where the output mod is (by default in the same location as `ParallaxGen.exe`). Install this as a mod using your mod manager.
+1. After patching is done, the console log will tell you where the output mod is (by default in the same location as `PGPatcher.exe`). Install this as a mod using your mod manager.
 
 The installed mod should overwrite everything in your load order except DynDoLOD/TexGen outputs.
 
-ParallaxGen **MUST BE LOADED LAST**, except for DynDoLOD/TexGen Outputs. I will not investigate a bug report if you do not have the ordering set this way. If a mod author is telling you to put their meshes after PG, don't listen. It is always better to let PG manage everything. If you experience issues with doing it this way, tell me so I can see if it's a configuration issue on your end or a bug I need to fix in PG. There are very limited times where I might tell you to load something after PG as a band-aid fix. **This is always because of a PG bug that I will fix and you should only do this for the version I tell you**
+PG plugins **MUST BE LOADED LAST**, except for DynDoLOD/TexGen Outputs. I will not investigate a bug report if you do not have the ordering set this way. If a mod author is telling you to put their meshes after PG, don't listen. It is always better to let PG manage everything. If you experience issues with doing it this way, tell me so I can see if it's a configuration issue on your end or a bug I need to fix in PG. There are very limited times where I might tell you to load something after PG as a band-aid fix. **This is always because of a PG bug that I will fix and you should only do this for the version I tell you**
 
-**DO NOT** download prepatched meshes where possible. If a mod offers parallax meshes for example, stick with the vanilla meshes. This is because ParallaxGen can apply shaders to meshes, but it cannot remove shaders from meshes (unless it is to apply another shader type). Therefore you will run into less issues by using vanilla only meshes and letting ParallaxGen patch them for you.
+**DO NOT** download prepatched meshes where possible. If a mod offers parallax meshes for example, stick with the vanilla meshes. This is because PG can apply shaders to meshes, but it cannot remove shaders from meshes (unless it is to apply another shader type). Therefore you will run into less issues by using vanilla only meshes and letting PG patch them for you.
 
-Conflict resolution is an important aspect of ParallaxGen. Read more about how that works [here](https://github.com/hakasapl/ParallaxGen/wiki/Mod-Priority).
+Conflict resolution is an important aspect of PG. Read more about how that works [here](https://github.com/hakasapl/PG/wiki/Mod-Priority).
 
 # Patcher Order of Operations
 
@@ -24,7 +24,7 @@ The various patchers should be run in this order. If it's not in the list order 
 
 1. Bodyslide
 1. Synthesis
-1. ParallaxGen (Keep PG output enabled for the rest of this list!)
+1. PG (Keep PG output enabled for the rest of this list!)
 1. xLODGen (for terrain)
 1. TexGen
 1. DynDoLOD
@@ -33,12 +33,12 @@ The various patchers should be run in this order. If it's not in the list order 
 
 ## Runtime
 
-ParallaxGen is a tool for patching meshes - so on its own you won't need any mod requirements. You just need runtime requirements. These are:
+PG is a tool for patching meshes - so on its own you won't need any mod requirements. You just need runtime requirements. These are:
 
 1. [.NET Runtime 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 1. [VCRedist x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
 
-In order to see the shaders that ParallaxGen patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [True PBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
+In order to see the shaders that PG patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [True PBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
 
 ## Engine
 
@@ -51,7 +51,7 @@ After installing ENBSeries and a preset, you will need to open `enbseries.ini` a
 
 # Snow
 
-It is generally recommended to use a snow mod with ParallaxGen for the best visuals and compatibility.
+It is generally recommended to use a snow mod with PG for the best visuals and compatibility.
 
 ### Parallax shaders
 If you plan on using just parallax shaders you need to use either of these mods for the parallax effect on snowy shapes:
@@ -60,13 +60,13 @@ If you plan on using just parallax shaders you need to use either of these mods 
 1. [Better Dynamic Snow v2](https://www.nexusmods.com/skyrimspecialedition/mods/9121)
 
 ### Complex material
-Using complex material shaders is recommended over parallax shaders and can be accomplished by installing complex material mods and checking the `Upgrade Parallax to Complex Material` option in ParallaxGen. With complex material it is recommended to use [Better Dynamic Snow v3](https://www.nexusmods.com/skyrimspecialedition/mods/9121)
+Using complex material shaders is recommended over parallax shaders and can be accomplished by installing complex material mods and checking the `Upgrade Parallax to Complex Material` option in PG. With complex material it is recommended to use [Better Dynamic Snow v3](https://www.nexusmods.com/skyrimspecialedition/mods/9121)
 
-Why not Simplicity of Snow or BDS v2? Both of these use multipass techniquies for snow cover. The snow floats on top of the parallax effect and thus can look bad particularly on parallax mountains. Using one of these mods was necessary in the past because singlepass snow is not compatible with parallax, but with ParallaxGen you can convert to complex material, which is compatible.
+Why not Simplicity of Snow or BDS v2? Both of these use multipass techniquies for snow cover. The snow floats on top of the parallax effect and thus can look bad particularly on parallax mountains. Using one of these mods was necessary in the past because singlepass snow is not compatible with parallax, but with PG you can convert to complex material, which is compatible.
 
 ### PBR
 According to PBR mod authors [Better Dynamic Snow v3](https://www.nexusmods.com/skyrimspecialedition/mods/9121) should be used since Smplicity of Snow and BDS2 can cause visual issues when combined with PBR and they are not compatible with some PBR features like glint.
 
 ## How to Update
 
-Unless specified on the mod page, you can keep your `cfg` folder and update everything else when ParallaxGen has an update. This will preserve your mod priority and any settings.
+Unless specified on the mod page, you can keep your `cfg` folder and update everything else when PG has an update. This will preserve your mod priority and any settings.
