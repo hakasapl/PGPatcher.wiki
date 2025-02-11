@@ -1,1 +1,1 @@
-Welcome to the ParallaxGen wiki!
+Welcome to the PG wiki!
