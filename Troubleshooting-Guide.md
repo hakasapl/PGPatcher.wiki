@@ -47,10 +47,10 @@ Some examples:
 <img src="https://github.com/user-attachments/assets/0c24192a-9bc8-4fec-8c6d-0760846ee982" alt="drawing" width="500"/>
 <img src="https://github.com/user-attachments/assets/c36cacd3-8d9d-4c00-bf46-85293bba2fd7" alt="drawing" width="500"/>
 
-All of these examples are a result of your PG mod priority order not being set correctly. Please follow the guidance of [this page](https://github.com/hakasapl/ParallaxGen/wiki/Mod-Priority) to make sure you are setting up your priority order correctly.
+All of these examples are a result of your PG mod priority order not being set correctly. Please follow the guidance of [this page](https://github.com/hakasapl/PG/wiki/Mod-Priority) to make sure you are setting up your priority order correctly.
 
 For these cases it can also help to see the warnings that are posted at the end of mesh generation, which tell you if assets from different mods are used together. You should verify that everything there is as it should be, and if it's not, you can resolve it by adjusting your priority order.
 
 ### Still have issues after all this?
 
-Please file a bug report either on [github](https://github.com/hakasapl/ParallaxGen/issues) or on [nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946). **Follow the bug report instructions [here](https://github.com/hakasapl/ParallaxGen/wiki/How-to-Submit-a-Bug-Report)**
+Please file a bug report either on [github](https://github.com/hakasapl/PG/issues) or on [nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946). **Follow the bug report instructions [here](https://github.com/hakasapl/PG/wiki/How-to-Submit-a-Bug-Report)**
