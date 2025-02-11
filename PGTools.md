@@ -1,6 +1,6 @@
-PGTools is a companion EXE CLI tool that makes use of the same backend as ParallaxGen.exe.
+PGTools is a companion EXE CLI tool that makes use of the same backend as PGPatcher.exe.
 
-To get set up, I recommend adding the ParallaxGen install directory to your PATH.
+To get set up, I recommend adding the PG install directory to your PATH.
 
 1. You can do this by search `Environment variables` in your start menu and choosing the `edit the system environment variables` app.
 1. From there click on `Environment Variables`.
