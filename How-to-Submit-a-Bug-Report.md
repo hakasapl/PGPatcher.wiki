@@ -11,7 +11,7 @@ First check `Advanced Options`. Then check the `Enable Diagnostics` option. Afte
 
 ## Mesh Identification
 
-If the issue is with a specific mesh in-game, it is important to note which mesh it is in your bug report. You can find this information using the mod [More Informative Console](https://www.nexusmods.com/skyrimspecialedition/mods/19250). When you click on an object in-game it will tell you the mesh in the top left corner. Please include this mesh file from the PG output if it exists in your bug report.
+If the issue is with a specific mesh in-game, it is important to note which mesh it is in your bug report. You can find this information using the mod [More Informative Console](https://www.nexusmods.com/skyrimspecialedition/mods/19250). When you click on an object in-game it will tell you the mesh in the top left corner. Please include this mesh file from the PG output if it exists in your bug report and specify the full path of the NIF in your report as well. Remember that PG sometimes duplicates meshes. You should hold shift while hovering over the NIF file in more informative console and it will give you the full path.
 
 ## For Crash-To-Desktop (CTD) issues of PG
 
