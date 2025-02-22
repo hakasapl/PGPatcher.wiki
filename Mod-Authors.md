@@ -79,6 +79,29 @@ You should create a JSON file named whatever you want in the `PBRNIFPatcher` fol
 ]
 ```
 
+You can also define defaults which will be applied to every entry unless also defined in the entry like so:
+```json
+{
+"default": {
+    "vertex_color_lum_mult": 1.5
+},
+"entries": [
+    {
+        "texture": "fern01", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
+        "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
+    },
+    {
+        "texture": "fern02", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
+        "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
+    },
+    {
+        "texture": "mushroom01", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
+        "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
+    }
+]
+}
+```
+
 **NOTE:** PG will **NOT** patch a shape if any texture set from the result of your combined JSON objects in a given match does not exist.
 
 The following fields are available for each JSON object:
@@ -116,6 +139,10 @@ Smooths the normals (and removes doubled vertices) where the angle is less extre
 `"vertex_colors": true/false`
 
 Enable or disable vertex colors, useful if the mesh used vertex colors to change the colors of the old textures
+
+`"vertex_color_lum_mult": 0.0`
+
+Multiply luminance of vertex colors by this value (1.0 does nothing, which is the default).
 
 `"specular_level": 0.0`
 
