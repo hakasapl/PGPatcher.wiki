@@ -142,7 +142,15 @@ Enable or disable vertex colors, useful if the mesh used vertex colors to change
 
 `"vertex_color_lum_mult": 0.0`
 
-Multiply luminance of vertex colors by this value (1.0 does nothing, which is the default).
+First convert RGB of vertex color to HSV, then apply the formula `1-(1-ORIGINAL_L)*vertex_color_lum_mult`
+
+`"vertex_color_sat_mult": 0.0`
+
+First convert RGB of vertex color to HSV, then apply the formula `ORIGINAL_S * vertex_color_sat_mult`. Result is clamped between `0.0` and `1.0`
+
+`"zbuffer_write": true/false`
+
+Apples the zbuffer_write shader flag if true
 
 `"specular_level": 0.0`
 
