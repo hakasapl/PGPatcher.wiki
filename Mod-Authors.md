@@ -10,7 +10,7 @@ This page will describe best practices for mod authors packaging their mods to w
 | ------------ | ------ |
 | Diffuse      | `_d.dds` or `.dds` |
 | Normal       | `_n.dds` |
-| Mean Square Normal | `_msn.dds` |
+| Model Space Normal | `_msn.dds` |
 | Glow         | `_g.dds` |
 | Skin Tint    | `_sk.dds` |
 | Height       | `_p.dds` |
