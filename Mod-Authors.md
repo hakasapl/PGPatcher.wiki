@@ -210,7 +210,7 @@ Enabling this will enable glow and add `<prefix>_g.dds` to slot 3.
 
 Set the emissive scale in the shader.
 
-`"emissive_color": [0, 0, 0]`
+`"emissive_color": [0, 0, 0, 0]`
 
 Set the emissive color in the shader.
 
