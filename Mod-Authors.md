@@ -49,7 +49,9 @@ Parallax doesn't need anything special, just make height maps and follow correct
 Some guidelines to follow for Complex Material mods:
 * Follow standard naming conventions (`_m.dds`) preferred
 * PG will apply a dynamic cubemap on anything CM, keep that in mind while developing your mod
-* PG will set the environment map scale to `1.0` for every mesh patched with complex material. You will need to adjust your red channel accordingly to match this.
+* PG will set the environment map scale to `1.0` for every mesh patched with complex material. Adjust your texture accordingly.
+* PG will set the specular strength to `1.0` for every mesh patched with complex material. Adjust your texture accordingly.
+* PG will set specular color to white IF you have metalness (blue channel) in your texture
 
 ## PBR
 
