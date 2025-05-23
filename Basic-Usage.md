@@ -1,6 +1,6 @@
 # Usage
 
-1. Extract the downloaded zip file's contents to a location of your choice, not in the Skyrim data directory. The extracted files will have the file `PGPatcher.exe` in it.
+1. Extract the downloaded zip file's contents to a location of your choice, not in your game's data directory. The extracted files will have the file `PGPatcher.exe` in it.
 1. Add the `PGPatcher.exe` executable to whatever mod manager you use, then launch it via your mod manager.
   1. For vortex, verify that `Run in Shell` and `Run Detached` are both enabled
 1. In the launcher UI verify that:
