@@ -2,12 +2,12 @@
 
 1. Extract the downloaded zip file's contents to a location of your choice, not in your game's data directory. The extracted files will have the file `PGPatcher.exe` in it.
 1. Add the `PGPatcher.exe` executable to whatever mod manager you use, then launch it via your mod manager.
-  1. For vortex, verify that `Run in Shell` and `Run Detached` are both enabled
+    1. For vortex, verify that `Run in Shell` and `Run Detached` are both enabled
 1. In the launcher UI verify that:
-  1. Data path is set correctly (sometimes custom modlists will use their own folder for this)
-  1. Game type is set correctly
-  1. Under conflict resolution, make sure you select the mod manager you are using, or `None` if you do not use either.
-    1. *NOTE*: For MO2, the instance folder is the location can be found by pressing the folder icon in the toolbar then "Open Instance Folder". It should have a `modorganizer.ini file in it`
+    1. Data path is set correctly (sometimes custom modlists will use their own folder for this)
+    1. Game type is set correctly
+    1. Under conflict resolution, make sure you select the mod manager you are using, or `None` if you do not use either.
+        1. *NOTE*: For MO2, the instance folder is the location can be found by pressing the folder icon in the toolbar then "Open Instance Folder". It should have a `modorganizer.ini file in it`
 1. Click on `Start Patching` and wait, it shouldn't take more than 5-10 minutes, even for a big list.
 1. After patching is done, the console log will tell you where the output mod is (by default in the same location as `PGPatcher.exe`). Install this as a mod using your mod manager.
 
