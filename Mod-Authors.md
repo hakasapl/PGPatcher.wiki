@@ -140,15 +140,15 @@ Smooths the normals (and removes doubled vertices) where the angle is less extre
 
 `"vertex_colors": true/false`
 
-Enable or disable vertex colors, useful if the mesh used vertex colors to change the colors of the old textures
+Enable or disable vertex colors, useful if the mesh used vertex colors to change the colors of the old textures.
 
 `"vertex_color_lum_mult": 0.0`
 
-First convert RGB of vertex color to HSV, then apply the formula `1-(1-ORIGINAL_L)*vertex_color_lum_mult`
+First convert RGB of vertex color to HSV, then apply the formula `1-(1-ORIGINAL_L)*vertex_color_lum_mult`. Used to reduce vertex darkening. Setting this to 0.0 will remove vertex darkening completely. Setting it to 0.5 will reduce the darkening in all vertices as per the formular.
 
 `"vertex_color_sat_mult": 0.0`
 
-First convert RGB of vertex color to HSV, then apply the formula `ORIGINAL_S * vertex_color_sat_mult`. Result is clamped between `0.0` and `1.0`
+First convert RGB of vertex color to HSV, then apply the formula `ORIGINAL_S * vertex_color_sat_mult`. Result is clamped between `0.0` and `1.0`. 
 
 `"zbuffer_write": true/false`
 
