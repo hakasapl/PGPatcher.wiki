@@ -38,7 +38,7 @@ The mod author could include an optional file on their page that includes the ab
 
 ## Ignoring Specific Shapes
 
-If you ship a mesh with your mod you have the option to tell PG *NOT* to patch a shape in that mesh for a specific material. This should only be done if that particular shape should never be patched even if a different mod supplies different textures for it. To do this you need to add a `NiBooleanExtraData` block to either the shape or the `BSLightingShaderProperty` named `PG_IGNORE` with the boolean data being set to `1` (true). If these conditions are met PG will ignore this shape. See nifskope screenshot below.
+If you ship a mesh with your mod you have the option to tell PG *NOT* to patch a shape in that mesh for a specific material. **This should only be done if that particular shape should never be patched even if a different mod supplies different textures for it. PLEASE ONLY USE THIS SPARINGLY WHERE REQUIRED! Don't ruin other people's modlists because you tell PG to ignore everything.** To do this you need to add a `NiBooleanExtraData` block to either the shape or the `BSLightingShaderProperty` named `PG_IGNORE` with the boolean data being set to `1` (true). If these conditions are met PG will ignore this shape. See nifskope screenshot below.
 
 <img width="558" alt="BF8FB427-F360-418C-B1AF-B3852D8891E3" src="https://github.com/user-attachments/assets/9f195868-63bc-480d-b6aa-571fd3735076" />
 
