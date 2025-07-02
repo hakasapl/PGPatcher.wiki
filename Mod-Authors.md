@@ -22,6 +22,7 @@ This page will describe best practices for mod authors packaging their mods to w
 | Subsurface Tint | `_s.dds` |
 | Coat Normal Roughness | `_cnr.dds` |
 | Backlight | `_b.dds`, `_bl.dds` |
+| Hair Flow Map | `_flow.dds` |
 
 ## Packaging
 
