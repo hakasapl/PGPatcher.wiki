@@ -68,16 +68,16 @@ Should you choose to do so, you can include a JSON file alongside your environme
 
 ```jsonc
 {
-    "specular_enabled": true/false
-    "specular_color": [ 1.0, 1.0, 1.0 ]
-    "specular_strength": 1.0
-    "glossiness": 80
-    "environment_map_scale": 1.0
-    "dynamic_cubemap": true  // When false, PG will leave whatever cubemap is in the slot already instead of replacing with dynamic
+    "specular_enabled": true,
+    "specular_color": [ 1.0, 1.0, 1.0 ],
+    "specular_strength": 1.0,
+    "glossiness": 80,
+    "environment_map_scale": 1.0,
+    "dynamic_cubemap": true,  // When false, PG will leave whatever cubemap is in the slot already instead of replacing with dynamic
 }
 ```
 
-You do not need all of the fields. Any you include will act as overrides.
+You do not need all of the fields. Any you include will act as overrides. When not specified, the same defaults as always are applied for these properties.
 
 ## PBR
 
