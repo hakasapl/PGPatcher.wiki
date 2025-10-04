@@ -60,6 +60,25 @@ Some guidelines to follow for Complex Material mods:
 * PG will set the specular strength to `1.0` for every mesh patched with complex material. Adjust your texture accordingly.
 * PG will set specular color to white IF you have metalness (blue channel) in your texture
 
+### Complex Material Metadata
+
+**ONLY AVAILABLE IN VERSION 0.9.0 AND NEWER**
+
+Should you choose to do so, you can include a JSON file alongside your environment mask file named the same and in the same folder. For example if your file is `textures/folderA/texture_m.dds`, the JSON would be `textures/folderA/texture_m.json`. The file supports the following schema:
+
+```jsonc
+{
+    "specular_enabled": true/false
+    "specular_color": [ 1.0, 1.0, 1.0 ]
+    "specular_strength": 1.0
+    "glossiness": 80
+    "environment_map_scale": 1.0
+    "dynamic_cubemap": true  // When false, PG will leave whatever cubemap is in the slot already instead of replacing with dynamic
+}
+```
+
+You do not need all of the fields. Any you include will act as overrides.
+
 ## PBR
 
 General rules to follow:
