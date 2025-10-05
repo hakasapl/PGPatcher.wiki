@@ -73,7 +73,7 @@ Should you choose to do so, you can include a JSON file alongside your environme
     "specular_strength": 1.0,
     "glossiness": 80,
     "environment_map_scale": 1.0,
-    "dynamic_cubemap": true,  // When false, PG will leave whatever cubemap is in the slot already instead of replacing with dynamic
+    "dynamic_cubemap": true
 }
 ```
 
