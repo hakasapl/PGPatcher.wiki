@@ -1,13 +1,27 @@
 PG has a robust system for determining which mod should be patching a given shape in a mesh. This system can be enabled by selecting any of the mod managers under the `Conflict Resolution` section of the launcher GUI. If this is not enabled PG will always patch for the best shader (PBR > CM > Parallax), which can cause issues, therefore it is highly recommended to enable this.
 
-## MO2 Users
+## Why is this even needed!? I already have enough load orders to deal with!
 
-MO2 users have the option to use MO2's loose file order as the PG order, meaning mods that are higher priority in MO2 would win over mods that are lower priority in MO2. This can be convenient so you don't have to maintain two orders. The challenge is that mods may conflict with each other even if **none of their loose files conflict**. That means there is not a great way to actually see when conflicts exist. However, this option can always be temporarily disabled to get visibility into this. With this option enabled the conflict resolution GUI will **NOT** appear as defined below.
+That's fair, but this is the only way unfortunately. Let me give an example. Let's say you have 4 mods which provide the following textures:
+* Mod A provides `example_m.dds` <-- A complex material environment mask texture
+* Mod B provides `example_p.dds` <-- A parallax height map texture
+* Mod C provides `example_em.dds` <-- A complex material environment mask texture but named differently
+* Mod D provides `example.json` <-- A pbr json that matches example.dds diffuse
+
+All 4 of these mods in theory DO NOT conflict in loose files because they all have different named files and types, HOWEVER, PGPatcher has to decide what to patch from these 4 because all 4 match the diffuse `example.dds` and the normal `example_n.dds`. This is where the priority order comes in. Depending on which mod wins in that list you configure, PGPatcher will know which one to patch.
 
 ## Conflict Resolution
 
-Somewhere during the patching process, a new window will appear which will ask the user to sort their mods in the priority order they want. Higher number wins, where the number is the third column in this window.
+Somewhere during the patching process, a new window will appear which will ask the user to sort their mods in the priority order they want. It will look something like this:
 
-![image](https://github.com/user-attachments/assets/82530e5f-9f2c-4116-8696-c8da6fa8cbd1)
+<img src="https://github.com/user-attachments/assets/32c802bf-28ea-4eb4-9bf0-1785884678e0" width="400">
 
-You can sort this however you want, and PG will patch accordingly. Please note that if a given mod has higher priority than another mod in PG, **you must also allow that mod to win your loose file order over the other mod**, or complications can occur.
+There are several components to this GUI.
+
+### Mod Priority
+
+You can drag and drop mods in the list to configure where you want them in your priority. Mods at the top win over mods below them. Alternatively, if you are a MO2 user you have the option to enable the checkbox `Lock to MO2 Loose File Order`. This will prevent you from dragging any mods, but it will lock the order to the order you have in MO2, which is often what users want and this is therefore enabled by default. As vortex does not use an explicit mapping like this and does not expose loose file rules at all, that option is not available for vortex users.
+
+### Mod Enabling
+
+PGPatcher by default will enable every mod that has parallax, complex material, or PBR assets. You have the option of disabling any of those mods which will prevent PGPatcher from considering files in those mods when patching meshes. HOWEVER, please note that meshes included the mod will STILL BE PATCHED, only the mod cannot be a source of a mesh patch that PGPatcher does.
