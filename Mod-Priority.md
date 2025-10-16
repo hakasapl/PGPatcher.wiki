@@ -25,3 +25,5 @@ You can drag and drop mods in the list to configure where you want them in your 
 ### Mod Enabling
 
 PGPatcher by default will enable every mod that has parallax, complex material, or PBR assets. You have the option of disabling any of those mods which will prevent PGPatcher from considering files in those mods when patching meshes. HOWEVER, please note that meshes included the mod will STILL BE PATCHED, only the mod cannot be a source of a mesh patch that PGPatcher does.
+
+Vanilla mods but those that have assets show up in meshes are also in the list but are disabled by default. You should enable any of those mods where you do not have parallax/CM/PBR variants of them already in the list. This will tell PGPatcher that you don't want one of the other mods to overwrite a vanilla mod even though it is not a special shader.
