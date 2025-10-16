@@ -8,9 +8,9 @@
     1. Game type is set correctly
     1. Under conflict resolution, make sure you select the mod manager you are using, or `None` if you do not use either.
         1. *NOTE*: For MO2, the instance folder is the location can be found by pressing the folder icon in the toolbar then "Open Instance Folder". It should have a `modorganizer.ini file in it`
-    1. Set your output directory. I would recommend setting this to an empty mod folder like `PGPatcher_Output` directly, and unchecking the zip option. This will allow you to update your previous output automatically without having to reinstall every time.
+    1. Set your output directory. I would recommend setting this to an empty mod folder like `PGPatcher_Output` directly, and unchecking the zip option. This will allow you to update your previous output automatically without having to reinstall every time. Keep in mind that the mod must be disabled in your mod manager prior to running PGPatcher.
 1. Click on `Start Patching` and wait, it shouldn't take more than 5-10 minutes, even for a big list.
-1. After patching is done, the console log will tell you where the output mod is (by default in the same location as `PGPatcher.exe`). Install this as a mod using your mod manager.
+1. After patching is done, either install as a mod, or skip this step if you set your output folder to a mod folder already, just enable the mod.
 
 The installed mod should overwrite everything in your load order except DynDoLOD/TexGen outputs.
 
