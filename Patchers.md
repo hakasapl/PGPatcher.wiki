@@ -40,13 +40,9 @@ This patcher will upgrade any base parallax material to complex material, where 
 
 Post patchers are run on meshes after shader patchers have set the material for the shape.
 
-### Optimize Meshes
+### Disable Pre-Patched Materials
 
-This patcher will run a few optimizations on the mesh before saving. This includes:
-* Updating bounds for each shape
-* Deleting any unreferenced blocks
-
-This can sometimes result in invisible meshes, your mileage may vary.
+This patcher will unpatch prepatched meshes where needed. Essentially the same functionality as auto parallax, but offline, and it works for both parallax and complex material, not just parallax.
 
 ## Fix Vanilla Subsurface Scattering
 
