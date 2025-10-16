@@ -24,6 +24,8 @@ This page will describe best practices for mod authors packaging their mods to w
 | Backlight | `_b.dds`, `_bl.dds` |
 | Hair Flow Map | `_flow.dds` |
 
+**NOTE** If you modify the UV on a mesh to work with your texture specifically, YOU SHOULD PUT YOUR TEXTURE IN A UNIQUE PATH! PGPathcher nor anything else has no way of determining what goes with what so if you do this it is foolproof.
+
 ## Packaging
 
 The PG compatible variant of your mod **should not** contain:
