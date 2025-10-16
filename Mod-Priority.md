@@ -16,6 +16,8 @@ Somewhere during the patching process, a new window will appear which will ask t
 
 <img src="https://github.com/user-attachments/assets/32c802bf-28ea-4eb4-9bf0-1785884678e0" width="400">
 
+New mods (mods that PGPatcher didn't find before) show in a slight blue tint. When you select a mod, other mods highlighted in green are OVERRIDDEN by the selected mod, and vice versa with red. This is the model MO2 follows.
+
 There are several components to this GUI.
 
 ### Mod Priority
