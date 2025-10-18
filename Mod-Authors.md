@@ -87,6 +87,7 @@ You do not need all of the fields. Any you include will act as overrides. When n
 
 If you are including prepatched meshes or alternate texture records in plugins for your PBR mod, please ensure the following:
 
+* First of all, try not to if at all possible.
 * PBR textures are in the `pbr` subfolder (`textures/pbr/whatever`)
 * IF your textures are replacing vanilla textures, ensure that the path of your new PBR diffuse and normal are IDENTICAL to the vanilla variants EXCEPT for the `pbr` folder at the beginning of the path.
 * You have a pbrnifpatcher json that will match to your prepatched texture set (whether in NIF or plugin) if `pbr` folder is removed from the diffuse/normal slots. PG will remove this part and then check if a json exists that matches it.
