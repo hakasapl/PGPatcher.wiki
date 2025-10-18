@@ -91,7 +91,8 @@ If you are including prepatched meshes or alternate texture records in plugins f
 * IF your textures are replacing vanilla textures, ensure that the path of your new PBR diffuse and normal are IDENTICAL to the vanilla variants EXCEPT for the `pbr` folder at the beginning of the path.
 * You have a pbrnifpatcher json that will match to your prepatched texture set (whether in NIF or plugin) if `pbr` folder is removed from the diffuse/normal slots. PG will remove this part and then check if a json exists that matches it.
 
-General rules to follow:
+### General Rules
+
 * PBR texture swap JSONs should not be included in the main file if a corresponding patcher JSON exists.
 * ALL PBR textures must be prefixed with `textures/pbr` in their path.
 * DO NOT include ANY prepatched TXST records in your plugins. PG does this for you and expects existing TXST records to be non-PBR. You can still use TXST records, just don't prepatch them with PBR textures.
