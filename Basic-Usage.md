@@ -24,6 +24,10 @@ After installing ENBSeries and a preset, you will need to open `enbseries.ini` a
 1. `EnableComplexMaterial=true`
 1. `EnableDynamicCubemap=true`
 
+### Community Shaders Setup
+
+In the CS menu, ensure that `Complex Material` is enabled under `Extended Materials`. This is the default.
+
 # Usage
 
 1. Install the PGPatcher archive as a mod
