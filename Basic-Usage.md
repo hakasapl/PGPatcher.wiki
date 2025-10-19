@@ -1,3 +1,29 @@
+# Requirements
+
+## Hardware
+
+PGPatcher is heavily multithreaded and has a lot of random IOPS. This means that the runtime will be slow on an HDD, like REALLY REALLY slow (usually something like 10x the runtime over an SSD). Therefore, an SSD is HIGHLY recommended for your modlist.
+
+## Runtime
+
+You just need runtime requirements. These are:
+
+1. [.NET Runtime 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+1. [VCRedist x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
+
+In order to see the shaders that PG patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [True PBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
+
+## Engine
+
+### ENBSeries Setup
+
+After installing ENBSeries and a preset, you will need to open `enbseries.ini` and set the following items in the file:
+
+1. `EnableComplexParallax=true`
+1. `EnableComplexParallaxShadows=true`
+1. `EnableComplexMaterial=true`
+1. `EnableDynamicCubemap=true`
+
 # Usage
 
 1. Install the PGPatcher archive as a mod
@@ -30,28 +56,6 @@ The various patchers should be run in this order. If it's not in the list order 
 1. xLODGen (for terrain)
 1. TexGen
 1. DynDoLOD
-
-# Requirements
-
-## Runtime
-
-You just need runtime requirements. These are:
-
-1. [.NET Runtime 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
-1. [VCRedist x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
-
-In order to see the shaders that PG patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [True PBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
-
-## Engine
-
-### ENBSeries Setup
-
-After installing ENBSeries and a preset, you will need to open `enbseries.ini` and set the following items in the file:
-
-1. `EnableComplexParallax=true`
-1. `EnableComplexParallaxShadows=true`
-1. `EnableComplexMaterial=true`
-1. `EnableDynamicCubemap=true`
 
 ## How to Update
 
