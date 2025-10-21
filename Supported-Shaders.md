@@ -24,6 +24,8 @@ Some examples of complex parallax mods are:
 
 Terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. Most terrain does not use meshes in the traditional sense so PG does not touch it. However, some parts of terrain, such as dirt cliffs, are regular meshes and PG will patch them. In addition, often mods like [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) modify TXST records. PG will update those records in its own plugin if required.
 
+**NOTE** (shameless self plug) [Terrain Helper](https://www.nexusmods.com/skyrimspecialedition/mods/143149) should be used for terrain parallax now instead of TPBF or legacy terrain.
+
 # Complex Material
 
 Complex parallax is still limited for these reasons:
