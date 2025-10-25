@@ -20,6 +20,8 @@ This is the meat of this tool. It contains all of the library code required to r
 * `ParallaxGenDirectory` - A superclass of `BethesdaDirectory`, adds some additional helper functions for PGPatcher specific operations, mainly like mapping textures from NIFs.
 * `ParallaxGenPlugin` - 
 
+### PGMutagen
+
 ### PGPatcher
 
 This is the module that produces the main `PGPatcher.exe` file. It is responsible for:
