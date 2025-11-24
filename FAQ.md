@@ -17,7 +17,7 @@ There are several reasons why you might get an undesirable result. These can be:
 
 Yes it does. PGPatcher is a dynamic patcher and if there exists a mesh in its output then it found a reason to patch it. This depends on your selected patchers and the mods in your load order. PGPatcher is not just about parallax/CM/PBR, some of the general purpose patchers have wider matching criteria. That being said, the reason PGPatcher patched a mesh may in itself be a bug so you are welcome to file a bug report for further investigation.
 
-## Isn't is better for mod authors to make the meshes?
+## Isn't it better for mod authors to make the meshes?
 
 No. Enabling shaders on meshes is entirely deterministic and you can think of it as a set of "switches" in meshes. Mod authors should only provide meshes for convenience, it will always be better to patch your own meshes with a utility like PG so that any mesh improvement/fixes you may have get patched automatically.
 
