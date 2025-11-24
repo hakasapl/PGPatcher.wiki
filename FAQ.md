@@ -13,6 +13,14 @@ There are several reasons why you might get an undesirable result. These can be:
 * You have your PGPatcher priority order set wrong in relation to your loose file order. See [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Priority) for details.
 * There is a bug in PGPatcher - software is software and this case is ALWAYS possible. It is critically important that you file detailed bug reports for cases like this so we can figure out what is going on. [How to submit a bug report](https://github.com/hakasapl/PGPatcher/wiki/How-to-Submit-a-Bug-Report)
 
+### Why is PGPatcher touching XYZ mesh!? It has no reason to!?
+
+Yes it does. PGPatcher is a dynamic patcher and if there exists a mesh in its output then it found a reason to patch it. This depends on your selected patchers and the mods in your load order. PGPatcher is not just about parallax/CM/PBR, some of the general purpose patchers have wider matching criteria. That being said, the reason PGPatcher patched a mesh may in itself be a bug so you are welcome to file a bug report for further investigation.
+
 ### Isn't is better for mod author's to make the meshes?
 
 No. Enabling shaders on meshes is entirely deterministic and you can think of it as a set of "switches" in meshes. Mod authors should only provide meshes for convenience, it will always be better to patch your own meshes with a utility like PG so that any mesh improvement/fixes you may have get patched automatically.
+
+### Why is PGPatcher overriding Light Placer jsons?
+
+This is because whenever PGPatcher creates a duplicate mesh, it will update LP jsons with those meshes so that they also get relevant lights. It doesn't modify any lights themselves, just the mesh rules.
