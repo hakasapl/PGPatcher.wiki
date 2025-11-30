@@ -1,5 +1,7 @@
 PGTools is a companion EXE CLI tool that makes use of the same backend as PGPatcher.exe.
 
+## CLI Usage
+
 To get set up, I recommend adding the PG install directory to your PATH.
 
 1. You can do this by search `Environment variables` in your start menu and choosing the `edit the system environment variables` app.
@@ -8,7 +10,22 @@ To get set up, I recommend adding the PG install directory to your PATH.
 1. Add the PG install location as a line item and press okay
 1. The next time you open a terminal `pgtools` will be an available command now
 
-## Running Patchers
+## Shortcut Usage
+
+For those that prefer not to use the CLI, see this section.
+
+Set up a test folder with the following sub folders:
+* meshes - any meshes you want to process
+* textures - any textures you want to process
+* PBRNifPatcher - if you want to use patch truepbr and are using PBR jsons
+
+1. Create a shortcut of PGtools in that test folder
+1. Right click the new shortcut and click properties
+    1. Put the path to your test folder into the "run in" field.
+    1. In the shortcut target, define any CLI arguments after pgpatcher.exe. For example: `D:\Mods\Skyrim\PGPatcher\pgtools.exe patch fixeffectlightingcs,truepbr[no_path_check],hairflowmap`
+1. Run the shortcut by double clicking, a PGPatcher_Output folder will be created in the same folder
+
+## CLI Argument Usage
 
 PGTools can run any of the patchers on a local folder. For now it will only read loose files and all relevant files must be in the directory you are running from (including meshes you want to be patched and the relevant textures).
 
@@ -36,5 +53,3 @@ Available patchers are:
 Any number of patchers can be chained together. For example to run truepbr and optimize, you could run `pgtools patch truepbr,optimize`
 
 `--help` should work for all subcommands as well.
-
-Should you want a simple EXE you can click and it always runs the same thing and you can copy it anywhere, just make a shortcut to pgtools.exe in Windows and add any required arguments in its properties. You should also change the run from field to wherever you are putting the shortcut.
