@@ -25,7 +25,7 @@ Set up a test folder with the following sub folders:
     1. In the shortcut target, define any CLI arguments after pgpatcher.exe. For example: `D:\Mods\Skyrim\PGPatcher\pgtools.exe patch fixeffectlightingcs,truepbr[no_path_check],hairflowmap`
 1. Run the shortcut by double clicking, a PGPatcher_Output folder will be created in the same folder
 
-## CLI Argument Usage
+## Commandline Arguments
 
 PGTools can run any of the patchers on a local folder. For now it will only read loose files and all relevant files must be in the directory you are running from (including meshes you want to be patched and the relevant textures).
 
