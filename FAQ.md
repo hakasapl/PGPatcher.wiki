@@ -25,3 +25,7 @@ No. Enabling shaders on meshes is entirely deterministic and you can think of it
 ## Why is PGPatcher overriding Light Placer jsons?
 
 This is because whenever PGPatcher creates a duplicate mesh, it will update LP jsons with those meshes so that they also get relevant lights. It doesn't modify any lights themselves, just the mesh rules.
+
+## Why does this break my ore veins?
+
+Ore veins have the same diffuse/normal maps in Skyrim and they use the cubemap to reveal the underlying texture through a mask to get the effect which is somewhat nonstandard for environment mapping. This is an issue the mod author of your ore texture would have to resolve. Either they should not include textures for ore veins, or they should make new meshes with a unique diffuse/normal map for each vein type - this will cause PGPatcher to match those instead.
