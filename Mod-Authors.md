@@ -204,9 +204,9 @@ Set the roughness scale in the shader.
 
 Experimental, scales the uvs to keep the pixel density constant on average
 
-`"uv_scale": [0.0, 0.0, 0.0]`
+`"uv_scale": 0.0`
 
-Set the UV scale for the shader.
+Set the UV scale for the shader (both x and y)
 
 ### PBR Texture Fields
 
