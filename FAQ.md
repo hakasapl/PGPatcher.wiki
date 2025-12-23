@@ -33,4 +33,4 @@ Ore veins have the same diffuse/normal maps in Skyrim and they use the cubemap t
 
 ## My computer says PGPatcher is a virus!
 
-It isn't - false positive are extremely common from antiviruses. You don't have to take my word for it - you're welcome to audit the source code and then build it locally.
+It isn't - false positive are extremely common from antiviruses. You don't have to take my word for it - you're welcome to audit the source code and then build it locally. Please don't report this to me as I have no power to fix it.
