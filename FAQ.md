@@ -9,7 +9,7 @@ If you want PGPatcher NOT to patch a mesh the correct way is to make use of the 
 Whether that be a bad looking mesh or a mesh that causes CTDs. Simply put, it shouldn't be. PGPatcher's automation was designed in such a way that it is considered unacceptable for meshes to be patched in an incorrect way so long as certain criteria is met.
 
 There are several reasons why you might get an undesirable result. These can be:
-* The original modded mesh or texture is bad (Complex material mesh not using best practice values, blocks not sorted properly, etc.) - and yes, even if the issue only happens with PGPatcher output enabled, the original mesh/texture could still be faulty.
+* The original modded mesh or texture is bad (Complex material mesh not using best practice values, blocks not sorted properly, etc.) - and yes, even if the issue only happens with PGPatcher output enabled, the original mesh/texture could still be faulty. PGPatcher operates under the assumption that all input meshes are correctly configured. This is not always the case - there are a lot of bad meshes on the nexus.
     * You can use [SNIFF](https://www.nexusmods.com/newvegas/mods/67829) to check for errors on the base mesh. Resolve base meshes before submitting a bug report for PG.
 * You have your PGPatcher priority order set wrong in relation to your loose file order. See [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Priority) for details.
 * There is some unknown case around how the original mesh is setup, in which case you should file it in your PGPatcher bug report.
