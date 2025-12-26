@@ -34,3 +34,11 @@ Ore veins have the same diffuse/normal maps in Skyrim and they use the cubemap t
 ## My computer says PGPatcher is a virus!
 
 It isn't - false positive are extremely common from antiviruses. You don't have to take my word for it - you're welcome to audit the source code and then build it locally. Please don't report this to me as I have no power to fix it.
+
+## Why is PGPatcher making duplicate meshes in the `_pgpatcher_dups` folder?
+
+PGPatcher will do this when plugin patching is enabled. In Skyrim, there is the option to use alternate textures on specific shapes in meshes. These alternate textures take the form of TXST records in plugins. Often there are cases where the base mesh textures and 1 or more alternate texture sets cannot be the same material type. For example, the shape in the base mesh might be patched for parallax which works fine, but then there is an alternate texture record that defines another texture. If a parallax map exists for that texture, there is no issue, no need for a duplicate mesh. If it does not exist, then PG will make a duplicate mesh, where one IS patched for parallax, and where one ISN'T and it will override/update records accordingly.
+
+This allows for mixing all the material types without worrying about breakage around alternate textures. PGPatcher will also make duplicate meshes when differences in shader properties are required between texture sets. This is most common with PBR, although it is also possible for complex material - this does not apply for parallax.
+
+If a mesh has a ton of shapes the maximum number of permutations can rise by a lot, but PGPatcher never makes more duplicates than is necessary (a single duplicate mesh will be used across multiple objects if it fits) so no need to worry about that unless you are running out of disk space.
