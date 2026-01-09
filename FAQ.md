@@ -42,3 +42,12 @@ PGPatcher will do this when plugin patching is enabled. In Skyrim, there is the 
 This allows for mixing all the material types without worrying about breakage around alternate textures. PGPatcher will also make duplicate meshes when differences in shader properties are required between texture sets. This is most common with PBR, although it is also possible for complex material - this does not apply for parallax.
 
 If a mesh has a ton of shapes the maximum number of permutations can rise by a lot, but PGPatcher never makes more duplicates than is necessary (a single duplicate mesh will be used across multiple objects if it fits) so no need to worry about that unless you are running out of disk space.
+
+## I want to patch just 1 or a few mods - why does PGPatcher have to work on a whole load order?
+
+There are several reasons for this:
+* You might have a mesh that needs to be patched using multiple mods. For example, whiterun street meshes often have both mountain/rock textures as well as the actual street texture. If you have a mod providing complex material rocks, and a mod providing a parallax whiterun street, PGPatcher must see both to patch that 1 single mesh.
+* There are many cases textures are used in completely new modded meshes (often in new worldspaces). For PGPatcher to be able to patch these it needs to see them and they might come from any number of your mods.
+* PGPatcher needs to see all your mods to look in their plugins and determine where each mesh is used, and whether any special processing is required in the cases where alternate textures are used in plugins.
+
+For these reasons, PGPatcher was never designed to be able to run on single mods and you wouldn't want to do that anyway.
