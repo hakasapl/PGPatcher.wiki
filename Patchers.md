@@ -4,10 +4,6 @@ This page will serve as a source for description of each patcher available in PG
 
 Pre-patchers are run on meshes prior to shader patchers.
 
-### Disable Multilayer Parallax
-
-This patcher simply removes any multi-layer parallax from any meshes. Very few people actually want this, some people just don't like multi-layer parallax.
-
 ### Fix Mesh Lighting (ENB Only)
 
 This patcher will apply the techniques described in [Catnyss's article](https://www.nexusmods.com/skyrimspecialedition/articles/3589) to fix glowing meshes. This is for ENB only as CS fixes this at an engine level. When using this patcher [fixed mesh lighting](https://www.nexusmods.com/skyrimspecialedition/mods/53653?tab=description) is no longer required.
