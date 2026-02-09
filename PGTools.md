@@ -41,7 +41,6 @@ Available patchers are:
 * `truepbr`
 * `parallaxtocm`
 * `particlelightstolp`
-* `disablemlp`
 * `converttohdr`
 * `optimize`
 * `fixeffectlightingcs`
