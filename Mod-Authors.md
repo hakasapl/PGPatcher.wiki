@@ -1,4 +1,4 @@
-This page will describe best practices for mod authors packaging their mods to work nicely with PG.
+This page will describe best practices for mod and modlist authors packaging their mods/lists to work nicely with PGPatcher.
 
 # General
 
