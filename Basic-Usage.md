@@ -30,7 +30,7 @@ In the CS menu, ensure that `Complex Material` and `PBR` is enabled under `Exten
 
 # Usage
 
-1. Install the PGPatcher archive as a mod
+1. Install the PGPatcher archive as a mod (You can do this as an external app instead, but for simplicity I am advising the user who doesn't care to install it as a mod)
 1. Add the `PGPatcher.exe` executable to whatever mod manager you use (from the mod staging folder), then launch it via your mod manager.
     1. For vortex, verify that `Run in Shell` and `Run Detached` are both enabled
 1. In the launcher UI verify that:
