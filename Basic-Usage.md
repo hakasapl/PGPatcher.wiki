@@ -26,7 +26,7 @@ After installing ENBSeries and a preset, you will need to open `enbseries.ini` a
 
 ### Community Shaders Setup
 
-In the CS menu, ensure that `Complex Material` is enabled under `Extended Materials`. This is the default.
+In the CS menu, ensure that `Complex Material` and `PBR` is enabled under `Extended Materials`. This is the default.
 
 # Usage
 
