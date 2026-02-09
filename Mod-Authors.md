@@ -61,7 +61,7 @@ Parallax doesn't need anything special, just make height maps and follow correct
 
 ## Complex Material
 
-Some guidelines to follow for Complex Material mods:
+At various points of this wiki I refer to "best practice values". These are outlined here. For those asking where these values came from, it was a group of several complex material mod authors and PGPatcher authors that came up with them. It is critical to have a standard, therefore we have set one. If you choose not to follow it, please include a metadata file (below) to tell PGPatcher what your values are, OR know that your users are going to complain when PGPatcher breaks your textures.
 * Follow standard naming conventions (`_m.dds`) preferred
 * PG will apply a dynamic cubemap on anything CM, keep that in mind while developing your mod
 * PG will set the environment map scale to `1.0` for every mesh patched with complex material. Adjust your texture accordingly.
