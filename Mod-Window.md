@@ -26,7 +26,7 @@ You can drag and drop mods in the list to configure where you want them in your 
 
 ### Mod Enabling
 
-PGPatcher by default will enable every mod that has parallax, complex material, or PBR assets. You have the option of disabling any of those mods which will prevent PGPatcher from considering files in those mods when patching meshes. HOWEVER, please note that meshes included the mod will STILL BE PATCHED, only the mod cannot be a source of a mesh patch that PGPatcher does. See the `Ignoring Meshes` section below.
+Enabling a mod means that PGPatcher will use assets (usually textures or jsons) from that mod as a "patching source". For example, a parallax texture in an enabled mod will be a candidate for patching a mesh for parallax assuming texture names match. PGPatcher by default will enable every mod that has parallax, complex material, or PBR assets. You have the option of disabling any of those mods which will prevent PGPatcher from considering files in those mods when patching meshes. HOWEVER, please note that meshes included the mod will STILL BE PATCHED, only the mod cannot be a source of a mesh patch that PGPatcher does. See the `Ignoring Meshes` section below.
 
 Vanilla mods but those that have textures or meshes are also in the list but are disabled by default. Should you wish for a vanilla texture to take precedent over an extended shader texture, you can enable the vanilla mod and prioritize it like normal.
 
