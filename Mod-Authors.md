@@ -70,8 +70,6 @@ At various points of this wiki I refer to "best practice values". These are outl
 
 ### Complex Material Metadata
 
-**ONLY AVAILABLE IN VERSION 0.9.0 AND NEWER**
-
 Should you choose to do so, you can include a JSON file alongside your environment mask file named the same and in the same folder. For example if your file is `textures/folderA/texture_m.dds`, the JSON would be `textures/folderA/texture_m.json`. The file supports the following schema:
 
 ```jsonc
