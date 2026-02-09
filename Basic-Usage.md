@@ -4,6 +4,8 @@
 
 PGPatcher is heavily multithreaded and has a lot of random IOPS. This means that the runtime will be slow on an HDD, like REALLY REALLY slow (usually something like 10x the runtime over an SSD). Therefore, an SSD is HIGHLY recommended for your modlist.
 
+The more cores you have the more PGPatcher will use by default.
+
 ## Runtime
 
 You just need runtime requirements. These are:
