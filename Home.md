@@ -1,1 +1,1 @@
-Welcome to the PG wiki!
+Welcome to the PG wiki! Feel free to make suggestions about documentation in [GitHub issues](https://github.com/hakasapl/PGPatcher/issues) here, on [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946), or through [Discord](https://discord.gg/3qef2Kf8uS).
