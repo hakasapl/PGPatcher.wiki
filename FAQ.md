@@ -7,7 +7,7 @@ If you want PGPatcher NOT to patch a mesh the correct way is to make use of the 
 ## Why does this tool break some meshes?
 
 ### Mini Rant
-Please understand that almost all cases of this is a user or mod author issue and can be addressed in a variety of ways covered here and in the rest of this wiki (unless of course it turns out to be a bug in PGPatcher in which case I'll eat my words, wouldn't be the first time). I am happy to help anyone with troubleshooting these issues either on Nexus or Discord. Please don't go spewing nonsense about "PG broke this and that" - this sort of misinformation can influence people in negative ways and there is far too much of it in all parts of our world these days. Talk to a dev about it first so you get the full picture.
+Please understand that almost all cases of this is has been a user or mod author issue and can be addressed in a variety of ways covered here and in the rest of this wiki (unless of course it turns out to be a bug in PGPatcher in which case I'll eat my words, wouldn't be the first time). I am happy to help anyone with troubleshooting these issues either on Nexus or Discord. Please don't go spewing nonsense about "PG broke this and that" - this sort of misinformation can influence people in negative ways and there is far too much of it in all parts of our world these days. Talk to a dev about it first so you get the full picture.
 
 ### The Actual Answer
 Whether that be a bad looking mesh or a mesh that causes CTDs. Simply put, it shouldn't be. PGPatcher's automation was designed in such a way that it is considered unacceptable for meshes to be patched in an incorrect way so long as certain criteria is met.
