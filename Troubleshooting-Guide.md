@@ -2,11 +2,17 @@ This guide is intended to help users with troubleshooting issues resulting from 
 
 Follow this guide in order from top to bottom to hopefully resolve the issue.
 
-### Validate that PG output is causing the issue
+## Validate that PG output is causing the issue
 
 Verify that the issue you are observing only occurs when the PG output is enabled in your mod manager. If yes, continue below.
 
-### Is the issue warping on meshes?
+## Weird inverted warping on meshes
+
+[Example video](https://www.youtube.com/watch?v=CYdHuuj3OUI)
+
+This is the result of bad tangent spaces on the base mesh. Most of the time, this can be resolved by opening the mesh in [NifSkope](https://github.com/fo76utils/nifskope), then going to Tools -> Batch -> Update All Tangent Spaces. This is not a process PGPatcher can detect and automate therefore this has to be done manually.
+
+## Warping around edges on meshes
 
 Example:
 
@@ -14,13 +20,13 @@ Example:
 
 This is an example of parallax warping. It will always happen on meshes that are not completely flat. Unfortunately there is no fix for this yet and it is just the nature of the parallax technique. Usually this warping will move a bit as well depending on where your camera is. If the movement is **VERY** dramatic, keep reading down the guide.
 
-### Is complex material stuff really blue?
+## Complex material stuff is too blue
 
 <img src="https://github.com/user-attachments/assets/957f282d-9c51-493b-b01c-77b05c7065fa" alt="drawing" width="500"/>
 
 Starting with Community Shaders 1.0 there was a change to how CM/Dynamic cubemaps work. If you are seeing this the MA of your retexture would need to update their mod.
 
-### Is there wrong textures applied to a mesh?
+## Texture mismatches
 
 <img src="https://github.com/user-attachments/assets/dab16ff5-8024-4c33-bfd8-52b27956862e" alt="drawing" width="500"/>
 <img src="https://github.com/user-attachments/assets/b873612a-7e32-49d4-90bc-42909b381a91" alt="drawing" width="400"/>
@@ -29,17 +35,20 @@ This is almost always due to running a stale DynDoLOD output. Every time PG is u
 
 Since DynDoLOD takes a while to run in most cases, I recommend you to avoid running it while building a new modlist until you are happy with your PG meshes, then move on to generating LODs last.
 
-### I use a complex material mod and its objects get dark
+## Complex material patches break meshes
 
 Example:
 
 <img src="https://github.com/user-attachments/assets/101d4065-5b1e-4c0f-b8c9-46ddaa930474" alt="drawing" width="500"/>
 
-When PG patches for complex material, it sets the environment map scale in the mesh to 1.0. This can cause an issue in some cases with complex material mods that ship meshes with an environment map scale value that is **NOT** 1.0. In the above image's cases, the mod [GG's Complex Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/121232) uses an environment map scale of 5.0 and PG overrides this, resulting in this appearance.
+When PG patches for complex material, it sets several shader properties to best practice values for consistency (this is really important for most CM mods). This can cause an issue in some cases with complex material mods that ship meshes expecting to use their textures with different shader properties. This is especially apparent with older CM mods (those that came out before PGPatcher existed).
 
-PG needs to override this value, otherwise several vanilla meshes will look incorrect when complex material is applied to it, therefore the only fix for these cases is to add the relevant meshes to the NIF blocklist under `advanced options` in the launcher GUI.
+The only ways to fix this are:
+1. The mod author fixes the texture to work with best practice values
+1. You or the mod author create a [CM metadata json](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#complex-material-metadata) so that PGPatcher knows what values to use.
+1. You ignore patching these methods by ignoring the whole mod via the mod dialog, or using the methods outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
 
-### Is there some other kind of visual issue?
+## Parallax not matching or some other mismatch
 
 Some examples:
 
@@ -51,6 +60,6 @@ All of these examples are a result of your PG mod priority order not being set c
 
 For these cases it can also help to see the warnings that are posted at the end of mesh generation, which tell you if assets from different mods are used together. You should verify that everything there is as it should be, and if it's not, you can resolve it by adjusting your priority order.
 
-### Still have issues after all this?
+## Still have issues after all this?
 
 Please file a bug report either on [github](https://github.com/hakasapl/PG/issues) or on [nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946). **Follow the bug report instructions [here](https://github.com/hakasapl/PG/wiki/How-to-Submit-a-Bug-Report)**
