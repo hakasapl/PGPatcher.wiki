@@ -6,9 +6,11 @@ If you want PGPatcher NOT to patch a mesh the correct way is to make use of the 
 
 ## Why does this tool break some meshes?
 
-Whether that be a bad looking mesh or a mesh that causes CTDs. Simply put, it shouldn't be. PGPatcher's automation was designed in such a way that it is considered unacceptable for meshes to be patched in an incorrect way so long as certain criteria is met.
+### Mini Rant
+Please understand that almost all cases of this is a user or mod author issue and can be addressed in a variety of ways covered here and in the rest of this wiki (unless of course it turns out to be a bug in PGPatcher in which case I'll eat my words, wouldn't be the first time). I am happy to help anyone with troubleshooting these issues either on Nexus or Discord. Please don't go spewing nonsense about "PG broke this and that" - this sort of misinformation can influence people in negative ways and there is far too much of it in all parts of our world these days. Talk to a dev about it first so you get the full picture.
 
-Please understand that almost all cases of this is a user or mod author issue and can be addressed in a variety of ways covered here and in the rest of this wiki (unless of course it turns out to be a bug in PGPatcher in which case I'll eat my words, wouldn't be the first time). PGPatcher is not fool proof (and it can't ever really be even if it was perfect), you need to understand some of the mechanics, particularly how patching priority works.
+### The Actual Answer
+Whether that be a bad looking mesh or a mesh that causes CTDs. Simply put, it shouldn't be. PGPatcher's automation was designed in such a way that it is considered unacceptable for meshes to be patched in an incorrect way so long as certain criteria is met.
 
 There are several reasons why you might get an undesirable result. These can be:
 * The original modded mesh or texture is bad (Complex material mesh not using best practice values, blocks not sorted properly, etc.) - and yes, even if the issue only happens with PGPatcher output enabled, the original mesh/texture could still be faulty. PGPatcher operates under the assumption that all input meshes are correctly configured. This is not always the case - there are a lot of bad meshes on the nexus.
