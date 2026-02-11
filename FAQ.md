@@ -2,7 +2,7 @@
 
 **NO!** (well except for DynDoLOD). This is because PGPatcher often redirects mesh paths in its plugin overrides, and also creates duplicate meshes when needed for mixed shader types (for example if base mesh is patched for parallax but an alternate texture in a plugin cannot be parallax). If a mod author or anyone else is telling you to put meshes (even if it is their own meshes) after PGPatcher **THEY ARE WRONG** and they should contact PGPatcher authors if they have any questions. The vast majority of bug reports arise from people not getting this fact.
 
-If you want PGPatcher NOT to patch a mesh the correct way is to make use of the mesh blocklist in the advanced options.
+If you want PGPatcher NOT to patch a mesh the correct way is to make use of the mesh blocklist, mod ignore feature, or the mod author features outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
 
 ## Why does this tool break some meshes?
 
