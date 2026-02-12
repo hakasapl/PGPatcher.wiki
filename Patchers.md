@@ -85,11 +85,11 @@ Transform patchers are able to, where possible, transform a base shader type to 
 This patcher will dynamically upgrade parallax maps to complex material. This is important for cases where parallax cannot apply because of its compatibility requirements. The visuals will otherwise look the same. The performance should be very similar as well. PGPatcher will upgrade only when required, not everything, in order to save on performance as much as possible.
 
 ### Requirements
-* [Parallax requirements]() are NOT met, and [Complex Material requirements]() ARE met
+* [Parallax requirements](https://github.com/hakasapl/PGPatcher/wiki/Patchers#requirements-1) are NOT met, and [Complex Material requirements](https://github.com/hakasapl/PGPatcher/wiki/Patchers#requirements-2) ARE met
 
 ### What it Does
 * Generates a new environment mask texture, where the R, G, and B channels are full black. The alpha channel is set to the R (single channel) of the matching parallax height map. This texture is saved BC3.
-* Patches for [Complex Material]() using the generated texture
+* Patches for [Complex Material](https://github.com/hakasapl/PGPatcher/wiki/Patchers#what-it-does-2) using the generated texture
 
 # Post-Patchers
 
