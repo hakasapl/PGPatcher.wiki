@@ -1,4 +1,4 @@
-Parallax is one of the most confusing aspects of Skyrim modding. This page serves as a guide to explain everything as concisely as possible.
+This page gives some background on the various material types PGPatcher covers. It's not relevant unless you are curious, it's mostly a rant for me.
 
 # Introduction
 
@@ -10,7 +10,7 @@ Skyrim has a built-in parallax shader with no mods, but it doesn't work. [SSE Pa
 
 # Complex Parallax
 
-Later, [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and current versions of [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html) implemented what is known as "complex parallax". Complex parallax is an enhanced version of vanilla parallax which adds shadows around the parallax bumps that react to lighting. **"Parallax" mods will by default be rendered with the complex parallax technique. Therefore, differentiating between "Complex Parallax" and "Parallax" mods on nexus is not required, they are interchangeable as there is nothing the mod author needs to change for their mod to be "complex parallax", it just happens automatically if you have the requirements.**
+Later, [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) and current versions of [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html) implemented what is known as "complex parallax". Complex parallax is an enhanced version of vanilla parallax which adds shadows around the parallax bumps that react to lighting. Assuming you followed the [Basic Usage Game Requirements](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage#game-requirements), any parallax mod will always be rendered using the "complex parallax" technique. Therefore, differentiating between "Complex Parallax" and "Parallax" mods on nexus is not required, they are interchangeable as there is nothing the mod author needs to change for their mod to be "complex parallax", it just happens automatically if you have the requirements.**
 
 Some examples of complex parallax mods are:
 * [Skyrim 202x](https://www.nexusmods.com/skyrimspecialedition/mods/2347)
@@ -22,9 +22,11 @@ Some examples of complex parallax mods are:
 
 # Terrain Parallax / Complex Terrain Parallax / Complex Terrain AHHHHHH
 
-Terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. Most terrain does not use meshes in the traditional sense so PG does not touch it. However, some parts of terrain, such as dirt cliffs, are regular meshes and PG will patch them. In addition, often mods like [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) modify TXST records. PG will update those records in its own plugin if required.
+Now called "Legacy Terrain" because of the next section after this. Terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. This breaks alpha blending on meshes, which mods [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) provide a bandaid fix for. like Most terrain does not use NIF files so PGPatcher does not touch it. However, some parts of terrain, such as dirt cliffs, are regular meshes and PGPatcher will patch them.
 
-**NOTE** (shameless self plug) [Terrain Helper](https://www.nexusmods.com/skyrimspecialedition/mods/143149) should be used for terrain parallax now instead of TPBF or legacy terrain.
+# Terrain Helper / PBR Terrain
+
+[Terrain Helper](https://www.nexusmods.com/skyrimspecialedition/mods/143149) is a mod which allows terrain parallax to work with a discrete parallax map, much like in meshes. This solves the blending issue. This solves a lot of performance and mod development problems so it is considered the correct way for terrain parallax to be implemented as of its release. Terrain Helper works for ENB and CS. PBR terrain in Community Shaders uses a similar technique to terrain helper to accomplish the same thing, except they also allow PBR RMAOS maps in addition to parallax to be rendered on terrain.
 
 # Complex Material
 
@@ -46,6 +48,6 @@ There are already plenty of complex material mods available on Nexus such as:
 * [Majestic mountains - complex material](https://www.nexusmods.com/skyrimspecialedition/mods/87547)
 * [Better Dynamic snow - complex material](https://www.nexusmods.com/skyrimspecialedition/mods/115401)
 
-# TruePBR
+# TruePBR (Community Shaders Only)
 
 Community Shaders exclusive feature that will save us all - it does all of the above and more. See their wiki here: [TruePBR Wiki](https://github.com/doodlum/skyrim-community-shaders/wiki/True-PBR)
