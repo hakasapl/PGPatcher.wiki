@@ -1,4 +1,4 @@
-This page gives some background on the various material types PGPatcher covers. It's not relevant unless you are curious, it's mostly a rant for me.
+This page gives some background on the various material types PGPatcher covers. It's not critical to know for PGPatcher unless you are curious, it's mostly a rant for me.
 
 # Introduction
 
