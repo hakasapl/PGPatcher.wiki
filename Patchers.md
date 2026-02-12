@@ -1,4 +1,4 @@
-This page will serve as a source for description of each patcher available in PGPatcher.
+This page will serve as a source for description of each patcher available in PGPatcher. Also, some requriements are listed for patchers. Note that these requirements are both mesh and plugin requirements. PGPatcher treats each instance of a mesh in plugins as a **separate** patching workflow, therefore, if a certain patcher does not meet the requirements in one record but it does in another (singlepass materials is a common case where this happens), PGPatcher will patch them separately and generate duplicate meshes and redirect the relevant records. All of this happens transparently.
 
 # Pre-Patchers
 
@@ -15,6 +15,23 @@ This is the core of PGPatcher. Shader patchers are what defines the material typ
 ### Parallax
 
 When enabled, if matching parallax maps are found, meshes will be patched for parallax. See more information about this patcher [here](https://github.com/hakasapl/PGPatcher/wiki/Supported-Shaders). This patcher is automatically enabled when the `Upgrade Parallax to Complex Material` transform patcher is enabled.
+
+#### Requirements
+* Mesh is not grass
+* Mesh does not have single pass MATOs
+* Mesh does not have attach havok
+* Shape is not skinned
+* Shape does not have alpha property
+* Shader property is of default, parallax, or environment mapping shader type before patching
+* Shader property is not a decal
+* Shader property does not have soft lighting, rim lighting, or back lighting flags
+
+#### What it Does
+1. [mesh/plugin] Adds matching parallax height map texture to parallax slot of texture set
+1. [mesh] Sets shader property type to `parallax`
+1. [mesh] Clears `environment mapping`, `multi-layer parallax`, or `unused01` (pbr) shader flags if they exist
+1. [mesh] Sets `parallax` shader property flag
+1. [mesh] Enables vertex colors in both shape and shader
 
 ### Complex Material
 
