@@ -20,7 +20,7 @@ Some examples of complex parallax mods are:
 * [HD Vanilla Landscapes](https://www.nexusmods.com/skyrimspecialedition/mods/119601)
 * [Fantasia Landscapes](https://www.nexusmods.com/skyrimspecialedition/mods/107256)
 
-# Terrain Parallax / Complex Terrain Parallax / Complex Terrain AHHHHHH
+# "Legacy Terrain" / Terrain Parallax
 
 Now called "Legacy Terrain" because of the next section after this. Terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. This breaks alpha blending on meshes, which mods like [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) provide a bandaid fix for.
 
