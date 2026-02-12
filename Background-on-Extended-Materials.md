@@ -22,7 +22,7 @@ Some examples of complex parallax mods are:
 
 # "Legacy Terrain" / Terrain Parallax
 
-Now called "Legacy Terrain" because of the next section after this. Terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. This breaks alpha blending on meshes, which mods like [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) provide a bandaid fix for.
+Legacy terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. This breaks alpha blending on meshes, which mods like [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) provide a bandaid fix for.
 
 # Terrain Helper / PBR Terrain
 
