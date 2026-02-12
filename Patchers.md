@@ -17,14 +17,14 @@ This is the core of PGPatcher. Shader patchers are what defines the material typ
 When enabled, if matching parallax maps are found, meshes will be patched for parallax. See more information about this patcher [here](https://github.com/hakasapl/PGPatcher/wiki/Supported-Shaders). This patcher is automatically enabled when the `Upgrade Parallax to Complex Material` transform patcher is enabled.
 
 #### Requirements
-* Mesh is not grass
-* Mesh does not have single pass MATOs
-* Mesh does not have attach havok
-* Shape is not skinned
-* Shape does not have alpha property
-* Shader property is of default, parallax, or environment mapping shader type before patching
-* Shader property is not a decal
-* Shader property does not have soft lighting, rim lighting, or back lighting flags
+* [Plugin] Mesh is not used as `GRAS` record type
+* [Plugin] Mesh does not have single pass `MATO`
+* [Mesh] Mesh does not have attached havok (`BSBehaviorGraphExtraData` block cannot exist)
+* [Mesh] Shape is not skinned
+* [Mesh] Shape does not have alpha property (`NiAlphaProperty` cannot be attached to shape)
+* [Mesh] Shader property is of `default`, `parallax`, or `environment mapping` shader type before patching
+* [Mesh] Shader property is not a decal (No `decal` or `dynamic_decal` shader flags)
+* [Mesh] Shader property does not have `soft lighting`, `rim lighting`, or `back lighting` flags
 
 #### What it Does
 1. [mesh/plugin] Adds matching parallax height map texture to parallax slot of texture set
