@@ -16,10 +16,10 @@ PGPatcher patches lightplacer jsons after creating duplicate meshes, updated jso
 
 This file houses the CRC32 differences for every patched mesh by PGPatcher. This file is here for [DynDoLOD](https://www.nexusmods.com/skyrimspecialedition/mods/32382), which will read it so that it can still successfully match meshes by their CRC32 hash, even though PGPatcher has modified them thus changing the hash.
 
-## ParallaxGen.esp
+## `ParallaxGen.esp`
 
 This plugin is always flagged ESM. It is flagged ESL when possible. It holds only new texture set records used in PG_X.esp plugins and does not override any records.
 
-## PG_X.esp
+## `PG_X.esp`
 
 X can be any number. Usually, you only have one of these. PGPatcher will generate more than one if it runs into the maximum master limit of 255. These plugins have all the overrides of any modeled records in your load order.
