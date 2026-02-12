@@ -46,6 +46,17 @@ When enabled, if matching complex material maps are found, meshes will be patche
 * [Mesh] Shader property flags `soft lighting`, `rim lighting`, and `back lighting` cannot all be enabled
 * [Plugin/Mesh] Single-pass MATO and shader property flags `soft lighting`, `rim lighting`, or `back lighting` cannot exist together
 
+#### What it Does
+1. [Plugin/Mesh] Sets matching complex material texture to environment mask slot of texture set
+1. [Plugin/Mesh] Sets dynamic cubemap on environment/cubemap slot of texture set, unless `dynamic_cubemap` is `false` in matching CM meta json.
+1. [Mesh] Sets environment map scale to `1.0`, unless `environment_map_scale` is defined in CM meta json, in which case it uses that value.
+1. [Mesh] Sets specular strength to `1.0`, unless `specular_strength` is defined in CM meta json, in which case it uses that value.
+1. [Mesh] Sets specular color to white (`1.0`,`1.0`,`1.0`) if complex material texture contains metalness (blue channel). If `specular_color` exists in CM meta json, those values are used instead.
+1. [Mesh] If CM meta json contains `glossiness` field, that value is set to the `glossiness` shader property. Otherwise it is unchanged.
+1. [Mesh] Clears `parallax`, `mult-layer parallax`, or `unused01` (pbr) shader flags if set
+1. [Mesh] Sets `environment mapping` shader flag
+1. [Mesh] Sets `specular` shader flag if complex material texture contains glossiness (green channel). If `specular_enabled` is defined in CM meta json, that is used instead.
+
 ### TruePBR (CS Only)
 
 When enabled, if matching PBR json patching definitions are found, meshes will be patched for TruePBR. Contrary to the other shader patchers, for something to be patched for PBR it **REQURIES** a mod-author provided JSON definition due to the added complexity of PBR. Check out the [TruePBR wiki](https://github.com/doodlum/skyrim-community-shaders/wiki/True-PBR) for more information.
