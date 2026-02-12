@@ -10,7 +10,7 @@ Verify that the issue you are observing only occurs when the PG output is enable
 
 <img width="619" height="433" alt="image" src="https://github.com/user-attachments/assets/17c39de8-1d2e-4922-b948-d5c423192260" />
 
-This case will happen when the winning mesh in your load order uses different UVs than vanilla. So when PGPatcher matches a vanilla UV texture and patches it, you can get a result like this. To fix this, you need to ensure your winning textures for this mesh are designed for the winning mesh in your load order. Often this means getting other textures or removing the mesh with the different UV. This case only ever happens when mod authors do not follow best practices by using unique texture paths for meshes with modified UVs. I would suggest asking the mod author of this mesh to follow this practice and use unique paths.
+This case will happen when the winning mesh in your load order uses different UVs than vanilla. This is often an issue even without PGPatcher. When PGPatcher matches a vanilla UV texture and patches it, you can get a result like this. To fix this, you need to ensure your winning textures for this mesh are designed for the winning mesh in your load order. Often this means getting other textures or removing the mesh with the different UV. This case only ever happens when mod authors do not follow best practices by using unique texture paths for meshes with modified UVs. I would suggest asking the mod author of this mesh to follow this practice and use unique paths.
 
 ## Weird inverted warping on meshes
 
