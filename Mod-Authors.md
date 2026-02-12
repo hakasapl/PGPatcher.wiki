@@ -24,22 +24,20 @@ This page will describe best practices for mod and modlist authors packaging the
 | Backlight | `_b.dds`, `_bl.dds` |
 | Hair Flow Map | `_flow.dds` |
 
-**NOTE** If you modify the UV on a mesh to work with your texture specifically, YOU SHOULD PUT YOUR TEXTURE IN A UNIQUE PATH! PGPathcher nor anything else has no way of determining what goes with what so if you do this it is foolproof.
+**IMPORTANT** If you modify the UV on a mesh to work with your texture specifically, YOU SHOULD PUT YOUR TEXTURE IN A UNIQUE PATH! PGPatcher nor anything else has no way of determining what goes with what so if you do this it is foolproof. This is an issue for a vanilla game too because the user may overwrite your texture with something else that is incompatible with a mesh with a changed UV.
 
 ## Packaging
 
-The PG compatible variant of your mod **should not** contain:
+The PGPatcher compatible variant of your mod **should not** contain:
 
 * Any meshes except those that are custom made for a specific texture (for geometry and UV mapping, not for shader type)
   * Including meshes that could otherwise be patched can prevent users from using the meshes they want.
 * Any plugins that modify `TXST` or `MODL` records
-  * PG will **NOT** patch a specific mesh if the user specifies that a non-special-shader mod (not Parallax, CM, or PBR) has higher priority than a special shader mod. This is intended to allow the user to use vanilla mods mixed with special shader mods. If the mod author includes edits to TXST records, it will be left alone and there would be a mismatch between the shader in the mesh and what the actual textures reflect. This is particularly important for PBR.
+  * Unless it is necessary for landscapes or decals, which PGPatcher does not patch
 
-The mod author could include an optional file on their page that includes the above items if the mod author would like to support non-PG users as well. It is better and cleaner for the users to keep these files separate so PG users do not have to download the extra file.
+The mod author could include an optional file on their page that includes the above items if the mod author would like to support non-PGPatcher users as well. It is better and cleaner for the users to keep these files separate so PGPatcher users do not have to download the extra file.
 
-*NOTE:* Landscape and decal mods are an exception to the above since landscape isn't meshes. I don't think a user would want a different mod running their dirtcliffs than their landscapes so the above rules can be ignored for landscape mods.
-
-# Dictating what PGPatcher will and will not patch
+# Dictating what PGPatcher will and will not patch in your Mod
 
 ## Ignoring Specific Shapes
 

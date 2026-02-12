@@ -1,4 +1,4 @@
-PGTools is a companion EXE CLI tool that makes use of the same backend as PGPatcher.exe.
+PGTools is a companion EXE CLI tool that makes use of the same backend as PGPatcher.exe. It is primarily intended to be a mod author tool.
 
 ## CLI Usage
 

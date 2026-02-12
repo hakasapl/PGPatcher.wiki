@@ -1,23 +1,19 @@
 ## Can I put meshes after the PGPatcher output in my loose file order?
 
-**NO!** (well except for DynDoLOD). This is because PGPatcher often redirects mesh paths in its plugin overrides, and also creates duplicate meshes when needed for mixed shader types (for example if base mesh is patched for parallax but an alternate texture in a plugin cannot be parallax). If a mod author or anyone else is telling you to put meshes (even if it is their own meshes) after PGPatcher **THEY ARE WRONG** and they should contact PGPatcher authors if they have any questions. The vast majority of bug reports arise from people not getting this fact.
+**NO!** (except for DynDoLOD). This is because PGPatcher often redirects mesh paths in its plugin overrides, and also creates duplicate meshes when needed for mixed shader types (for example if base mesh is patched for parallax but an alternate texture in a plugin cannot be parallax). If a mod author or anyone else is telling you to put meshes (even if it is their own meshes) after PGPatcher **THEY ARE WRONG** and they should contact PGPatcher authors if they have any questions. The vast majority of bug reports arise from people not getting this fact.
 
 If you want PGPatcher NOT to patch a mesh the correct way is to make use of the mesh blocklist, mod ignore feature, or the mod author features outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
 
 ## Why does this tool break some meshes?
 
-### Mini Rant
-Please understand that almost all cases of this is has been a user or mod author issue and can be addressed in a variety of ways covered here and in the rest of this wiki (unless of course it turns out to be a bug in PGPatcher in which case I'll eat my words, wouldn't be the first time). I am happy to help anyone with troubleshooting these issues either on Nexus or Discord. Please don't go spewing nonsense about "PG broke this and that" - this sort of misinformation can influence people in negative ways and there is far too much of it in all parts of our world these days. Talk to a dev about it first so you get the full picture.
-
-### The Actual Answer
-Whether that be a bad looking mesh or a mesh that causes CTDs. Simply put, it shouldn't be. PGPatcher's automation was designed in such a way that it is considered unacceptable for meshes to be patched in an incorrect way so long as certain criteria is met.
+If certain criteria are met, it doesn't. People who claim this without first confirming with a dev of PGPatcher are wrong. This criteria is outlined below. Also take a look at the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide) for some common pitfalls.
 
 There are several reasons why you might get an undesirable result. These can be:
 * The original modded mesh or texture is bad (Complex material mesh not using best practice values, blocks not sorted properly, etc.) - and yes, even if the issue only happens with PGPatcher output enabled, the original mesh/texture could still be faulty. PGPatcher operates under the assumption that all input meshes are correctly configured. This is not always the case - there are a lot of bad meshes on the nexus.
     * For these cases it's best to talk to the mod author. If they tell you they have no plans to use best practice values or fix their meshes, just ignore patching their meshes by right clicking their mod in the mod window during patching. **DO NOT LOAD THEIR MESHES AFTER PG EVEN IF THEY TELL YOU TO - THEY ARE WRONG - IT WILL BREAK THINGS**
     * You can use [SNIFF](https://www.nexusmods.com/newvegas/mods/67829) to check for errors on the base mesh. Resolve base meshes before submitting a bug report for PG.
 * You have your PGPatcher priority order set wrong in relation to your loose file order. See [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Priority) for details.
-* You've hit one of the cases in the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
+* You've hit one of the other cases in the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
 * There is a bug in PGPatcher - software is software and this case is ALWAYS possible. Please validate that all of the above are not the cause of the issue before filing a bug report. [How to submit a bug report](https://github.com/hakasapl/PGPatcher/wiki/How-to-Submit-a-Bug-Report)
 
 ## Why is PGPatcher touching XYZ mesh!? It has no reason to!?

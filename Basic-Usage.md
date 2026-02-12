@@ -1,12 +1,12 @@
 # Requirements
 
-## Hardware
+## Hardware Requirements
 
 PGPatcher is heavily multithreaded and has a lot of random IOPS. This means that the runtime will be slow on an HDD, like REALLY REALLY slow (usually something like 10x the runtime over an SSD). Therefore, an SSD is HIGHLY recommended for your modlist.
 
 The more cores you have the more PGPatcher will use by default.
 
-## Runtime
+## Offline Requirements
 
 You just need runtime requirements. These are:
 
@@ -15,7 +15,7 @@ You just need runtime requirements. These are:
 
 In order to see the shaders that PG patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [True PBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
 
-## Engine
+## Game Requirements
 
 ### ENBSeries Setup
 
@@ -32,35 +32,36 @@ In the CS menu, ensure that `Complex Material` and `PBR` is enabled under `Exten
 
 # Usage
 
-1. Install the PGPatcher archive as a mod (You can do this as an external app instead, but for simplicity I am advising the user who doesn't care to install it as a mod)
+1. Install the PGPatcher archive as a mod (You can do this as an external app instead, but for simplicity I am advising users who don't care to install it as a mod)
 1. Add the `PGPatcher.exe` executable to whatever mod manager you use (from the mod staging folder), then launch it via your mod manager.
     1. For vortex, verify that `Run in Shell` and `Run Detached` are both enabled
-1. In the launcher UI verify that:
-    1. Data path is set correctly
-    1. Game type is set correctly
+1. In the launcher UI set the following settings:
     1. Under conflict resolution, make sure you select the mod manager you are using, or `None` if you do not use either.
         1. *NOTE*: For MO2, the instance folder is the location can be found by pressing the folder icon in the toolbar then "Open Instance Folder". It should have a `modorganizer.ini file in it`
     1. Set your output directory. I would recommend setting this to an empty mod folder like `PGPatcher_Output` directly, and unchecking the zip option. This will allow you to update your previous output automatically without having to reinstall every time. Keep in mind that the mod must be disabled in your mod manager prior to running PGPatcher.
-1. Click on `Start Patching` and wait, it shouldn't take more than 5-10 minutes, even for a big list.
+    1. If not already set and locked, set your game path and game type
+1. Click on `Start Patching`. Wait until you get the mod window.
+    1. Read [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window) for more information on the mod window.
 1. After patching is done, either install as a mod, or skip this step if you set your output folder to a mod folder already, just enable the mod.
 
 The installed mod should overwrite everything in your load order except DynDoLOD/TexGen outputs.
 
-PG_X.esp plugins **MUST BE LOADED LAST**, except for DynDoLOD/TexGen Outputs. I will not investigate a bug report if you do not have the ordering set this way. If a mod author is telling you to put their meshes after PG, don't listen. It is always better to let PG manage everything. If you experience issues with doing it this way, see [this faq question](https://github.com/hakasapl/PGPatcher/wiki/FAQ#why-does-this-tool-break-some-meshes).
-
-Conflict resolution is an important aspect of PGPatcher. Read more about how that works [here](https://github.com/hakasapl/PG/wiki/Mod-Window).
+`PG_X.esp` plugins (where `X` is any number) **MUST BE LOADED LAST**, except for DynDoLOD/TexGen Outputs. LOOT will sort these plugins correctly.
 
 # Patcher Order of Operations
 
-The various patchers should be run in this order. If it's not in the list order probably doesn't matter.
+The various patchers should be run in this order. If it's not in the list order probably doesn't matter or we don't know about it yet (feel free to ask).
 
 1. Bodyslide
 1. PGPatcher (Keep PGPatcher output enabled for the rest of this list!)
 1. TexGen
 1. DynDoLOD
 
-VRAMr is not included in this list because order doesn't technically matter. If you run VRAMr after PGPatcher, ensure PGPatcher output is enabled and generate VRAMr with it enabled. If you run VRAMr before PGPatcher, ensure its output is **DISABLED** before running PGPatcher.
+[VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557) is not included in this list because order doesn't technically matter. If you run VRAMr after PGPatcher, ensure PGPatcher output is enabled and generate VRAMr with it enabled. If you run VRAMr before PGPatcher, ensure its output is **DISABLED** before running PGPatcher.
 
 ## How to Update
 
-Unless specified on the mod page, you can keep your `cfg` folder and update everything else when PG has an update. This will preserve your mod priority and any settings.
+* If you installed as a mod, install the new version and replace (not merge)
+* If you installed externally, go to the location you installed it and remove everything except the `cfg` folder, then drag the files from the new version in.
+
+Both of these options will preserve your settings and mod rules.

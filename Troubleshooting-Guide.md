@@ -6,6 +6,12 @@ Follow this guide in order from top to bottom to hopefully resolve the issue.
 
 Verify that the issue you are observing only occurs when the PG output is enabled in your mod manager. If yes, continue below.
 
+## Weird looking texture applied on mesh
+
+
+
+This case will happen when the winning mesh in your load order uses different UVs than vanilla. So when PGPatcher matches a vanilla UV texture and patches it, you can get a result like this. To fix this, you need to ensure your winning textures for this mesh are designed for the winning mesh in your load order. Often this means getting other textures or removing the mesh with the different UV. This case only ever happens when mod authors do not follow best practices by using unique texture paths for meshes with modified UVs. I would suggest asking the mod author of this mesh to follow this practice and use unique paths.
+
 ## Weird inverted warping on meshes
 
 [Example video](https://www.youtube.com/watch?v=CYdHuuj3OUI)
