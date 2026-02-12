@@ -38,6 +38,14 @@ When enabled, if matching parallax maps are found, meshes will be patched for pa
 
 When enabled, if matching complex material maps are found, meshes will be patched for complex material. PG defines a "complex material map" as an environment mask where the alpha layer is non-white for more than 50% of its pixels. See more information about this patcher [here](https://github.com/hakasapl/PGPatcher/wiki/Supported-Shaders). This patcher is automatically enabled when the `Upgrade Parallax to Complex Material` transform patcher is enabled.
 
+#### Requirements
+* [Plugin/Mesh] Complex material map must exist with suffix which matches the diffuse or normal texture. PGPatcher considers an environment mask file complex material if the alpha channel has 50% or more non-white (`255`) pixels.
+* [Plugin] Mesh is not used as `GRAS` record type
+* [Mesh] Shader property is of `default`, `parallax`, or `environment mapping` shader type before patching
+* [Mesh] Shader property flags `anisotropic lighting` cannot be combined with any of `soft lighting`, `rim lighting`, or `back lighting`
+* [Mesh] Shader property flags `soft lighting`, `rim lighting`, and `back lighting` cannot all be enabled
+* [Plugin/Mesh] Single-pass MATO and shader property flags `soft lighting`, `rim lighting`, or `back lighting` cannot exist together
+
 ### TruePBR (CS Only)
 
 When enabled, if matching PBR json patching definitions are found, meshes will be patched for TruePBR. Contrary to the other shader patchers, for something to be patched for PBR it **REQURIES** a mod-author provided JSON definition due to the added complexity of PBR. Check out the [TruePBR wiki](https://github.com/doodlum/skyrim-community-shaders/wiki/True-PBR) for more information.
