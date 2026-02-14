@@ -1,6 +1,8 @@
 Please include any and all relevant information in your bug report as outlined below. We can help figure out how to fix a bug (if it is confirmed to be one) much faster if you follow the directions this page.
 
-## Mesh
+## If your report concerns a specific mesh
+
+If the issue is multiple meshes with the same issue, just pick 1 to report on.
 
 If the issue is with a specific mesh in-game, it is important for the bug report to contain the mesh files so we can see what PGPatcher changed in it and analyze the mesh itself. Follow these directions to find both before and after meshes.
 
@@ -12,13 +14,15 @@ If the issue is with a specific mesh in-game, it is important for the bug report
 1. Find the base mesh file and attach it in your bug report. This is the mesh in your load order before PGPatcher. The path is the path you found above, except without the `_pgpatcher_dups` folder if it exists.
     1. If using MO2, you can use the data tab on the right side to find from which mod a mesh comes from. Be sure to enable experimental archive parsing in settings so that BSAs are searchable too. If the mesh is in a BSA, you can use something like [BSA Browser](https://www.nexusmods.com/skyrimspecialedition/mods/1756) to extract it.
 
-## Plugins
+### Plugins attached to mesh in question
 
 If the record was modified by `PG_X.esp` (where X is any number), please include a screenshot from [sseedit](https://www.nexusmods.com/skyrimspecialedition/mods/164) of the record with all fields expanded so anything that changed is clear. You can find the formid using more informative console by clicking on the relevant object in-game. More informative console will also tell you if the base was last changed by `PG_X.esp`.
 
 ## For Crash-To-Desktop (CTD) issues of PGPatcher
 
 If PGPatcher itself is crashing, please enable `Debug Logging` and `Trace Logging` under `Processing` in the launcher GUI. Then, after letting it crash again, please make a zip archive of your `logs` folder and include it in your bug report. The `logs` folder is in the same location as `PGPatcher.exe` if installed externally, or in your `overwrite` folder if installed as a mod in Mod Organizer 2.
+
+In addition, try running the patcher with multithreading off to see if it still crashes - this helps devs narrow down the issue.
 
 ## For Crash-To-Desktop (CTD) issues of Skyrim
 
@@ -28,7 +32,7 @@ Please generate a crash dump using [this mod](https://www.nexusmods.com/skyrimsp
 
 ## Minimum Reproducible
 
-Sometimes you might be asked to provide a minimum reproducible is the issue cannot be reproduced by PGPatcher developers. In this case you can follow this procedure to find a reproducible as quickly as possible.
+Sometimes you might be asked to provide a minimum reproducible if the issue cannot be reproduced by PGPatcher developers. In this case you can follow this procedure to find a reproducible as quickly as possible.
 
 You should define a minimum set of mods, if any, that are required to reproduce the bug you are reporting on. We can't hunt through your load orders here. A good technique to finding out which mod is causing the bug is to use the binary search method:
 
