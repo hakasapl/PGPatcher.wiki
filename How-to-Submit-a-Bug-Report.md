@@ -16,7 +16,7 @@ If the issue is with a specific mesh in-game, it is important for the bug report
 
 ### Plugins attached to mesh in question
 
-If the record was modified by `PG_X.esp` (where X is any number), please include a screenshot from [sseedit](https://www.nexusmods.com/skyrimspecialedition/mods/164) of the record with all fields expanded so anything that changed is clear. You can find the formid using more informative console by clicking on the relevant object in-game. More informative console will also tell you if the base was last changed by `PG_X.esp`.
+If the record was modified by `PG_X.esp` (where X is any number), please include a screenshot from [sseedit](https://www.nexusmods.com/skyrimspecialedition/mods/164) of the record with all fields expanded so anything that changed is clear. You can find the formid using more informative console by clicking on the relevant object in-game. More informative console will also tell you if the base was last changed by `PG_X.esp` - if it wasn't, no need to send a screenshot.
 
 ## For Crash-To-Desktop (CTD) issues of PGPatcher
 
