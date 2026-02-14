@@ -54,6 +54,12 @@ The only ways to fix this are:
 1. You or the mod author create a [CM metadata json](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#complex-material-metadata) so that PGPatcher knows what values to use.
 1. You ignore patching these methods by ignoring the whole mod via the mod dialog, or using the methods outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
 
+## I use PBR but some of my PBR is really dark
+
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/f6103efa-d0d5-479d-9db9-f884f1f889bf" />
+
+Disable auto parallax, it is not needed with PGPatcher and can cause issues.
+
 ## Parallax not matching or some other mismatch
 
 Some examples:
