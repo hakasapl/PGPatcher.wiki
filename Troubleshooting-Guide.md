@@ -56,7 +56,7 @@ The only ways to fix this are:
 
 ## I use PBR but some of my PBR is really dark
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/f6103efa-d0d5-479d-9db9-f884f1f889bf" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f6103efa-d0d5-479d-9db9-f884f1f889bf" />
 
 Disable auto parallax, it is not needed with PGPatcher and can cause issues.
 
