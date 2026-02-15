@@ -8,7 +8,7 @@ Verify that the issue you are observing only occurs when the PG output is enable
 
 ## Weird looking texture applied on mesh
 
-<img width="619" height="433" alt="image" src="https://github.com/user-attachments/assets/17c39de8-1d2e-4922-b948-d5c423192260" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/17c39de8-1d2e-4922-b948-d5c423192260" />
 
 This case will happen when the winning mesh in your load order uses different UVs than vanilla. This is often an issue even without PGPatcher. To fix this, you need to ensure your winning textures for this mesh are designed for the winning mesh in your load order. Often this means getting other textures or removing the mesh with the different UV. This case only ever happens when mod authors do not follow best practices by using unique texture paths for meshes with modified UVs. I would suggest asking the mod author of this mesh to follow this practice and use unique paths.
 
@@ -35,7 +35,7 @@ Starting with Community Shaders 1.0 there was a change to how CM/Dynamic cubemap
 ## Texture mismatches
 
 <img src="https://github.com/user-attachments/assets/dab16ff5-8024-4c33-bfd8-52b27956862e" alt="drawing" width="500"/>
-<img src="https://github.com/user-attachments/assets/b873612a-7e32-49d4-90bc-42909b381a91" alt="drawing" width="400"/>
+<img src="https://github.com/user-attachments/assets/b873612a-7e32-49d4-90bc-42909b381a91" alt="drawing" width="500"/>
 
 This is always due to running a stale DynDoLOD output. Every time the PGPatcher is updated TexGen/DynDoLOD must be regenerated **with PG output enabled**. This is because PGPatcher sometimes changes the order of shapes and creates a plugin to reflect those changes in-game. DynDoLOD sometimes overrides these records so it needs to see the updated PGPatcher plugin when generating.
 
@@ -56,7 +56,7 @@ The only ways to fix this are:
 
 ## I use PBR but some of my PBR is really dark
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/f6103efa-d0d5-479d-9db9-f884f1f889bf" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f6103efa-d0d5-479d-9db9-f884f1f889bf" />
 
 Disable auto parallax, it is not needed with PGPatcher and can cause issues.
 
