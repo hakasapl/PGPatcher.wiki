@@ -47,11 +47,9 @@ If you ship a mesh with your mod you have the option to tell PG *NOT* to patch a
 
 ## Ignoring Specific Plugin Records
 
-**DO NOT USE THIS UNTIL 1.0 OR BE PREPARED FOR YOUR PATCHES TO BREAK, RECORD FLAG SUBJECT TO CHANGE BEFORE THEN**
+In plugins, if any winning record has the record flag `24`, which is an otherwise unused flag by the game, PGPatcher won't touch that record, and it will also not patch the mesh attached to that record. **HOWEVER**, if the same mesh is used for multiple records, PGPatcher will still patch the base mesh if not all records have flag `24`, but it will generate a duplicate of it on a new path so the ignored records and meshes remain completely untouched. This should be particularly useful for modlist authors.
 
-In plugins, if any winning record has the record flag `22`, which is an otherwise unused flag by the game, PGPatcher won't touch that record, and it will also not patch the mesh attached to that record. **HOWEVER**, if the same mesh is used for multiple records, PGPatcher will still patch the base mesh if not all records have flag `22`, but it will generate a duplicate of it on a new path so the ignored records and meshes remain completely untouched. This should be particularly useful for modlist authors.
-
-<img width="421" height="523" alt="{6A08EF87-CF79-4AE8-9B73-96ADDBBF23B2}" src="https://github.com/user-attachments/assets/4b8322d6-208f-42d7-bda4-de8845acac2c" />
+<img width="213" height="462" alt="{321E0E01-9DB0-4C9D-A4CB-762244C92CEF}" src="https://github.com/user-attachments/assets/3c0f4648-6f1c-46a0-953f-25f4c74207e7" />
 
 # Specific Materials
 
