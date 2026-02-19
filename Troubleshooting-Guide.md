@@ -37,9 +37,9 @@ Starting with Community Shaders 1.0 there was a change to how CM/Dynamic cubemap
 <img src="https://github.com/user-attachments/assets/dab16ff5-8024-4c33-bfd8-52b27956862e" alt="drawing" width="500"/>
 <img src="https://github.com/user-attachments/assets/b873612a-7e32-49d4-90bc-42909b381a91" alt="drawing" width="500"/>
 
-This is always due to running a stale DynDoLOD output. Every time the PGPatcher output is regenerated, TexGen/DynDoLOD must be regenerated **with PG output enabled**. This is because PGPatcher sometimes changes the order of shapes and creates a plugin to reflect those changes in-game. DynDoLOD sometimes overrides these records so it needs to see the updated PGPatcher plugin when generating.
+This is always due to running a stale DynDoLOD output. Every time the PGPatcher output is regenerated, TexGen/DynDoLOD must be regenerated **with PG output enabled**. This is because PGPatcher overrides static records, and DynDoLOD does this too, so DynDoLOD needs to see the PGPatcher records when generating its own plugin.
 
-If you want to avoid re-running DynDoLOD for most cases, set your output directory to your mod folder and disable zip output. Then, don't delete your old output before running PGPatcher. PGPatcher will read the plugin in your old output to try to match up formids in the same way to avoid this from happening. This does not guarantee 100% that it won't happen, but it usually works 99% of the time.
+If you want to avoid re-running DynDoLOD for most cases, set your output directory to your mod folder and disable zip output. Then, don't delete your old output before running PGPatcher. PGPatcher will read the plugin in your old output to try to match up formids in the same way to avoid this from happening. This does not guarantee 100% that it won't happen, but it usually works 99% of the time. **I WOULD HIGHLY RECOMMEND RERUNNING DYNDOLOD BEFORE A NEW PLAYTHROUGH REGARDLESS**
 
 ## Complex material patches break meshes
 
