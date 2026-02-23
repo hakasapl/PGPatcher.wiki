@@ -13,7 +13,7 @@ You just need runtime requirements. These are:
 1. [.NET Runtime 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 1. [VCRedist x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
 
-In order to see the shaders that PGPatcher patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [True PBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
+In order to see the shaders that PGPatcher patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [TruePBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
 
 ## Game Requirements
 
