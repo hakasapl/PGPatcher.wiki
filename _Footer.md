@@ -1,1 +1,1 @@
-Join us on [Discord](https://discord.gg/3qef2Kf8uS) if you have any questions!
+Join us on [Discord](https://discord.gg/3qef2Kf8uS) if you have any questions! Feel free to open a [GitHub Issue](https://github.com/hakasapl/PGPatcher/issues) if you have suggestions for this wiki.
