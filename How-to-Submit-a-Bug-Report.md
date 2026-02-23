@@ -6,7 +6,8 @@ If the issue is multiple meshes with the same issue, just pick 1 to report on.
 
 If the issue is with a specific mesh in-game, it is important for the bug report to contain the mesh files so we can see what PGPatcher changed in it and analyze the mesh itself. Follow these directions to find both before and after meshes.
 
-1. Open the console in-game and click on the relevant object
+1. If you haven't already, install [More Informative Console](https://www.nexusmods.com/skyrimspecialedition/mods/19250)
+1. Open the console in-game and click on the relevant object. Confirm you have the right object by looking at the more informative console information on the top left. You can use your scrollwheel to scroll between selections that are close by.
 1. Hover over the `Model` field on the top left and press shift
 1. Now go to the `Model Path` field on the right, and press shift again
 1. On the right will be the full path to the relevant NIF file. **Note this path carefully** - PGPatcher sometimes generates duplicate meshes so this path **may not** be the same as the path of the base mesh.
