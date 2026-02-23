@@ -60,7 +60,7 @@ The various patchers should be run in this order. If it's not in the list order 
 
 [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557) is not included in this list because order doesn't technically matter. If you run VRAMr after PGPatcher, ensure PGPatcher output is enabled and generate VRAMr with it enabled. If you run VRAMr before PGPatcher, ensure its output is **DISABLED** before running PGPatcher.
 
-## How to Update
+# How to Update PGPatcher
 
 * If you installed as a mod, install the new version and replace (not merge)
 * If you installed externally, go to the location you installed it and remove everything except the `cfg` folder, then drag the files from the new version in.
