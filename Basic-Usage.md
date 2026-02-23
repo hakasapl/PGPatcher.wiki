@@ -6,7 +6,7 @@ PGPatcher is heavily multithreaded and has a lot of random IOPS. This means that
 
 The more cores you have the more PGPatcher will use by default.
 
-## Offline Requirements
+## Software Requirements
 
 You just need runtime requirements. These are:
 
