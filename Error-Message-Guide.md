@@ -8,7 +8,7 @@ This page will describe errors and warnings in more detail, which show up in the
 
 NIFs in Skyrim do not support non-ASCII characters, therefore PGPatcher will ignore these textures and will not apply them to any meshes/texture sets. The mod author would need to resolve this.
 
-### `Mod {} assets are matching assets from {}. Verify this is intended behavior.`
+### `Mod {} assets match assets from mod {}. Verify this is correct.`
 
 There are 2 cases for this message:
 1. When a texture is applied to a mesh that **does not** come from the mod the texture came from (Texture may not be made for the UVs of the base mesh)
