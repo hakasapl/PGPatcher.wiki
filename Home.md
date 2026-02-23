@@ -1,1 +1,18 @@
-Welcome to the PG wiki! Feel free to make suggestions about documentation in [GitHub issues](https://github.com/hakasapl/PGPatcher/issues) here, on [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946), or through [Discord](https://discord.gg/3qef2Kf8uS).
+Welcome to the PGPatcher wiki!
+
+# For Users
+### [Basic Usage](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage) (Start Here)
+### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
+### [Mod Window](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
+### [Error Message Guide](https://github.com/hakasapl/PGPatcher/wiki/Error-Message-Guide)
+### [Output Overview](https://github.com/hakasapl/PGPatcher/wiki/Output) (Optional)
+### [Patcher Overview](https://github.com/hakasapl/PGPatcher/wiki/Patchers) (Optional)
+### [Troubleshooting Guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
+### [Requesting Support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support)
+
+# Reference Information
+### [Background on Extended Materials](https://github.com/hakasapl/PGPatcher/wiki/Background-on-Extended-Materials)
+
+# For Authors
+### [Mod Authors](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors)
+### [PGTools](https://github.com/hakasapl/PGPatcher/wiki/PGTools)
