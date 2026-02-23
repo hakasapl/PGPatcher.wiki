@@ -16,11 +16,11 @@ There are 2 cases for this message:
 
 Most of the time, these are safe to ignore. For example, you might have this trigger when `Mod A - A random tetexture` and `Mod A - Complex material patch` exist in your load order. They will match each other but that is intended. PGPatcher has no way to determine whether matches like this are intended, hence the warning. You should review all of them and ignore those that are intentional, as those that are **not** intentional can cause serious issues in-game.
 
-### `Skipping BSA {} because it doesn't exist`
+### `BSA is in INI but does not exist: {}`
 
 This message indicates that a BSA was indicated to load in an INI file, but it does not exist. It is generally safe to ignore unless you know that BSA should be loading.
 
-### `File {} in BSA {} contains non-ascii characters which is not handled correctly by Skyrim`
+### `File {} in BSA {} contains non-ascii characters`
 
 BSA files, while on their own can support non-ASCII characters, are problematic in-game as the Skyrim engine has a bug where file hashes are not calculated properly for non-ASCII filenames in BSAs. Therefore, non-ASCII characters should not be used for files in BSAs at all. This is safe to ignore, though it may be good to fix to avoid issues with the game reading this file.
 
