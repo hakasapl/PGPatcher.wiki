@@ -42,7 +42,8 @@ In the CS menu, ensure that `Complex Material` and `PBR` is enabled under `Exten
     1. If not already set and locked, set your game path and game type
 1. Click on `Start Patching`. Wait until you get the mod window.
     1. Read [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window) for more information on the mod window.
-1. After patching is done, either install as a mod, or skip this step if you set your output folder to a mod folder already, just enable the mod.
+1. After patching is done, you will get a confirmation dialog. This dialog may contain some warnings or errors which you must read through. For help with these see [this page](https://github.com/hakasapl/PGPatcher/wiki/Error-Message-Guide)
+1. Press any of the buttons to close the confirmation dialog, then either install as a mod, or if you output directly to a mod folder, simply activate the mod in your mod manager.
 
 The installed mod should overwrite everything in your load order except DynDoLOD/TexGen outputs.
 
