@@ -1,5 +1,5 @@
 # For Users
-### [Basic Usage](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage)
+### [Basic Usage](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage) (Start Here)
 ### [Mod Window](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
 ### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
 ### [Troubleshooting Guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
