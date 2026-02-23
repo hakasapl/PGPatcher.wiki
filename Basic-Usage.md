@@ -40,8 +40,7 @@ In the CS menu, ensure that `Complex Material` and `PBR` is enabled under `Exten
         1. *NOTE*: For MO2, the instance folder is the location can be found by pressing the folder icon in the toolbar then "Open Instance Folder". It should have a `modorganizer.ini file in it`
     1. Set your output directory. I would recommend setting this to an empty mod folder like `PGPatcher_Output` directly, and unchecking the zip option. This will allow you to update your previous output automatically without having to reinstall every time. Keep in mind that the mod must be disabled in your mod manager prior to running PGPatcher.
     1. If not already set and locked, set your game path and game type
-1. Click on `Start Patching`. Wait until you get the mod window.
-    1. Read [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window) for more information on the mod window.
+1. Click on `Start Patching`. Wait until you get the mod window. Learn about the mod window and how to prioritize things on [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window).
 1. After patching is done, you will get a confirmation dialog. This dialog may contain some warnings or errors which you must read through. For help with these see [this page](https://github.com/hakasapl/PGPatcher/wiki/Error-Message-Guide)
 1. Press any of the buttons to close the confirmation dialog, then either install as a mod, or if you output directly to a mod folder, simply activate the mod in your mod manager.
 
