@@ -54,6 +54,12 @@ The only ways to fix this are:
 1. You or the mod author create a [CM metadata json](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#complex-material-metadata) so that PGPatcher knows what values to use.
 1. You ignore patching these methods by ignoring the whole mod via the mod dialog, or using the methods outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
 
+## Some objects are REALLY bright!
+
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/8d24ce86-8891-47f9-8e4f-49f6f1e5c8c4" />
+
+This happens when you have PBR mods in your load order but [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) is not installed or not loaded somehow.
+
 ## I use PBR but some of my PBR is really dark
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f6103efa-d0d5-479d-9db9-f884f1f889bf" />
