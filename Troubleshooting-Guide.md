@@ -8,6 +8,7 @@ Follow this guide in order from top to bottom to hopefully resolve the issue.
 * Hide/delete meshes from the PGPatcher output (use the various mesh filtering / mod filtering options instead, or find the root cause which is the better solution)
     * PGPatcher output meshes are tightly integrated with its plugin, not to mention PGPatcher will create duplicate meshes at new paths at times as well. Deleting meshes from the output is never the solution. It might work, but it likely will break other stuff and it is not supported.
 * Put any meshes after PGPatcher except DynDoLOD - I don't care if a mod author is telling you to do this, they are wrong!
+    * Same reason as above, PGPatcher must control what meshes win in the end.
 
 ## Validate that PG output is causing the issue
 
