@@ -2,9 +2,17 @@ This guide is intended to help users with troubleshooting issues resulting from 
 
 Follow this guide in order from top to bottom to hopefully resolve the issue.
 
+# Introduction
+
+## Common things that users often think are okay and you **SHOULD NEVER DO** that **WILL** cause issues
+* Hide/delete meshes from the PGPatcher output (use the various mesh filtering / mod filtering options instead, or find the root cause which is the better solution)
+* Put any meshes after PGPatcher except DynDoLOD
+
 ## Validate that PG output is causing the issue
 
 Verify that the issue you are observing only occurs when the PG output is enabled in your mod manager. If yes, continue below.
+
+# Common Issues
 
 ## Weird looking texture applied on mesh
 
