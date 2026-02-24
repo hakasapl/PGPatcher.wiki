@@ -83,7 +83,3 @@ Some examples:
 All of these examples are a result of your PG mod priority order not being set correctly. Please follow the guidance of [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window) to make sure you are setting up your priority order correctly.
 
 For these cases it can also help to see the warnings that are posted at the end of mesh generation, which tell you if assets from different mods are used together. You should verify that everything there is as it should be, and if it's not, you can resolve it by adjusting your priority order.
-
-## Still have issues after all this?
-
-Please file a bug report either on [github](https://github.com/hakasapl/PG/issues) or on [nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946). **Follow the bug report instructions [here](https://github.com/hakasapl/PG/wiki/How-to-Submit-a-Bug-Report)**
