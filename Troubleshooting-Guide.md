@@ -10,10 +10,6 @@ Follow this guide in order from top to bottom to hopefully resolve the issue.
 * Put any meshes after PGPatcher except DynDoLOD - I don't care if a mod author is telling you to do this, they are wrong!
     * Same reason as above, PGPatcher must control what meshes win in the end.
 
-## Validate that PG output is causing the issue
-
-Verify that the issue you are observing only occurs when the PG output is enabled in your mod manager. If yes, continue below.
-
 # Common Issues
 
 ## Weird looking texture applied on mesh
