@@ -4,7 +4,7 @@ Follow this guide in order from top to bottom to hopefully resolve the issue.
 
 # Introduction
 
-## Common things that users often think are okay and you **SHOULD NEVER DO** that **WILL** cause issues
+## Common things that you **should never do** that **will** cause issues
 * Hide/delete meshes from the PGPatcher output (use the various mesh filtering / mod filtering options instead, or find the root cause which is the better solution)
 * Put any meshes after PGPatcher except DynDoLOD - I don't care if a mod author is telling you to do this, they are wrong!
 
