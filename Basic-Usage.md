@@ -15,6 +15,14 @@ You just need runtime requirements. These are:
 
 In order to see the shaders that PGPatcher patches in-game, you need to install either [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) or [ENBSeries](http://enbdev.com/download_mod_tesskyrimse.html). If you want to use [TruePBR](https://www.nexusmods.com/skyrimspecialedition/articles/9414) textures, only Community shaders is supported.
 
+## Mod Compatibility
+
+* [Auto Parallax](https://www.nexusmods.com/skyrimspecialedition/mods/79473) is **INCOMPATIBLE** and should not be used. PGPatcher replaces its functionality completely.
+* All parallax mods are compatible
+* All complex material mods are compatible if they use community-defined [best-practice values](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#complex-material). If they do not, they can be made compatible by ignoring their meshes in the PGPatcher [mod window](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
+* All PBR mods are compatible as long as they include [patcher jsons](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#pbr) (99% do)
+* All other mods should be compatible
+
 ## Game Requirements
 
 ### ENBSeries Setup
