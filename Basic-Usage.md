@@ -17,7 +17,7 @@ In order to see the shaders that PGPatcher patches in-game, you need to install 
 
 ## Mod Compatibility
 
-* [Auto Parallax](https://www.nexusmods.com/skyrimspecialedition/mods/79473) is **INCOMPATIBLE** and should not be used. PGPatcher replaces its functionality completely.
+* [Auto Parallax](https://www.nexusmods.com/skyrimspecialedition/mods/79473) is **INCOMPATIBLE** with PBR and **REDUNDANT** for all other cases. PGPatcher replaces its functionality completely.
 * All parallax mods are compatible
 * All complex material mods are compatible if they use community-defined [best-practice values](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#complex-material). If they do not, they can be made compatible by ignoring their meshes in the PGPatcher [mod window](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
 * All PBR mods are compatible as long as they include [patcher jsons](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#pbr) (99% do)
