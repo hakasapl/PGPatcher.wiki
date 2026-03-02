@@ -20,6 +20,17 @@ There are several reasons why you might get an undesirable result. These can be:
 
 Yes it does. PGPatcher is a dynamic patcher and if there exists a mesh in its output then it found a reason to patch it. This depends on your selected patchers and the mods in your load order. PGPatcher is not just about parallax/CM/PBR, some of the general purpose patchers have wider matching criteria. That being said, the reason PGPatcher patched a mesh may in itself be a bug so you are welcome to file a bug report for further investigation.
 
+## Why isn't PGPatcher patching this mesh/shape!?
+
+First, verify that this is actually an issue **IN-GAME**. The way the output is constructed isn't always straight forward since PGPatcher will do things like skip the base mesh and use duplicates instead if that is determined to be the most optimal. If the mesh actually is not patched in-game, keep reading.
+
+PGPatcher may not have patched a mesh for some of these reasons:
+* The patcher you are expecting to patch it does not meet its requirements - see [Patchers](https://github.com/hakasapl/PGPatcher/wiki/Patchers)
+* You are patching PBR and the result textures do not exist in some capacity. Enable `Mod Dev Mode` and check your warnings to troubleshoot this.
+* You are letting an enabled default mod win over a non-default one, which tells PGPatcher to prioritize doing nothing for those textures.
+* You have rules set in your blocklist, allowlist, plugin rules, or mod rules, which is telling PGPatcher to ignore this mesh.
+* The mesh is never used in-game (doesn't show up in plugins)
+
 ## Isn't it better for mod authors to make the meshes?
 
 No. Enabling shaders on meshes is entirely deterministic and you can think of it as a set of "switches" in meshes. Mod authors should only provide meshes for convenience, it will always be better to patch your own meshes with a utility like PG so that any mesh improvement/fixes you may have get patched automatically.
