@@ -30,6 +30,7 @@ PGPatcher may not have patched a mesh for some of these reasons:
 * You are letting an enabled default mod win over a non-default one, which tells PGPatcher to prioritize doing nothing for those textures.
 * You have rules set in your blocklist, allowlist, plugin rules, or mod rules, which is telling PGPatcher to ignore this mesh.
 * The mesh is never used in-game (doesn't show up in plugins)
+* The mesh is corrupt (this will be an error in your confirmation dialog)
 
 ## Isn't it better for mod authors to make the meshes?
 
