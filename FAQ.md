@@ -14,7 +14,6 @@ There are several reasons why you might get an undesirable result. These can be:
     * You can use [SNIFF](https://www.nexusmods.com/newvegas/mods/67829) to check for errors on the base mesh. Resolve base meshes before submitting a bug report for PG.
 * You have your PGPatcher priority order set wrong in relation to your loose file order. See [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Priority) for details.
 * You've hit one of the other cases in the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
-* There is a bug in PGPatcher - software is software and this case is ALWAYS possible. Please validate that all of the above are not the cause of the issue before filing a bug report. [How to submit a bug report](https://github.com/hakasapl/PGPatcher/wiki/How-to-Submit-a-Bug-Report)
 
 ## Why is PGPatcher touching XYZ mesh!? It has no reason to!?
 
@@ -30,7 +29,7 @@ PGPatcher may not have patched a mesh for some of these reasons:
 * You are letting an enabled default mod win over a non-default one, which tells PGPatcher to prioritize doing nothing for those textures.
 * You have rules set in your blocklist, allowlist, plugin rules, or mod rules, which is telling PGPatcher to ignore this mesh.
 * The mesh is never used in-game (doesn't show up in plugins)
-* The mesh is corrupt (this will be an error in your confirmation dialog)
+* The mesh is corrupt or malformed (this will be an error in your confirmation dialog)
 
 ## Isn't it better for mod authors to make the meshes?
 
