@@ -42,7 +42,7 @@ This warning will occur when texture paths in plugin TXST records are not readab
 
 ### `Weight slider enabled but mesh name doesn't end with _0.nif or _1.nif: {}`
 
-There is no case where a weight slider should be enabled but the mesh is not named properly. This record is skipped by PGPatcher for the run.
+There is no case where a weight slider should be enabled but the mesh is not named properly. This record is skipped by PGPatcher for the run. This should be reported to the original author of the mod in question.
 
 ## Errors
 
