@@ -3,8 +3,8 @@
 ### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
 ### [Mod Window](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
 ### [Error Message Guide](https://github.com/hakasapl/PGPatcher/wiki/Error-Message-Guide)
-### [Output Overview](https://github.com/hakasapl/PGPatcher/wiki/Output) (Optional)
-### [Patcher Overview](https://github.com/hakasapl/PGPatcher/wiki/Patchers) (Optional)
+### [Output Overview](https://github.com/hakasapl/PGPatcher/wiki/Output) (Optional to Read)
+### [Patcher Overview](https://github.com/hakasapl/PGPatcher/wiki/Patchers) (Optional to Read)
 ### [Troubleshooting Guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
 ### [Requesting Support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support)
 
