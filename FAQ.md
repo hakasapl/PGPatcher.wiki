@@ -6,14 +6,14 @@ If you want PGPatcher NOT to patch a mesh the correct way is to make use of the 
 
 ## Why does this tool break some meshes?
 
-If certain criteria are met, it doesn't. People who claim this without first confirming with a dev of PGPatcher are wrong. This criteria is outlined below. Also take a look at the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide) for some common pitfalls.
+If certain criteria are met, it doesn't. People who claim this without first confirming with a dev of PGPatcher are wrong. Use the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide) to identify some common pitfalls in your load order. Feel free to [request support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support).
 
-There are several reasons why you might get an undesirable result. These can be:
-* The original modded mesh or texture is bad (Complex material mesh not using best practice values, blocks not sorted properly, etc.) - and yes, even if the issue only happens with PGPatcher output enabled, the original mesh/texture could still be faulty. PGPatcher operates under the assumption that all input meshes are correctly configured. This is not always the case - there are a lot of bad meshes on the nexus.
-    * For these cases it's best to talk to the mod author. If they tell you they have no plans to use best practice values or fix their meshes, just ignore patching their meshes by right clicking their mod in the mod window during patching. **DO NOT LOAD THEIR MESHES AFTER PG EVEN IF THEY TELL YOU TO - THEY ARE WRONG - IT WILL BREAK THINGS**
-    * You can use [SNIFF](https://www.nexusmods.com/newvegas/mods/67829) to check for errors on the base mesh. Resolve base meshes before submitting a bug report for PG.
-* You have your PGPatcher priority order set wrong in relation to your loose file order. See [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Priority) for details.
-* You've hit one of the other cases in the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
+That being said, there are cases where PGPatcher might "break" a mesh even if everything in your load order is technically correct. These cases only happen when:
+* Mod author does not use best practice shader properties for their complex material textures (Fix is to just right click the mod and click ignore in the PGPatcher mod window)
+* Mod author intends for their cubemap to be a real texture that is important to the mesh rather than just a reflection. For example [this mod](https://www.nexusmods.com/skyrimspecialedition/mods/131114). In this case it is best to simply remove/hide any complex material texture matching their textures. Often this happens to users who use tools like [ParallaxR](https://www.nexusmods.com/skyrimspecialedition/mods/124711) to generate parallax maps for their whole modlist. While the tool itself is helpful for a first pass at parallax maps, DO NOT run it on your whole modlist. Do it for things where you can't find ready made parallax where you want parallax only.
+* There exists some as-of-yet unknown bug in the patching pipeline causing an issue, this is very rare but not impossible.
+
+TLDR: User Skill Issue - please [Request Support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support)
 
 ## Why is PGPatcher touching XYZ mesh!? It has no reason to!?
 
