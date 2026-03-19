@@ -164,11 +164,11 @@ Same rules as above but match normal instead of diffuse.
 
 `"path_contains": ""`
 
-This will match any diffuse that contains the string specified in this field anywhere in the diffuse path.
+This will match any diffuse that contains the string specified in this field anywhere in the diffuse path. **Avoid using this when possible, it is a lot slower than `match_diffuse` and `match_normal`**
 
 `"nif_filter": ""`
 
-If this field is specified, only NIFs that contain this string in their path will be patched.
+If this field is specified, only NIFs that contain this string in their path will be patched. **Avoid using this when possible, it can be slow**
 
 ### General Fields
 
