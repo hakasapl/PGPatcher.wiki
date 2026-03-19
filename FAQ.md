@@ -1,12 +1,6 @@
-## Can I put meshes after the PGPatcher output in my loose file order?
-
-**NO!** (except for DynDoLOD). This is because PGPatcher often redirects mesh paths in its plugin overrides, and also creates duplicate meshes when needed for mixed shader types (for example if base mesh is patched for parallax but an alternate texture in a plugin cannot be parallax). If a mod author or anyone else is telling you to put meshes (even if it is their own meshes) after PGPatcher **THEY ARE WRONG** and they should contact PGPatcher authors if they have any questions. The vast majority of bug reports arise from people not getting this fact.
-
-If you want PGPatcher NOT to patch a mesh the correct way is to make use of the mesh blocklist, mod ignore feature, or the mod author features outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
-
 ## Why does this tool break some meshes?
 
-If certain criteria are met, it doesn't. People who claim this without first confirming with a dev of PGPatcher are wrong. Use the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide) to identify some common pitfalls in your load order. Feel free to [request support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support).
+If your load order and PGPatcher configuration are correct, it doesn't (caveat below this). People who claim this without first confirming with a dev of PGPatcher are wrong. Use the [troubleshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide) to identify some common pitfalls in your load order. Feel free to [request support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support).
 
 That being said, there are cases where PGPatcher might "break" a mesh even if everything in your load order is technically correct. These cases only happen when:
 * Mod author does not use best practice shader properties for their complex material textures (Fix is to just right click the mod and click ignore in the PGPatcher mod window)
@@ -14,6 +8,12 @@ That being said, there are cases where PGPatcher might "break" a mesh even if ev
 * There exists some as-of-yet unknown bug in the patching pipeline causing an issue, this is very rare but not impossible.
 
 TLDR: User skill issue - please [request support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support)
+
+## Can I put meshes after the PGPatcher output in my loose file order?
+
+**NO!** (except for DynDoLOD). This is because PGPatcher often redirects mesh paths in its plugin overrides, and also creates duplicate meshes when needed for mixed shader types (for example if base mesh is patched for parallax but an alternate texture in a plugin cannot be parallax). If a mod author or anyone else is telling you to put meshes (even if it is their own meshes) after PGPatcher **THEY ARE WRONG** and they should contact PGPatcher authors if they have any questions. The vast majority of bug reports arise from people not getting this fact.
+
+If you want PGPatcher NOT to patch a mesh the correct way is to make use of the mesh blocklist, mod ignore feature, or the mod author features outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
 
 ## Why is PGPatcher touching XYZ mesh!? It has no reason to!?
 
