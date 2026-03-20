@@ -17,7 +17,7 @@ If you want PGPatcher NOT to patch a mesh the correct way is to make use of the 
 
 ## Why is PGPatcher touching XYZ mesh!? It has no reason to!?
 
-Yes it does. PGPatcher is a dynamic patcher and if there exists a mesh in its output then it found a reason to patch it. This depends on your selected patchers and the mods in your load order. PGPatcher is not just about parallax/CM/PBR, some of the general purpose patchers have wider matching criteria. That being said, the reason PGPatcher patched a mesh may in itself be a bug so you are welcome to file a bug report for further investigation. See the [patcher overview](https://github.com/hakasapl/PGPatcher/wiki/Patchers) page to see what the criteria is for each patcher.
+Yes it does. PGPatcher is a dynamic patcher and if there exists a mesh in its output then it found a reason to patch it. This depends on your selected patchers and the mods in your load order. PGPatcher is not just about parallax/CM/PBR, some of the general purpose patchers have wider matching criteria. See the [patcher overview](https://github.com/hakasapl/PGPatcher/wiki/Patchers) page to see what the criteria is for each patcher.
 
 ## Why isn't PGPatcher patching this mesh/shape!?
 
