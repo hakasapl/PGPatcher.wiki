@@ -5,7 +5,7 @@ If your load order and PGPatcher configuration are correct, it doesn't (caveat b
 That being said, there are cases where PGPatcher might "break" a mesh even if everything in your load order is technically correct. These cases only happen when:
 * Mod author does not use best practice shader properties for their complex material textures (Fix is to just right click the mod and click ignore in the PGPatcher mod window)
 * Mod author intends for their cubemap to be a real texture that is important to the mesh rather than just a reflection. For example [this mod](https://www.nexusmods.com/skyrimspecialedition/mods/131114). In this case it is best to simply remove/hide any complex material texture matching their textures. Often this happens to users who use tools like [ParallaxR](https://www.nexusmods.com/skyrimspecialedition/mods/124711) to generate parallax maps for their whole modlist. While the tool itself is helpful for a first pass at parallax maps, DO NOT run it on your whole modlist. Do it for things where you can't find ready made parallax where you want parallax only.
-* There exists some as-of-yet unknown bug in the patching pipeline causing an issue, this is very rare but not impossible.
+* There exists some as-of-yet unknown bug in the patching pipeline causing an issue, this is very rare but not impossible. If you request support we should be able to identify whether this is the case.
 
 TLDR: User skill issue - please [request support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support)
 
