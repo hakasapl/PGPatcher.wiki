@@ -1,5 +1,7 @@
 We are happy to help you with issues you are experiencing with PGPatcher. Support is offered on [Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/120946?tab=posts) or [Discord](https://discord.gg/3qef2Kf8uS). GitHub issues are primarily for feature requests or bug reports, not for general support, though if you suspect something is a bug, feel free to file a GitHub report as well.
 
+Please read the [trbouelshooting guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide) in full before requesting support.
+
 Please include any and all relevant information in your request as outlined below. It is very difficult to help without this information.
 
 ## Obtaining Mesh Information
