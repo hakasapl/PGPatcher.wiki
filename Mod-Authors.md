@@ -178,7 +178,7 @@ If `delete: true` is specified, the matching shape will be deleted from the resu
 
 `"smooth_angle": 60`
 
-Smooths the normals (and removes doubled vertices) where the angle is less extreme (flatter) than the given number in degrees, useful when sharp edges look bad with high resolution textures.
+Smooths the normals (and removes doubled vertices) where the angle is less extreme (flatter) than the given number in degrees, useful when sharp edges look bad with high resolution textures. **Use this sparingly only when required, it is very costly and will slow down mesh patching**
 
 `"vertex_colors": true/false`
 
