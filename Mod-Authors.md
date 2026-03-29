@@ -176,7 +176,7 @@ If this field is specified, only NIFs that contain this string in their path wil
 
 If `delete: true` is specified, the matching shape will be deleted from the result mesh.
 
-`"smooth_angle": true/false`
+`"smooth_angle": 60`
 
 Smooths the normals (and removes doubled vertices) where the angle is less extreme (flatter) than the given number in degrees, useful when sharp edges look bad with high resolution textures.
 
