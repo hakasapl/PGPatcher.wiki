@@ -33,4 +33,4 @@ Complex material is a different kind of shader that builds on the vanilla enviro
 
 # TruePBR (Community Shaders Only)
 
-Community Shaders exclusive feature that will save us all - it does all of the above and more. See their wiki here: [TruePBR Wiki](https://github.com/doodlum/skyrim-community-shaders/wiki/True-PBR)
+Community Shaders exclusive feature that will save us all - it does all of the above and more. See their wiki here: [TruePBR Wiki](https://modding.wiki/en/skyrim/developers/community-shaders/true-pbr-home)
