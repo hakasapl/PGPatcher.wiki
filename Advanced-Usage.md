@@ -58,7 +58,7 @@ If a customization option is a CLI argument instead of a GUI option, it means it
 
 ### `--console`
 
-Enables the console. If you used PGPatcher prior to 1.0 you may remember it used to be console only. That backend never changed, but the console is not hidden by default. If you like seeing all the messages live you can re-enable it with this flag.
+Enables the console. If you used PGPatcher prior to 1.0 you may remember it used to be console only. That backend never changed, but the console is now hidden by default. If you like seeing all the messages live you can re-enable it with this flag.
 
 ### `--autostart`
 
