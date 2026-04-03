@@ -9,9 +9,9 @@
 ### [Troubleshooting Guide](https://github.com/hakasapl/PGPatcher/wiki/Troubleshooting-Guide)
 ### [Requesting Support](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support)
 
-# Reference Information
-### [Background on Extended Materials](https://github.com/hakasapl/PGPatcher/wiki/Background-on-Extended-Materials)
-
 # For Authors
 ### [Mod Authors](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors)
 ### [PGTools](https://github.com/hakasapl/PGPatcher/wiki/PGTools)
+
+# Reference Information
+### [Background on Extended Materials](https://github.com/hakasapl/PGPatcher/wiki/Background-on-Extended-Materials)
