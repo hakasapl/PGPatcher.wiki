@@ -8,7 +8,7 @@ If you do not want to use the more advanced customization options PGPatcher has,
 
 With this window you can tell PGPatcher which records to patch in plugins. In the list is every record type (using xedit naming conventions) which is modeled (has a MODL record component). These are the only records PGPatcher patches.
 
-Disabling a record type means PGPatcher will **never** patch that record type and therefore its corresponding mesh. **However**, if a certain mesh appears in multiple records, but some are still enabled, PGPatcher may still try to patch the mesh for those records that are enabled. If a mesh needs to patched for this case, PGPatcher will duplicate that mesh as part of its mesh permutation system and **leave the original mesh unpatched** to ensure that the record type that is ignored remains fully untouched including the mesh attached to it.
+Disabling a record type means PGPatcher will **never** patch that record type and therefore its corresponding mesh. **However**, if a certain mesh appears in multiple records, but some are still enabled, PGPatcher may still try to patch the mesh for those records that are enabled. If a mesh needs to be patched for this case, PGPatcher will duplicate that mesh as part of its mesh permutation system and **leave the original mesh unpatched** to ensure that the record type that is ignored remains fully untouched including the mesh attached to it.
 
 ### Mesh Allowlist / Blocklist
 
