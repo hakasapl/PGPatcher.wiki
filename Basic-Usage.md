@@ -38,6 +38,12 @@ After installing ENBSeries and a preset, you will need to open `enbseries.ini` a
 
 In the CS menu, ensure that `Complex Material` is enabled under `Extended Materials`. This is the default.
 
+### Snow Mod
+
+You don't need any snow mod to use PGPatcher, but [Better Dynamic Snow 3](https://www.nexusmods.com/skyrimspecialedition/mods/9121) is my recommendation. [Simplicity of Snow](https://www.nexusmods.com/skyrimspecialedition/mods/56235) will work fine with parallax and complex material, however, it being multipass means snow will appear to float and not match the contours of the parallax underneath. If you use PBR you cannot use [Simplicity of Snow](https://www.nexusmods.com/skyrimspecialedition/mods/56235), as PBR rendering on multipass is not supported by Community Shaders.
+
+To see PBR snow materials with single-pass snow, the underlying material must be patched for PBR, otherwise the snow on top will not render as PBR.
+
 # Usage
 
 1. Install the PGPatcher archive as a mod (You can do this as an external app instead, but for simplicity I am advising users who don't care to install it as a mod)
