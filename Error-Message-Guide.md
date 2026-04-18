@@ -82,7 +82,7 @@ This will occur when something on your system is preventing PGPatcher from readi
 
 ### `Weighted mesh variant for '{}' not created. Weight variants (_0 and _1) do not match.` or `Weighted mesh variants '{}' and '{}' do not match.`
 
-Weighted meshes refer to meshes where weight sliders are enabled in ARMA (Armor Addon) records. These meshes usually end in `_0.nif` or `_1.nif`. PGPatcher patches them independently. If it turns out that only one of them was outputted and not the other (first message), or the 2 outputted variants do not match in terms of block types and IDs (second message), it means the original _0 and _1 variants are somehow different, which is not allowed and will cause issues in-game. This should be fixed by the mod author of these meshes.
+Weighted meshes refer to meshes where weight sliders are enabled in ARMA (Armor Addon) records. These meshes usually end in `_0.nif` or `_1.nif`. PGPatcher patches them independently. If it turns out that only one of them was outputted and not the other (first message), or the 2 outputted variants do not match in terms of block types and IDs (second message), it means the original _0 and _1 variants are somehow different (in either meshes or plugins), which is not allowed and will cause issues in-game. This can happen in plugins if the weight slider is enabled on one use of the mesh but disabled on a different use of the mesh. This should be fixed by the mod author of these meshes.
 
 ### `Failed to read plugin: {}`
 
