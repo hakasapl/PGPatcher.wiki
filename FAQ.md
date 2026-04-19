@@ -67,3 +67,7 @@ For these reasons, PGPatcher was never designed to be able to run on single mods
 ## Mods become redundant after running PGPatcher, should I delete them?
 
 No. If a mod contains only meshes it might become redundant after running PGPatcher if all meshes from it were patched. You should keep the mod though as it is needed the next time you update your PGPatcher output.
+
+## Do I still need "parallax" pre-patched meshes?
+
+No. PGPatcher will patch meshes for you to enable appropriate shaders where required. It ultimately will not hurt if you have them in your load order as long as the `Disable Pre-patched Materials` patcher is enabled, but the cleanest way is to just not have them in the first place. Be careful though, some mod authors do modifications to meshes other than just enabling parallax which you may want to keep. It is best to ask the mod author.
