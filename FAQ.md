@@ -63,3 +63,7 @@ There are several reasons for this:
 * PGPatcher needs to see all your mods to look in their plugins and determine where each mesh is used, and whether any special processing is required in the cases where alternate textures are used in plugins.
 
 For these reasons, PGPatcher was never designed to be able to run on single mods and you wouldn't want to do that anyway.
+
+## Mods become redundant after running PGPatcher, should I delete them?
+
+No. If a mod contains only meshes it might become redundant after running PGPatcher if all meshes from it were patched. You should keep the mod though as it is needed the next time you update your PGPatcher output.
