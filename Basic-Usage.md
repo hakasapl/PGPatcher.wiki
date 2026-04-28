@@ -38,7 +38,7 @@ After installing ENBSeries and a preset, you will need to open `enbseries.ini` a
 
 In the CS menu, ensure that `Complex Material` is enabled under `Extended Materials`. This is the default.
 
-### Snow Mod
+### Snow/Ash Mod
 
 You don't need any snow mod to use PGPatcher, but [Better Dynamic Snow 3](https://www.nexusmods.com/skyrimspecialedition/mods/9121) is my recommendation. [Simplicity of Snow](https://www.nexusmods.com/skyrimspecialedition/mods/56235) will work fine with parallax and complex material, however, it being multipass means snow will appear to float and not match the contours of the parallax underneath. If you use PBR you cannot use [Simplicity of Snow](https://www.nexusmods.com/skyrimspecialedition/mods/56235), as PBR rendering on multipass is not supported by Community Shaders.
 
@@ -63,11 +63,14 @@ The installed mod should overwrite everything in your load order except DynDoLOD
 
 `PG_X.esp` plugins (where `X` is any number) **MUST BE LOADED LAST**, except for DynDoLOD/TexGen Outputs. LOOT will sort these plugins correctly.
 
-# Patcher Order of Operations
+# Other Patchers
 
 The various patchers should be run in this order. If it's not in the list order probably doesn't matter or we don't know about it yet (feel free to ask).
 
 1. Bodyslide
+    1. Make sure the bodyslide output is a **mod** and that mod is active prior to generating PGPatcher.
+    1. To output to a mod use the preferences within the **Bodyslide GUI** NOT the MO2 output to mod option. This is because this MO2 function will only place NEW files into the mod. Existing meshes in your modlist will instead of overwritten by the patched bodyslide mesh, forever modifying the ORIGINAL mod. This is an unsolvable limitation of the MO2 USVFS.
+1. Synthesis
 1. PGPatcher (Keep PGPatcher output enabled for the rest of this list!)
 1. TexGen
 1. DynDoLOD
