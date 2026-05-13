@@ -14,4 +14,5 @@
 ### [PGTools](https://github.com/hakasapl/PGPatcher/wiki/PGTools)
 
 # Reference Information
+### [Mesh Permutation System](https://github.com/hakasapl/PGPatcher/wiki/Mesh-Permutation-System)
 ### [Background on Extended Materials](https://github.com/hakasapl/PGPatcher/wiki/Background-on-Extended-Materials)
