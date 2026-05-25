@@ -148,6 +148,11 @@ You can also define defaults which will be applied to every entry unless also de
 
 **NOTE:** PG will **NOT** patch a shape if any texture set from the result of your combined JSON objects in a given match does not exist.
 
+If more than one json entry matches a given shape, PGPatcher will prioritize in the following order:
+1. Mod Order
+1. If within the same mod, alphabetical order (`folderA/A.json` wins over `folderA/B.json`)
+1. If within the same file, higher up entries win over lower ones
+
 The following fields are available for each JSON object:
 
 ### Matching Fields
