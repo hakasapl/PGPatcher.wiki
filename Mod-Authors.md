@@ -157,7 +157,7 @@ The following fields are available for each JSON object:
 
 ### Matching Fields
 
-Matching fields are used to match a given JSON object to an existing shape. If more than one rule matches, they will be executed sequentially in the order they are in the JSON file. PG will **NOT** allow matches across JSON files, only one JSON file can match a given shape.
+Matching fields are used to match a given JSON object to an existing shape. If more than one rule matches, they will be executed sequentially in the order they are in the JSON file. PG will **NOT** allow matches across JSON entries, only one JSON entry can match a given shape.
 
 `"texture": ""` or `"match_diffuse": ""`
 
@@ -170,6 +170,10 @@ Same rules as above but match normal instead of diffuse.
 `"path_contains": ""`
 
 This will match any diffuse that contains the string specified in this field anywhere in the diffuse path. **Avoid using this when possible, it is a lot slower than `match_diffuse` and `match_normal`**
+
+`"matchX": ""`
+
+Where `X` is any number 1 through 9. This field allows for you to match any texture slot. This requires the full path ie. `textures\\folderA\\texture.dds`.
 
 `"nif_filter": ""`
 
