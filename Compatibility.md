@@ -3,4 +3,4 @@ In general, PGPatcher should be compatible with everything when set-up correctly
 ## Known Incompatibilities
 
 * [Model Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/136461) - Not technically incompatible but PGPatcher bases its patching on plugin records, which model swapper skips completely. You might get bad results if it swaps in a mesh with a certain shader type PGPatcher wasn't expecting as the mesh permutation system will not extend to this. If you only use model swapper for meshes that do not use alternate textures in plugins, it should be okay.
-* [Auto Parallax](https://www.nexusmods.com/skyrimspecialedition/mods/79473) - It will interfere with PBR. It is not needed, PGPatcher does everything it did
+* [Auto Parallax](https://www.nexusmods.com/skyrimspecialedition/mods/79473) - It will interfere with PBR. It is not needed, PGPatcher already does everything it does
