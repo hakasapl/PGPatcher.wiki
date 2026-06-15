@@ -1,5 +1,6 @@
 # For Users
 ### [Basic Usage](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage) (Start Here)
+### [Compatibility](https://github.com/hakasapl/PGPatcher/wiki/Compatibility)
 ### [Advanced Usage](https://github.com/hakasapl/PGPatcher/wiki/Advanced-Usage)
 ### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
 ### [Mod Window](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
