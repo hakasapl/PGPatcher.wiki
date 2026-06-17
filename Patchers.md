@@ -131,16 +131,3 @@ Requires [hair specular](https://www.nexusmods.com/skyrimspecialedition/mods/149
 # Global Patchers
 
 Global patchers apply on the mesh as a whole rather than an individual shape, which the other patchers above do.
-
-## Fix Effect Lighting (CS Only) - Experimental
-
-This patcher enables effects to receive ambient lighting (things like waterfalls and mountain fog, etc.). The technique is the same as the one used in [CS Particle Patch](https://www.nexusmods.com/skyrimspecialedition/mods/147270), however, that mod would still be useful as the mod author makes some changes by-hand which an automated tool would not be able to replicate.
-
-### Requirements
-* [Mesh] Shader property is an effect shader
-* [Mesh] Shader property flag `uniform_scale` is not already set
-* [Mesh] Shader property flags `effect_lighting` IS set
-
-### What it Does
-* [Mesh] Sets lighting influence to `255`
-* [Mesh] Sets shader property `uniform_scale`
