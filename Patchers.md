@@ -32,7 +32,7 @@ Also called `Complex Parallax` sometimes (They are the same thing). Parallax is 
 * [Mesh] Shape does not have alpha property (`NiAlphaProperty` cannot be attached to shape)
 * [Mesh] Shader property is of `default`, `parallax`, or `environment mapping` shader type before patching
 * [Mesh] Shader property is not a decal (No `decal` or `dynamic_decal` shader flags)
-* [Mesh] Shader property does not have `soft lighting`, `rim lighting`, or `back lighting` flags
+* [Mesh] Shader property does not have `soft lighting`, `rim lighting`, `back lighting`, or `anisotropic lighting` flags
 
 ### What it Does
 * [Plugin/Mesh] Adds matching parallax height map texture to parallax slot of texture set
