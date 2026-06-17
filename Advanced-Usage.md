@@ -79,3 +79,15 @@ Forces dark mode in the GUI. This is experimental but seems to work well for mos
 ### `--force-always-cm`
 
 Enabling this flag will tell the `Upgrade Parallax to Complex Material` patcher to always upgrade to complex material instead of only when required. This will result in no parallax shader in your game, only complex material. This should never be needed, but some people want it.
+
+### `--disable-dyncubemap`
+
+Disables dynamic cubemap for complex material patching. Only use this if you need to have dynamic cubemap disabled in ENB or CS.
+
+### `--ignore-mo2vfscheck`
+
+Ignores the check to make sure PGPatcher is running from within MO2 when you have MO2 selected. This is useful only for Linux users.
+
+### `--consider-allmeshes`
+
+Considers patching all meshes, not just those that are used by in the game in plugins.
