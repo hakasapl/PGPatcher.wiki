@@ -3,6 +3,7 @@ Welcome to the PGPatcher wiki!
 # For Users
 ### [Basic Usage](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage) (Start Here)
 ### [Advanced Usage](https://github.com/hakasapl/PGPatcher/wiki/Advanced-Usage)
+### [Compatibility](https://github.com/hakasapl/PGPatcher/wiki/Compatibility)
 ### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
 ### [Mod Window](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
 ### [Error Message Guide](https://github.com/hakasapl/PGPatcher/wiki/Error-Message-Guide)
