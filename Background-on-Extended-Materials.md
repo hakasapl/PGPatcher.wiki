@@ -37,10 +37,10 @@ Community Shaders exclusive feature that will save us all - it does all of the a
 
 Legacy terrain parallax requires the height map information to be stored in the alpha layer of the diffuse texture. This breaks alpha blending on meshes, which mods like [Terrain Parallax Blending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/88261) provide a bandaid fix for.
 
-## Terrain Helper / PBR Terrain
+## Terrain Helper Parallax
 
-[Terrain Helper](https://www.nexusmods.com/skyrimspecialedition/mods/143149) is a mod which allows terrain parallax to work with a discrete parallax map, much like in meshes. This solves the blending issue. This solves a lot of performance and mod development problems so it is considered the correct way for terrain parallax to be implemented as of its release. Terrain Helper works for ENB and CS. PBR terrain in Community Shaders uses a similar technique to terrain helper to accomplish the same thing, except they also allow PBR RMAOS maps in addition to parallax to be rendered on terrain.
+[Terrain Helper](https://www.nexusmods.com/skyrimspecialedition/mods/143149) is a mod which allows terrain parallax to work with a discrete parallax map, much like in meshes. This solves the blending issue. This solves a lot of performance and mod development problems so it is considered the correct way for terrain parallax to be implemented as of its release. Terrain Helper works for ENB and CS.
 
 ## TruePBR (Community Shaders Only)
 
-PBR can be applied to terrain as well. See here: [TruePBR Wiki](https://modding.wiki/en/skyrim/developers/community-shaders/true-pbr-home)
+Using a similar technique to Terrain Helper, PBR can be applied to terrain as well. See here: [TruePBR Wiki](https://modding.wiki/en/skyrim/developers/community-shaders/true-pbr-home)
