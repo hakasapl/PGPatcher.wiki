@@ -64,10 +64,6 @@ Enables the console. If you used PGPatcher prior to 1.0 you may remember it used
 
 Enabling this flag will skip the launcher window. PGPatcher will just start patching with the previously saved settings.
 
-### `--highmem`
-
-Enabling this flag enables high memory mode. This caches every mesh in memory on the first read to avoid re-reading the mesh later in the mesh patching process. This uses **a lot of memory**, way more than the raw size of the mesh files, since it is decompressed in memory. If you have a lot of RAM to spare and want a few extra seconds saved, you can try this. If your system runs out of memory with this option enabled, the runtime will be **significantly slower**.
-
 ### `--force-light`
 
 Forces light mode in the GUI (here for parity, the GUI is already light mode)
@@ -91,3 +87,7 @@ Ignores the check to make sure PGPatcher is running from within MO2 when you hav
 ### `--consider-allmeshes`
 
 Considers patching all meshes, not just those that are used by in the game in plugins.
+
+### `--exclude-facegens`
+
+This flag will force PGPatcher to avoid patching any facegen meshes.
