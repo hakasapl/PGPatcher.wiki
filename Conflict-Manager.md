@@ -1,4 +1,4 @@
-PGPatcher has a robust system for determining which mod should be patching a given shape. This system can be enabled by selecting any of the mod managers under the `Conflict Resolution` section of the launcher GUI. If this is not enabled PGPatcher will always patch for the best shader (PBR > CM > Parallax), which can cause issues, therefore it is highly recommended to enable this. When enabled, PGPatcher will launch a window showing relevant mods sometime in the middle of output generation.
+PGPatcher has a robust system for determining which mod should be patching a given shape. This system can be enabled by selecting any of the mod managers under the `Conflict Resolution` section of the launcher GUI. If this is not enabled PGPatcher will always patch for the best shader (PBR > CM > Parallax), which can cause issues, therefore it is highly recommended to enable this. When enabled, there will be a "Conflict Manager" button in the completion dialog where you can check your conflicts, make changes, and re-run the patching step again if needed.
 
 ## Why do I need to sort mods again!? I already have enough load orders to deal with!
 
@@ -37,3 +37,7 @@ Vanilla mods but those that have textures or meshes are also in the list but are
 ### Ignoring Meshes by Mod
 
 By right clicking any mod (or a selection of mods), you have the option to `Ignore Meshes`. Mods for which meshes are being ignored will be striked through in the GUI. This will prevent PGPatcher from patching any meshes from said mod. This can be useful if the mod's author is telling you not to run PGPatcher on their meshes, or they are not using best practice shader properties which PGPatcher sets, thus changing the result the original mod author intended. **Always do this instead of putting meshes after PGPatcher in your loose order**.
+
+### Conflict Viewer
+
+You can right click any mod -> show conflicts to see exact conflicts by mesh/shape.
