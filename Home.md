@@ -5,7 +5,7 @@ Welcome to the PGPatcher wiki!
 ### [Compatibility](https://github.com/hakasapl/PGPatcher/wiki/Compatibility)
 ### [Advanced Usage](https://github.com/hakasapl/PGPatcher/wiki/Advanced-Usage)
 ### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
-### [Conflict Manager](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window)
+### [Conflict Manager](https://github.com/hakasapl/PGPatcher/wiki/Conflict-Manager)
 ### [Error Message Guide](https://github.com/hakasapl/PGPatcher/wiki/Error-Message-Guide)
 ### [Output Overview](https://github.com/hakasapl/PGPatcher/wiki/Output) (Optional to Read)
 ### [Patcher Overview](https://github.com/hakasapl/PGPatcher/wiki/Patchers) (Optional to Read)
