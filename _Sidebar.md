@@ -1,7 +1,7 @@
 # Essential Reading
-### [Basic Usage](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage) (Start Here)
-### [Conflict Manager](https://github.com/hakasapl/PGPatcher/wiki/Conflict-Manager)
-### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
+[Basic Usage](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage) (Start Here)
+[Conflict Manager](https://github.com/hakasapl/PGPatcher/wiki/Conflict-Manager)
+[FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
 
 # Troubleshooting
 ### [Error Message Guide](https://github.com/hakasapl/PGPatcher/wiki/Error-Message-Guide)
