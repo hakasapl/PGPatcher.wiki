@@ -64,14 +64,6 @@ Enables the console. If you used PGPatcher prior to 1.0 you may remember it used
 
 Enabling this flag will skip the launcher window. PGPatcher will just start patching with the previously saved settings.
 
-### `--force-light`
-
-Forces light mode in the GUI (here for parity, the GUI is already light mode)
-
-### `--force-dark`
-
-Forces dark mode in the GUI. This is experimental but seems to work well for most people.
-
 ### `--force-always-cm`
 
 Enabling this flag will tell the `Upgrade Parallax to Complex Material` patcher to always upgrade to complex material instead of only when required. This will result in no parallax shader in your game, only complex material. This should never be needed, but some people want it.
