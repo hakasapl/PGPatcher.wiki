@@ -55,6 +55,8 @@ This allows for mixing all the material types without worrying about breakage ar
 
 If a mesh has a ton of shapes the maximum number of permutations can rise by a lot, but PGPatcher never makes more duplicates than is necessary (a single duplicate mesh will be used across multiple objects if it fits) so no need to worry about that unless you are running out of disk space.
 
+For more details about this system, read [here](https://github.com/hakasapl/PGPatcher/wiki/Mesh-Permutation-System).
+
 ## I want to patch just 1 or a few mods - why does PGPatcher have to work on a whole load order?
 
 There are several reasons for this:
