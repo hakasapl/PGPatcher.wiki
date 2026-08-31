@@ -54,7 +54,7 @@ When PG patches for complex material, it sets several shader properties to best 
 The only ways to fix this are:
 1. The mod author fixes the texture to work with best practice values
 1. You or the mod author create a [CM metadata json](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#complex-material-metadata) so that PGPatcher knows what values to use.
-1. You ignore patching these methods by ignoring the whole mod via the mod dialog, or using the methods outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch)
+1. You ignore patching these methods by ignoring the whole mod via the mod dialog, or using the methods outlined [here](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#dictating-what-pgpatcher-will-and-will-not-patch-in-your-mod)
 
 ## Some objects are REALLY bright!
 
