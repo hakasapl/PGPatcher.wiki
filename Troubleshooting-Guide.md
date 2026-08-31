@@ -18,6 +18,8 @@ Follow this guide in order from top to bottom to hopefully resolve the issue.
 
 This case will happen when the winning mesh in your load order uses different UVs than vanilla. This is often an issue even without PGPatcher. To fix this, you need to ensure your winning textures for this mesh are designed for the winning mesh in your load order. Often this means getting other textures or removing the mesh with the different UV. This case only ever happens when mod authors do not follow best practices by using unique texture paths for meshes with modified UVs. I would suggest asking the mod author of this mesh to follow this practice and use unique paths.
 
+You can isolate this problem by opening the conflict manager, clicking on "Show All Meshes", search for your mesh, then click on "Show Potential Mismatches" and hover over the ! icon if it exists, it will say what mod the mesh comes from and to verify its UVs.
+
 ## Weird inverted warping on meshes
 
 [Example video](https://www.youtube.com/watch?v=CYdHuuj3OUI)
