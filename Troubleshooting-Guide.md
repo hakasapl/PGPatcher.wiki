@@ -68,14 +68,6 @@ This happens when you have PBR mods in your load order but [Community Shaders](h
 
 Disable auto parallax, it is not needed with PGPatcher and can cause issues.
 
-## Parallax not matching or some other mismatch
+## Still running into problems?
 
-Some examples:
-
-<img src="https://github.com/user-attachments/assets/1e189ba7-a035-46aa-abf6-e464a2b8ffa4" alt="drawing" width="500"/>
-<img src="https://github.com/user-attachments/assets/0c24192a-9bc8-4fec-8c6d-0760846ee982" alt="drawing" width="500"/>
-<img src="https://github.com/user-attachments/assets/c36cacd3-8d9d-4c00-bf46-85293bba2fd7" alt="drawing" width="500"/>
-
-All of these examples are a result of your PG mod priority order not being set correctly. Please follow the guidance of [this page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Window) to make sure you are setting up your priority order correctly.
-
-For these cases it can also help to see the warnings that are posted at the end of mesh generation, which tell you if assets from different mods are used together. You should verify that everything there is as it should be, and if it's not, you can resolve it by adjusting your priority order.
+Request support [here](https://github.com/hakasapl/PGPatcher/wiki/Requesting-Support). Be ready to go back and forth a bit while PGPatcher devs try to work out the issue with you.
