@@ -8,14 +8,6 @@ This page will describe errors and warnings in more detail, which show up in the
 
 NIFs in Skyrim do not support non-ASCII characters, therefore PGPatcher will ignore these textures and will not apply them to any meshes/texture sets. The mod author would need to resolve this.
 
-### `Mod {} assets match assets from mod {}. Verify this is correct.`
-
-There are 2 cases for this message:
-1. When a texture is applied to a mesh that **does not** come from the mod the texture came from (Texture may not be made for the UVs of the base mesh)
-1. When a texture being applied is matched with a base texture that **does not** come from the mod of the texture being applied. (Texture may not match the base textures)
-
-Most of the time, these are safe to ignore. For example, you might have this trigger when `Mod A - A random tetexture` and `Mod A - Complex material patch` exist in your load order. They will match each other but that is intended. PGPatcher has no way to determine whether matches like this are intended, hence the warning. You should review all of them and ignore those that are intentional, as those that are **not** intentional can cause serious issues in-game.
-
 ### `BSA is in INI but does not exist: {}`
 
 This message indicates that a BSA was indicated to load in an INI file, but it does not exist. It is generally safe to ignore unless you know that BSA should be loading.
