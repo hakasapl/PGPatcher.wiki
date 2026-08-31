@@ -36,7 +36,6 @@ This is an example of parallax warping. It will always happen on meshes that are
 
 ## Texture mismatches
 
-<img src="https://github.com/user-attachments/assets/dab16ff5-8024-4c33-bfd8-52b27956862e" alt="drawing" width="500"/>
 <img src="https://github.com/user-attachments/assets/b873612a-7e32-49d4-90bc-42909b381a91" alt="drawing" width="500"/>
 
 This is always due to running a stale DynDoLOD output. Every time the PGPatcher output is regenerated, TexGen/DynDoLOD must be regenerated **with PG output enabled**. This is because PGPatcher overrides static records, and DynDoLOD does this too, so DynDoLOD needs to see the PGPatcher records when generating its own plugin.
