@@ -27,6 +27,8 @@ Complex parallax is still limited for these reasons:
 
 Complex material is a different kind of shader that builds on the vanilla environment mapping shader. Environment mapping in vanilla skyrim allows for parts of meshes to be reflective by providing an environment mask (what controls which parts are reflective), and a cubemap (the reflection itself that gets rendered). The complex material specification extends the environment mask file (commonly named `TEXTURE_m.dds`) with three additional layers: metalness, roughness, and parallax. Because of this, environment mapping and parallax can be combined in one shader type, which is ordinarily not allowed with complex parallax.
 
+Some mod authors refer to this as "Complex Parallax Materials", but this is wrong and refers to nothing. Both ENBSeries (who made the spec) and CS call this "Complex Material" and regular parallax "Complex Parallax", nothing is referenced as "Complex Parallax Material".
+
 ## TruePBR (Community Shaders Only)
 
 Community Shaders exclusive feature that will save us all - it does all of the above and more. See their wiki here: [TruePBR Wiki](https://modding.wiki/en/skyrim/developers/community-shaders/true-pbr-home)
