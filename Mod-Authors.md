@@ -213,10 +213,6 @@ Set the specular level in the shader.
 
 Set the roughness scale in the shader.
 
-`"auto_uv": true/false`
-
-Experimental, scales the uvs to keep the pixel density constant on average
-
 `"uv_scale": 0.0`
 
 Set the UV scale for the shader (both x and y)
