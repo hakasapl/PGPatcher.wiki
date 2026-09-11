@@ -62,7 +62,11 @@ Enables the console. If you used PGPatcher prior to 1.0 you may remember it used
 
 ### `--autostart`
 
-Enabling this flag will skip the launcher window. PGPatcher will just start patching with the previously saved settings.
+Enabling this flag will skip the launcher window. PGPatcher will just start patching with the previously saved settings. This argument will always do the `Start Patching` pipeline not the `Update Output` pipeline.
+
+### `--autostart-update`
+
+Enabling this flag will skip the launcher window. PGPatcher will just start patching with the previously saved settings. This argument will always do the `Update Output` pipeline not the `Start Patching` pipeline.
 
 ### `--force-always-cm`
 
