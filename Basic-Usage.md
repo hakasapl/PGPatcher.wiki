@@ -51,6 +51,7 @@ To see PBR snow materials with single-pass snow, the underlying material must be
 1. Click on `Start Patching`. Wait for completion.
 1. In the completion dialog, it's best to review your conflicts by clicking on `Conflict Manager`. For MO2 users in most cases the default is correct. Vortex users may need to tinker and re-run the patching step. For more information look at the [Conflict Manager](https://github.com/hakasapl/PGPatcher/wiki/Conflict-Manager) page.
 1. Press any of the buttons to close the confirmation dialog, then either install as a mod, or if you output directly to a mod folder, simply activate the mod in your mod manager.
+1. In the previous steps if you outputted directly to a mod folder, the next time you launch PGPatcher there will be a `Update Output` button that you can use instead of `Start Patching`. This will be much faster as it will scan your load order for changes and only patch files where necessary.
 
 The installed mod should overwrite everything in your load order except DynDoLOD/TexGen outputs.
 
