@@ -70,8 +70,6 @@ TruePBR is a community shaders only material specification that allows for a lot
 
 ### Requirements
 * [Plugin/Mesh] PBR JSON that matches the texture set / mesh being queried. See [PBR Matching Fields](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#matching-fields)
-* [Plugin] Mesh is not used as `GRAS` record type
-* [Mesh] Shader property flag `facegen rgb tint` is not set
 
 #### What it Does
 See [Mod Authors PBR Page](https://github.com/hakasapl/PGPatcher/wiki/Mod-Authors#pbr) as PBR uses a custom json schema that does far more than the other shader patchers.
