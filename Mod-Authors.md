@@ -87,6 +87,8 @@ You do not need all of the fields. Any you include will act as overrides. When n
 
 ## PBR
 
+The PBR system patches exclusively using json files in the `PBRNifPatcher` folder. A schema file for this json can be found [here](https://raw.githubusercontent.com/hakasapl/PGPatcher/refs/heads/main/schema/pbr.schema.json)
+
 ### Prepatched Assets
 
 If you are including prepatched meshes or alternate texture records in plugins for your PBR mod, please ensure the following:
