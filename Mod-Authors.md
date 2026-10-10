@@ -106,28 +106,11 @@ If you are including prepatched meshes or alternate texture records in plugins f
 
 Because PBR has many parameters, PG cannot patch for PBR from texture information only. This is why JSON files can be created to tell PG how to patch something for PBR.
 
-You should create a JSON file named whatever you want in the `PBRNIFPatcher` folder. The file should be a list of JSON objects. An example is below.
+A JSON file has defaults defines, and entries for patching. Specifying the schema on top as shown in this example will let editors like vs code give you autocompletions and errors specific to this schema.
 
-```json
-[
-    {
-        "texture": "fern01", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
-        "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
-    },
-    {
-        "texture": "fern02", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
-        "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
-    },
-    {
-        "texture": "mushroom01", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
-        "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
-    }
-]
-```
-
-You can also define defaults which will be applied to every entry unless also defined in the entry like so:
 ```json
 {
+"$schema": "https://raw.githubusercontent.com/hakasapl/PGPatcher/main/schema/pbr.schema.json",
 "default": {
     "vertex_color_lum_mult": 1.5
 },
