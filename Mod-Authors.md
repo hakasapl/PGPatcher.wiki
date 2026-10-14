@@ -291,9 +291,13 @@ Set the subsurface opacity in the shader.
 
 ### Multilayer PBR
 
+`"multilayer": true/false`
+
+Enabling this will enable multilayer PBR.
+
 `"coat_normal": true/false`
 
-Enabling this will enable multilayer PBR and add `<prefix>_cnr.dds` to slot 7.
+Enabling this will add `<prefix>_cnr.dds` to slot 7.
 
 `"coat_strength": 0.0`
 
