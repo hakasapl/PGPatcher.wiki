@@ -74,6 +74,7 @@ Should you choose to do so, you can include a JSON file alongside your environme
 
 ```jsonc
 {
+    "$schema": "https://raw.githubusercontent.com/hakasapl/PGPatcher/refs/heads/main/schema/complex_material.schema.json"
     "specular_enabled": true,
     "specular_color": [ 1.0, 1.0, 1.0 ],
     "specular_strength": 1.0,
