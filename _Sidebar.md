@@ -1,5 +1,6 @@
 # Essential Reading
 ### [Basic Usage (PGPatcher)](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage-(PGPatcher))
+### [Basic Usage (PGLite)](https://github.com/hakasapl/PGPatcher/wiki/Basic-Usage-(PGLite))
 ### [PGLite](https://github.com/hakasapl/PGPatcher/wiki/PGLite)
 ### [Conflict Manager](https://github.com/hakasapl/PGPatcher/wiki/Conflict-Manager)
 ### [FAQ](https://github.com/hakasapl/PGPatcher/wiki/FAQ)
