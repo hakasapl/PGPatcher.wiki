@@ -1,10 +1,17 @@
 PGLite is an SKSE plugin to facilitate offline PGPatcher functionality in real-time in your game. It is a 1:1 runtime implementation of PGPatcher using the same backend code that PGPatcher does (PGLib). This means that when a mod is compatible with or requires PGPatcher, it is also compatible with PGLite without the mod author having to change anything. Any deviation in result from PGPatcher is a bug and should be reported (assuming identical settings between PGLite and PGPatcher).
 
+## Technical Details
+* Patchers that generate textures have their textures generated at runtime and then patched in your data folder for subsequent uses
+* Meshes are patched in memory at runtime as they are loaded rather than all at once. Patched meshes are not saved to disk
+* Initial load will be the slowest while the cache builds (but still should not be more than a few seconds). Subsequent loads will be much faster.
+* PGLite has an INI file where options for startup GUI toggles are available, among others. In addition, this INI has the CLI arguments that PGPatcher has available, such as esmify.
+
+
 ## Third-Party Tools
 
 ### DynDoLOD
 
-DynDoLOD is generated offline, therefore it is still necessary to use the offline PGPatcher to generate the necessary files it needs, though this is relevant mostly to PBR. Since the diffuse/normals do not changes for Parallax and Complex Material, you can avoid running the offline PGPatcher before generating DynDoLOD and just use PGLite only. To generate DynDoLOD while using PGLite, perform the following steps:
+DynDoLOD is generated offline, therefore it is still necessary to use the offline PGPatcher to generate the necessary files it needs, though this is relevant mostly to PBR. **If you use Parallax and/or Complex Material ONLY, you can avoid these steps and just use PGLite only in combination with a normal generated DynDoLOD**. To generate DynDoLOD while using PGLite, perform the following steps:
 
 1. Disable/delete any existing PGPatcher outputs
 1. Disable any existing TexGen/DynDoLOD outputs
