@@ -6,6 +6,9 @@ PGLite is an SKSE plugin to facilitate offline PGPatcher functionality in real-t
 * Initial load will be the slowest while the cache builds (but still should not be more than a few seconds). Subsequent loads will be much faster.
 * PGLite has an INI file where options for startup GUI toggles are available, among others. In addition, this INI has the CLI arguments that PGPatcher has available, such as esmify.
 
+## Modlist Authors
+
+You can set your instance location relative to your game path. For wabbajack it should just be `../` in most cases, since the instance folder is one folder higher from the stock game folder generally. This will allow your users to not have to reconfigure this later.
 
 ## Third-Party Tools
 
