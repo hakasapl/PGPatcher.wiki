@@ -202,6 +202,22 @@ Set the roughness scale in the shader.
 
 Set the UV scale for the shader (both x and y)
 
+`"alphaprop_flags": 0`
+
+Set the NiAlphProperty flag combination for the matched shape (only applies when alpha property exists, unless `"alphaprop_create"` is also true)
+
+`"alphaprop_thresh": 0`
+
+Set the NiAlphProperty threshold value (only applies when alpha property exists, unless `"alphaprop_create"` is also true)
+
+`"alphaprop_create": true/false`
+
+When true, creates a NiAlphaProperty if one does not already exist, otherwise does nothing. Uses `"alphaprop_thresh"` and `"alphaprop_flags"` to construct it, or uses default values otherwise.
+
+`"alphaprop_delete": true/false`
+
+When true, deletes a NiAlphaProperty if one already exists, otherwise does nothing.
+
 ### PBR Texture Fields
 
 By default the patcher will add textures to the set based on parameters set in the JSON. If you do not want the patcher to modify a given slot, you can use lock fields:
