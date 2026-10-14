@@ -1,4 +1,6 @@
-PGPatcher has a robust system for determining which mod should be patching a given shape. This system can be enabled by selecting any of the mod managers under the `Conflict Resolution` section of the launcher GUI. If this is not enabled PGPatcher will always patch for the best shader (PBR > CM > Parallax), which can cause issues, therefore it is highly recommended to enable this. When enabled, there will be a "Conflict Manager" button in the completion dialog where you can check your conflicts, make changes, and re-run the patching step again if needed.
+PGPatcher/PGLite have a robust system for determining which mod should be patching a given shape. This system can be enabled by selecting any of the mod managers under the `Conflict Resolution` section of the launcher GUI. If this is not enabled PGPatcher will always patch for the best shader (PBR > CM > Parallax), which can cause issues, therefore it is highly recommended to enable this. When enabled, there will be a "Conflict Manager" button in the completion dialog where you can check your conflicts, make changes, and re-run the patching step again if needed.
+
+Note that PGLite lacks many of the more advanced conflict/match viewer conflict systems, but the basic concepts on this page still hold true.
 
 ## Why do I need to sort mods again!? I already have enough load orders to deal with!
 
@@ -12,7 +14,7 @@ All 4 of these mods in theory DO NOT conflict in loose files because they all ha
 
 ## Conflict Resolution
 
-The mod window looks something like this:
+The mod window looks something like this in PGPatcher:
 
 <img width="437" height="441" alt="{A68D5F0C-6F69-4D23-B31E-D7826D177D7E}" src="https://github.com/user-attachments/assets/1e408cfd-8091-4241-baa3-7398e635231f" />
 
