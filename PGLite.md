@@ -29,7 +29,7 @@ You now do not need to update the PGPatcher/DynDoLOD outputs until you feel you 
 
 ### BodySlide
 
-Bodyslide and Outfit Studio support PBR visualization. To see this, you need to patch their ShapeData meshes using PGPatcher. This is not necessary for any gameplay, it is only if you want to visualize PBR with BS/OS. To patch ShapeData NIFs, follow these steps:
+Bodyslide and Outfit Studio support PBR visualization. To see this, you need to patch their ShapeData meshes using PGPatcher. **This is not necessary for any gameplay, it is only if you want to visualize PBR with BS/OS. In-game, bodyslide patches meshes will still get patched fine even if you don't do this.** To patch ShapeData NIFs, follow these steps:
 
 1. Disable/delete any existing PGPatcher outputs
 1. Open PGPatcher and under `Processing`, check the box that says `PGLite Mode` - this will minimize the output to only those files that BodySlide reads (and DynDoLOD).
