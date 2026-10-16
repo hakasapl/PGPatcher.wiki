@@ -10,6 +10,8 @@ PGLite is an SKSE plugin to facilitate offline PGPatcher functionality in real-t
 
 You can set your instance location relative to your game path. For wabbajack it should just be `../` in most cases, since the instance folder is one folder higher from the stock game folder generally. This will allow your users to not have to reconfigure this later.
 
+Make sure to package the .json files in the SKSE/Plugins/PGLite folder to preserve your PGLite settings in your modlist.
+
 ## Third-Party Tools
 
 ### DynDoLOD
