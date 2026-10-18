@@ -59,6 +59,17 @@ This section describes instructions for specific materials.
 
 Parallax doesn't need anything special, just make height maps and follow correct naming conventions for them.
 
+### Parallax Metadata
+
+Should you choose to do so, you can include a JSON file alongside your parallax file named the same and in the same folder. For example if your file is `textures/folderA/texture_p.dds`, the JSON would be `textures/folderA/texture_p.json`. The file supports the following schema:
+
+```jsonc
+{
+    "$schema": "https://raw.githubusercontent.com/hakasapl/PGPatcher/refs/heads/main/schema/parallax.schema.json",
+    "disabled": false
+}
+```
+
 ## Complex Material
 
 At various points of this wiki I refer to "best practice values". These are outlined here. For those asking where these values came from, it was a group of several complex material mod authors and PGPatcher authors that came up with them. It is critical to have a standard, therefore we have set one. If you choose not to follow it, please include a metadata file (below) to tell PGPatcher what your values are, OR know that your users are going to complain when PGPatcher breaks your textures.
@@ -75,6 +86,7 @@ Should you choose to do so, you can include a JSON file alongside your environme
 ```jsonc
 {
     "$schema": "https://raw.githubusercontent.com/hakasapl/PGPatcher/refs/heads/main/schema/complex_material.schema.json",
+    "disabled": false,
     "specular_enabled": true,
     "specular_color": [ 1.0, 1.0, 1.0 ],
     "specular_strength": 1.0,
