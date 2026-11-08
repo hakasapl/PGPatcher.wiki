@@ -20,7 +20,7 @@ DynDoLOD is generated offline, therefore it is still necessary to use the offlin
 
 1. Disable/delete any existing PGPatcher outputs
 1. Disable any existing TexGen/DynDoLOD outputs
-1. Open PGPatcher and under `Processing`, check the box that says `PGLite Mode` - this will minimize the output to only those files that DynDoLOD needs (and BodySlide). An output generated without this being checked will be rejected by PGLite and PGLite will disable itself.
+1. Open PGPatcher and under `Processing`, check the box that says `Generate DynDoLOD Files` - this will minimize the output to only those files that DynDoLOD needs. An output generated without this being checked will be rejected by PGLite and PGLite will disable itself.
 1. Generate the PGPatcher output and activate it in your mod manager
 1. Generate TexGen/DynDoLOD as you normally would and activate their mods AFTER the PGPatcher output for both plugins and loose files
 1. Launch the game with PGLite enabled, and everything should just work
@@ -32,6 +32,6 @@ You now do not need to update the PGPatcher/DynDoLOD outputs until you feel you 
 Bodyslide and Outfit Studio support PBR visualization. To see this, you need to patch their ShapeData meshes using PGPatcher. **This is not necessary for any gameplay, it is only if you want to visualize PBR with BS/OS. In-game, bodyslide patches meshes will still get patched fine even if you don't do this.** To patch ShapeData NIFs, follow these steps:
 
 1. Disable/delete any existing PGPatcher outputs
-1. Open PGPatcher and under `Processing`, check the box that says `PGLite Mode` - this will minimize the output to only those files that BodySlide reads (and DynDoLOD).
+1. Open PGPatcher and under `Processing`, check the box that says `Patch BodySlide Shapedata` - this will minimize the output to only those files that BodySlide reads.
 1. Generate the PGPatcher output and activate it in your mod manager
 1. Launch BodySlide/Outfit Studio and you will see shapes in PBR now. You can save outfits as normal and you **do not have to rerun PGPatcher afterwards** since PGLite will take care of it in-game.
