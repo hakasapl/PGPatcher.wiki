@@ -129,15 +129,15 @@ A JSON file has defaults defines, and entries for patching. Specifying the schem
     },
     "entries": [
         {
-            "texture": "fern01", "emissive": false, "parallax": false, "subsurface": false, 
+            "match1": "textures/plants/fern01.dds", "emissive": false, "parallax": false, "subsurface": false, 
             "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
         },
         {
-            "texture": "fern02", "emissive": false, "parallax": false, "subsurface": false, 
+            "match1": "textures/plants/fern02.dds", "emissive": false, "parallax": false, "subsurface": false, 
             "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
         },
         {
-            "texture": "mushroom01", "emissive": false, "parallax": false, "subsurface": false, 
+            "match1": "textures/plants/mushroom01.dds", "emissive": false, "parallax": false, "subsurface": false, 
             "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
         }
     ]
