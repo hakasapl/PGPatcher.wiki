@@ -129,15 +129,15 @@ A JSON file has defaults defines, and entries for patching. Specifying the schem
     },
     "entries": [
         {
-            "texture": "fern01", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
+            "texture": "fern01", "emissive": false, "parallax": false, "subsurface": false, 
             "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
         },
         {
-            "texture": "fern02", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
+            "texture": "fern02", "emissive": false, "parallax": false, "subsurface": false, 
             "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
         },
         {
-            "texture": "mushroom01", "emissive": false, "parallax": false, "subsurface_foliage":false, "subsurface": false, 
+            "texture": "mushroom01", "emissive": false, "parallax": false, "subsurface": false, 
             "specular_level" : 0.04, "subsurface_color": [1,1,1], "roughness_scale" : 1, "subsurface_opacity" : 1, "displacement_scale" : 1
         }
     ]
@@ -181,7 +181,7 @@ If this field is specified, only NIFs that contain this string in their path wil
 
 ~`"path_contains": ""`~
 
-**DEPRECATED - there is no replacement for this but this method should not be used in general**
+**DEPRECATED - use `"match1" instead**
 
 ~This will match any diffuse that contains the string specified in this field anywhere in the diffuse path. **Avoid using this when possible, it is a lot slower than `match_diffuse` and `match_normal`**~
 
