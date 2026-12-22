@@ -144,6 +144,8 @@ A JSON file has defaults defines, and entries for patching. Specifying the schem
 }
 ```
 
+You may find that a lot of mods have the entries directly at the root of the json. There are grandfathered in but this method should be considered **deprecated**. The supported schema is the one above and the one provided by the schema file.
+
 **NOTE:** PG will **NOT** patch a shape if any texture set from the result of your combined JSON objects in a given match does not exist.
 
 If more than one json entry matches a given shape, PGPatcher will prioritize in the following order:
@@ -157,18 +159,6 @@ The following fields are available for each JSON object:
 
 Matching fields are used to match a given JSON object to an existing shape. If more than one rule matches, they will be executed sequentially in the order they are in the JSON file. PG will **NOT** allow matches across JSON entries, only one JSON entry can match a given shape.
 
-`"texture": ""` or `"match_diffuse": ""`
-
-Match an existing diffuse. It will match any diffuse that **ends with** what you specify in this field. Partial file names are not allowed, it must be at least a full file, or a path, where each component is a full filename.
-
-`"match_normal": ""`
-
-Same rules as above but match normal instead of diffuse.
-
-`"path_contains": ""`
-
-This will match any diffuse that contains the string specified in this field anywhere in the diffuse path. **Avoid using this when possible, it is a lot slower than `match_diffuse` and `match_normal`**
-
 `"matchX": ""`
 
 Where `X` is any number 1 through 9. This field allows for you to match any texture slot. This requires the full path ie. `textures\\folderA\\texture.dds`.
@@ -176,6 +166,24 @@ Where `X` is any number 1 through 9. This field allows for you to match any text
 `"nif_filter": ""`
 
 If this field is specified, only NIFs that contain this string in their path will be patched. **Avoid using this when possible, it can be slow**
+
+~`"texture": ""` or `"match_diffuse": ""`~
+
+**DEPRECATED - use `"match1"` instead**
+
+~Match an existing diffuse. It will match any diffuse that **ends with** what you specify in this field. Partial file names are not allowed, it must be at least a full file, or a path, where each component is a full filename.~
+
+~`"match_normal": ""`~
+
+**DEPRECATED - use `"match2"` instead**
+
+~Same rules as above but match normal instead of diffuse.~
+
+~`"path_contains": ""`~
+
+**DEPRECATED - there is no replacement for this but this method should not be used in general**
+
+~This will match any diffuse that contains the string specified in this field anywhere in the diffuse path. **Avoid using this when possible, it is a lot slower than `match_diffuse` and `match_normal`**~
 
 ### General Fields
 
